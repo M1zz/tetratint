@@ -166,7 +166,11 @@ struct ContentView: View {
         }
         // Scale every semantic text style up one step so the whole app reads larger.
         .dynamicTypeSize(.xLarge)
-        .sheet(isPresented: $showOnboarding, onDismiss: { hasSeenOnboarding = true }) {
+        .sheet(isPresented: $showOnboarding, onDismiss: {
+            hasSeenOnboarding = true
+            // 허브 품질 탭의 온보딩 줄 — 새 설치 중 안내를 지나 들어온 몫.
+            LeeoAnalyticsCenter.track(.custom(name: "onboarding_completed", parameters: [:]))
+        }) {
             TetraTintOnboardingView { showOnboarding = false }
                 .arabicLayout()
         }
