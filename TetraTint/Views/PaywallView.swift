@@ -93,14 +93,9 @@ struct PaywallView: View {
     // MARK: 머리
 
     private var header: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Text("TetraTint Plus and Pro")
-                .font(.title.bold())
-                .accessibilityAddTraits(.isHeader)
-            Text("Audit your whole palette and send it straight to Xcode. Go yearly or lifetime.")
-                .font(.title3)
-                .foregroundStyle(.secondary)
-        }
+        Text("TetraTint Plus and Pro")
+            .font(.title.bold())
+            .accessibilityAddTraits(.isHeader)
     }
 
     /// 방금 부딪힌 자리를 한 줄로.

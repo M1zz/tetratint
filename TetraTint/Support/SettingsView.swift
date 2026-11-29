@@ -1,7 +1,7 @@
 import SwiftUI
 import LeeoKit
 
-/// TetraTint ▸ Settings… (⌘,) — 요금제 · 피드백 · 리뷰 · 개발자 연락처.
+/// TetraTint ▸ Settings… (⌘,) — 요금제 · 피드백 · 리뷰.
 struct TetraTintSettingsView: View {
     @AppStorage(OnboardingState.storageKey) private var hasSeenOnboarding = false
 
@@ -32,18 +32,6 @@ struct TetraTintSettingsView: View {
                     LeeoTipJarLink<TetraTintSpec>(tipJar: purchases.tipJar)
                 } header: {
                     Text("Support")
-                }
-
-                Section {
-                    Link(destination: TetraTintSpec.mailURL) {
-                        Label("Email the developer", systemImage: "envelope")
-                    }
-                    .help(TetraTintSpec.developerEmail)
-                    Link(destination: TetraTintSpec.instagramURL) {
-                        Label("Message on Instagram (@lee25_ios)", systemImage: "camera")
-                    }
-                } header: {
-                    Text("Contact")
                 }
 
                 Section {
@@ -87,10 +75,10 @@ struct TetraTintSettingsView: View {
             if purchases.subscription != nil {
                 Link(LeeoLadderText.manageSubscription, destination: Self.subscriptionsURL)
             }
-            // 평생이 아닌 사람에게 늘 선다. 구독 중이면 졸업가로, 아니면 평생을 골라 둔 요금제로.
-            if !purchases.ownsLifetimePro, !purchases.ownsPlusLifetime {
+            // 구독 중인 사람에게만 선다 — 아니면 '요금제 보기' 와 같은 창이라 겹친다. 졸업가가 있으면 그쪽으로.
+            if purchases.subscription != nil, !purchases.ownsLifetimePro, !purchases.ownsPlusLifetime {
                 Button(LeeoLadderText.switchToLifetimeEntry) {
-                    if purchases.subscription != nil, purchases.graduateProduct != nil {
+                    if purchases.graduateProduct != nil {
                         showingGraduation = true
                     } else {
                         openPaywall(.lifetime)

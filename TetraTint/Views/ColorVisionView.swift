@@ -32,30 +32,23 @@ struct ColorVisionLens: View {
 
     // MARK: Simulation grid
 
-    private func stepHeader(_ number: Int, _ title: LocalizedStringKey, _ subtitle: LocalizedStringKey) -> some View {
-        HStack(alignment: .top, spacing: 10) {
+    private func stepHeader(_ number: Int, _ title: LocalizedStringKey) -> some View {
+        HStack(spacing: 10) {
             Text(verbatim: "\(number)")
                 .font(.callout.weight(.bold))
                 .foregroundStyle(.white)
                 .frame(width: 26, height: 26)
                 .background(Circle().fill(Color.accentColor))
                 .accessibilityHidden(true)
-            VStack(alignment: .leading, spacing: 2) {
-                Text(title)
-                    .font(.title3.weight(.semibold))
-                    .accessibilityAddTraits(.isHeader)
-                Text(subtitle)
-                    .font(.callout)
-                    .foregroundStyle(.secondary)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
+            Text(title)
+                .font(.title3.weight(.semibold))
+                .accessibilityAddTraits(.isHeader)
         }
     }
 
     private var simulationGrid: some View {
         VStack(alignment: .leading, spacing: 8) {
-            stepHeader(1, "Color vision simulation",
-                       "This shows how your colors look to people with color vision deficiency. It is the current state, not a suggestion to change them.")
+            stepHeader(1, "Color vision simulation")
                 .padding(.bottom, 4)
 
             Grid(alignment: .leading, horizontalSpacing: 8, verticalSpacing: 6) {
@@ -144,8 +137,7 @@ struct ColorVisionLens: View {
 
     private var conflictSection: some View {
         VStack(alignment: .leading, spacing: 8) {
-            stepHeader(2, "Conflict warnings",
-                       "Finds color pairs that become too similar to tell apart under simulation.")
+            stepHeader(2, "Conflict warnings")
                 .padding(.bottom, 4)
 
             if conflicts.isEmpty {
@@ -204,8 +196,7 @@ struct ColorVisionLens: View {
 
     private var safePaletteSection: some View {
         VStack(alignment: .leading, spacing: 10) {
-            stepHeader(3, "Recommended safe palettes",
-                       "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type.")
+            stepHeader(3, "Recommended safe palettes")
                 .padding(.bottom, 4)
 
             ForEach(SafePalette.all) { palette in
