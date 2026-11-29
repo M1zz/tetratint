@@ -38,15 +38,6 @@ struct ColorWorkspaceView: View {
             case .colorVision: return "Simulate color vision"
             }
         }
-
-        var purpose: LocalizedStringKey {
-            switch self {
-            case .variants: return "Generate and export light, dark, and high-contrast variants"
-            case .preview: return "See the color in use, as it is and as people with color weakness or color blindness see it"
-            case .contrast: return "Check the color against WCAG contrast thresholds"
-            case .colorVision: return "Simulate how the color looks with color vision deficiency"
-            }
-        }
     }
 
     var body: some View {
@@ -79,38 +70,32 @@ struct ColorWorkspaceView: View {
     // MARK: Lens switcher
 
     private var lensSwitcher: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            HStack(spacing: 8) {
-                ForEach(Lens.allCases) { option in
-                    let lock = option == .colorVision ? purchases.lock(.colorVision) : nil
-                    Button {
-                        if let lock { appState.paywall = lock } else { lens = option }
-                    } label: {
-                        HStack(spacing: 8) {
-                            Image(systemName: lock == nil ? option.icon : "lock.fill")
-                            Text(option.title)
-                        }
-                        .font(.title3.weight(.semibold))
-                        .padding(.vertical, 11)
-                        .frame(maxWidth: .infinity)
-                        .background(lens == option ? Color.accentColor : Color(nsColor: .controlBackgroundColor))
-                        .foregroundStyle(lens == option ? Color.white : Color.primary)
-                        .clipShape(RoundedRectangle(cornerRadius: 10))
-                        .overlay(
-                            RoundedRectangle(cornerRadius: 10)
-                                .strokeBorder(Color.primary.opacity(lens == option ? 0 : 0.12), lineWidth: 1)
-                        )
+        HStack(spacing: 8) {
+            ForEach(Lens.allCases) { option in
+                let lock = option == .colorVision ? purchases.lock(.colorVision) : nil
+                Button {
+                    if let lock { appState.paywall = lock } else { lens = option }
+                } label: {
+                    HStack(spacing: 8) {
+                        Image(systemName: lock == nil ? option.icon : "lock.fill")
+                        Text(option.title)
                     }
-                    .buttonStyle(.plain)
-                    .accessibilityAddTraits(lens == option ? .isSelected : [])
+                    .font(.title3.weight(.semibold))
+                    .padding(.vertical, 11)
+                    .frame(maxWidth: .infinity)
+                    .background(lens == option ? Color.accentColor : Color(nsColor: .controlBackgroundColor))
+                    .foregroundStyle(lens == option ? Color.white : Color.primary)
+                    .clipShape(RoundedRectangle(cornerRadius: 10))
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 10)
+                            .strokeBorder(Color.primary.opacity(lens == option ? 0 : 0.12), lineWidth: 1)
+                    )
                 }
+                .buttonStyle(.plain)
+                .accessibilityAddTraits(lens == option ? .isSelected : [])
             }
-            .frame(maxWidth: 820)
-
-            Text(lens.purpose)
-                .font(.callout)
-                .foregroundStyle(.secondary)
         }
+        .frame(maxWidth: 820)
     }
 
     @ViewBuilder
@@ -139,15 +124,6 @@ struct ColorWorkspaceView: View {
                 .labelsHidden()
                 .accessibilityLabel(Text("Working color"))
                 .accessibilityValue(Text("\(appState.set.light.colorName), \(appState.set.light)"))
-
-                Button {
-                    appState.pickFromScreen()
-                } label: {
-                    Image(systemName: "eyedropper")
-                }
-                .help("Pick a color from anywhere on screen")
-                .accessibilityLabel(Text("Pick a color from anywhere on screen"))
-                .accessibilityInputLabels([Text("Pick color from screen"), Text("Eyedropper")])
 
                 TextField("#007AFF", text: $baseHexField)
                     .accessibilityLabel(Text("Hex value"))
