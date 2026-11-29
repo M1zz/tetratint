@@ -60,40 +60,21 @@ struct VariantsLens: View {
 
     private var exportSection: some View {
         VStack(alignment: .leading, spacing: 10) {
-            HStack {
-                Text("Export")
-                    .font(.title3.weight(.semibold))
-                    .accessibilityAddTraits(.isHeader)
-                Picker("Export", selection: $exportTab) {
-                    ForEach(ExportTab.allCases) { tab in
-                        Text(tab.rawValue).tag(tab)
-                    }
+            // 창이 좁으면 탭 피커를 제목 아래 줄로 내려 저장 단추가 잘리지 않게 한다.
+            ViewThatFits(in: .horizontal) {
+                HStack {
+                    exportTitle
+                    exportPicker
+                    Spacer()
+                    exportButtons
                 }
-                .pickerStyle(.segmented)
-                .labelsHidden()
-                .frame(width: 440)
-
-                Spacer()
-
-                Button {
-                    Exporters.copyToClipboard(exportText)
-                    flashCopied()
-                    LeeoAnalyticsCenter.track(.custom(name: "color_exported", parameters: [:]))
-                } label: {
-                    Label(showCopied ? "Copied" : "Copy", systemImage: "doc.on.doc")
-                }
-
-                // 텍스트 복사는 언제나 무료, 파일째 저장은 Pro.
-                let lock = purchases.lock(.colorSetFiles)
-                Button {
-                    if let lock {
-                        appState.paywall = lock
-                    } else if Exporters.exportColorSet(name: appState.colorName, set: set) {
-                        LeeoEngagement.shared.registerSignificantEvent()
-                        LeeoAnalyticsCenter.track(.custom(name: "color_exported", parameters: [:]))
+                VStack(alignment: .leading, spacing: 10) {
+                    HStack {
+                        exportTitle
+                        Spacer()
+                        exportButtons
                     }
-                } label: {
-                    Label("Save .colorset", systemImage: lock == nil ? "square.and.arrow.down" : "lock")
+                    exportPicker
                 }
             }
 
@@ -112,6 +93,47 @@ struct VariantsLens: View {
                 RoundedRectangle(cornerRadius: 8)
                     .strokeBorder(Color.primary.opacity(0.1), lineWidth: 1)
             )
+        }
+    }
+
+    private var exportTitle: some View {
+        Text("Export")
+            .font(.title3.weight(.semibold))
+            .accessibilityAddTraits(.isHeader)
+    }
+
+    private var exportPicker: some View {
+        Picker("Export", selection: $exportTab) {
+            ForEach(ExportTab.allCases) { tab in
+                Text(tab.rawValue).tag(tab)
+            }
+        }
+        .pickerStyle(.segmented)
+        .labelsHidden()
+        .frame(width: 440)
+    }
+
+    @ViewBuilder
+    private var exportButtons: some View {
+        Button {
+            Exporters.copyToClipboard(exportText)
+            flashCopied()
+            LeeoAnalyticsCenter.track(.custom(name: "color_exported", parameters: [:]))
+        } label: {
+            Label(showCopied ? "Copied" : "Copy", systemImage: "doc.on.doc")
+        }
+
+        // 텍스트 복사는 언제나 무료, 파일째 저장은 Pro.
+        let lock = purchases.lock(.colorSetFiles)
+        Button {
+            if let lock {
+                appState.paywall = lock
+            } else if Exporters.exportColorSet(name: appState.colorName, set: set) {
+                LeeoEngagement.shared.registerSignificantEvent()
+                LeeoAnalyticsCenter.track(.custom(name: "color_exported", parameters: [:]))
+            }
+        } label: {
+            Label("Save .colorset", systemImage: lock == nil ? "square.and.arrow.down" : "lock")
         }
     }
 
