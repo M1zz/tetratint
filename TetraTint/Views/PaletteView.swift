@@ -56,25 +56,19 @@ struct PaletteView: View {
 
     /// Column header, aligned to the exact same widths as each row below it.
     private var columnHeader: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            Text("Each color is saved as four variants")
-                .font(.callout.weight(.semibold))
-                .foregroundStyle(.secondary)
-
-            HStack(spacing: 12) {
-                Text("Color")
-                    .frame(width: PaletteView.nameColumnWidth, alignment: .leading)
-                ForEach(Appearance.allCases) { appearance in
-                    Text(appearance.shortLabel)
-                        .frame(width: PaletteView.variantColumnWidth)
-                        .help(appearance.roleDescription)
-                }
-                Spacer(minLength: 0)
+        HStack(spacing: 12) {
+            Text("Color")
+                .frame(width: PaletteView.nameColumnWidth, alignment: .leading)
+            ForEach(Appearance.allCases) { appearance in
+                Text(appearance.shortLabel)
+                    .frame(width: PaletteView.variantColumnWidth)
+                    .help(appearance.roleDescription)
             }
-            .font(.callout.weight(.semibold))
-            .foregroundStyle(.secondary)
-            .padding(.horizontal, 12)
+            Spacer(minLength: 0)
         }
+        .font(.callout.weight(.semibold))
+        .foregroundStyle(.secondary)
+        .padding(.horizontal, 12)
     }
 
     private var list: some View {

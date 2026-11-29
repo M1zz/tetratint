@@ -3,8 +3,6 @@ import LeeoKit
 
 /// TetraTint ▸ Settings… (⌘,) — 요금제 · 피드백 · 리뷰.
 struct TetraTintSettingsView: View {
-    @AppStorage(OnboardingState.storageKey) private var hasSeenOnboarding = false
-
     private static let subscriptionsURL = URL(string: "https://apps.apple.com/account/subscriptions")!
 
     // 요금제 (→ PurchaseManager.swift, PaywallView.swift)
@@ -32,17 +30,6 @@ struct TetraTintSettingsView: View {
                     LeeoTipJarLink<TetraTintSpec>(tipJar: purchases.tipJar)
                 } header: {
                     Text("Support")
-                }
-
-                Section {
-                    Button {
-                        hasSeenOnboarding = false
-                    } label: {
-                        Label("Show the welcome guide again", systemImage: "sparkles")
-                    }
-                    .help("Opens the guide in the main window")
-                } header: {
-                    Text("Help")
                 }
             }
             .formStyle(.grouped)
