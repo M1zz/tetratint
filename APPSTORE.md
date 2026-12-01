@@ -16,7 +16,7 @@ https://m1zz.github.io/tetratint/en/
 
 ### 이름
 
-TetraTint
+TetraTint: Accessible Design
 
 ### 부제
 
@@ -150,7 +150,7 @@ https://m1zz.github.io/tetratint/en-GB/
 
 ### 이름
 
-TetraTint
+TetraTint: Accessible Design
 
 ### 부제
 
@@ -418,7 +418,7 @@ https://m1zz.github.io/tetratint/ru/
 
 ### 이름
 
-TetraTint
+TetraTint: Доступный дизайн
 
 ### 부제
 
@@ -426,7 +426,7 @@ TetraTint
 
 ### 키워드
 
-дальтонизм,доступность,WCAG,a11y,палитра,шрифт,пипетка,hex,разработчик,xcassets,SwiftUI,UIKit,дизайн
+дальтонизм,доступность,WCAG,a11y,палитра,шрифт,пипетка,hex,разработчик,xcassets,SwiftUI,UIKit,тема
 
 ### 프로모션 텍스트
 
@@ -485,7 +485,7 @@ https://m1zz.github.io/tetratint/es-MX/
 
 ### 이름
 
-TetraTint
+TetraTint: Diseño accesible
 
 ### 부제
 
@@ -954,7 +954,7 @@ https://m1zz.github.io/tetratint/cs/
 
 ### 이름
 
-TetraTint
+TetraTint: Přístupný design
 
 ### 부제
 
@@ -962,7 +962,7 @@ Tmavé a kontrastní barvy
 
 ### 키워드
 
-barvoslepost,přístupnost,kontrast,paleta,písmo,velikost,pipeta,hex,vývojář,design,režim,wcag,odstín
+barvoslepost,přístupnost,kontrast,paleta,písmo,velikost,pipeta,hex,vývojář,režim,wcag,odstín,a11y
 
 ### 프로모션 텍스트
 
@@ -1021,7 +1021,7 @@ https://m1zz.github.io/tetratint/da/
 
 ### 이름
 
-TetraTint
+TetraTint: Tilgængeligt design
 
 ### 부제
 
@@ -1029,7 +1029,7 @@ Mørke og kontrastrige farver
 
 ### 키워드
 
-farveblind,tilgængelighed,palet,skrifttype,størrelse,pipette,hex,udvikler,design,tilstand,wcag,toner
+farveblind,tilgængelighed,palet,skrifttype,størrelse,pipette,hex,udvikler,tilstand,wcag,toner,a11y
 
 ### 프로모션 텍스트
 
@@ -1088,7 +1088,7 @@ https://m1zz.github.io/tetratint/el/
 
 ### 이름
 
-TetraTint
+TetraTint: Προσβασιμότητα
 
 ### 부제
 
@@ -1096,7 +1096,7 @@ TetraTint
 
 ### 키워드
 
-αχρωματοψία,προσβασιμότητα,παλέτα,γραμματοσειρά,προγραμματιστής,σχεδιαστής,σταγονόμετρο,WCAG,a11y
+αχρωματοψία,παλέτα,γραμματοσειρά,προγραμματιστής,σχεδιαστής,σταγονόμετρο,WCAG,a11y,hex,εργαλείο
 
 ### 프로모션 텍스트
 
@@ -1155,7 +1155,7 @@ https://m1zz.github.io/tetratint/fi/
 
 ### 이름
 
-TetraTint
+TetraTint: Saavutettavuus
 
 ### 부제
 
@@ -1163,7 +1163,7 @@ Tummat ja kontrastiset värit
 
 ### 키워드
 
-värisokeus,saavutettavuus,paletti,fontti,kehittäjä,pipetti,WCAG,a11y,hex,työkalu,tekstikoko,xcassets
+värisokeus,paletti,fontti,kehittäjä,pipetti,WCAG,a11y,hex,työkalu,tekstikoko,xcassets,värivalitsin
 
 ### 프로모션 텍스트
 
