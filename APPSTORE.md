@@ -225,7 +225,7 @@ TetraTint：无障碍色彩工具
 
 ### 키워드
 
-色盲,色弱,色觉,辅助功能,WCAG,调色板,取色器,吸管,动态字体,字号,开发者,颜色,配色,暗黑,夜间,对比,红绿色盲,设计师,界面,适配,色值,hex,屏幕取色,导出,资源目录,SwiftUI
+色盲,色弱,色觉,辅助功能,WCAG,调色板,取色器,吸管,动态字体,字号,开发者,颜色,配色,暗黑,夜间,红绿色盲,设计师,界面,适配,色值,hex,屏幕取色,导出,资源目录,SwiftUI
 
 ### 프로모션 텍스트
 
@@ -292,7 +292,7 @@ TetraTint：無障礙色彩工具
 
 ### 키워드
 
-色盲,色弱,色覺異常,對比度,對比檢查,輔助使用,色票,調色盤,配色,取色器,螢幕取色,吸管,動態字體,字型,字體大小,字級,開發者,設計師,色碼,WCAG,hex,模擬,品牌色,色差
+色盲,色弱,色覺異常,對比度,對比檢查,輔助使用,色票,調色盤,配色,取色器,螢幕取色,吸管,動態字體,字型,字體大小,字級,開發者,設計師,色碼,WCAG,hex,模擬,品牌色,色差,介面,調色
 
 ### 프로모션 텍스트
 
@@ -426,7 +426,7 @@ TetraTint
 
 ### 키워드
 
-дальтонизм,доступность,WCAG,a11y,палитра,шрифт,пипетка,hex,разработчик,xcassets,SwiftUI,UIKit
+дальтонизм,доступность,WCAG,a11y,палитра,шрифт,пипетка,hex,разработчик,xcassets,SwiftUI,UIKit,дизайн
 
 ### 프로모션 텍스트
 
@@ -694,7 +694,7 @@ Dark mode e alto contrasto
 
 ### 키워드
 
-daltonismo,accessibilità,WCAG,palette,pipetta,hex,luminosità,sviluppatore,carattere,tinta,a11y
+daltonismo,accessibilità,WCAG,palette,pipetta,hex,luminosità,sviluppatore,carattere,tinta,a11y,font
 
 ### 프로모션 텍스트
 
@@ -1431,7 +1431,7 @@ Tryb ciemny i wysoki kontrast
 
 ### 키워드
 
-daltonizm,ślepota,wcag,a11y,paleta,sprawdzanie,wskaźnik,rozmiar,czcionka,próbnik,hex,swiftui
+daltonizm,ślepota,wcag,a11y,paleta,sprawdzanie,wskaźnik,rozmiar,czcionka,próbnik,hex,swiftui,design
 
 ### 프로모션 텍스트
 
@@ -1498,7 +1498,7 @@ Mörkt läge och hög kontrast
 
 ### 키워드
 
-färgblind,färgblindhet,WCAG,a11y,palett,typsnitt,textstorlek,pipett,hex,utvecklare,färgväljare
+färgblind,färgblindhet,WCAG,a11y,palett,typsnitt,textstorlek,pipett,hex,utvecklare,färgväljare,xcode
 
 ### 프로모션 텍스트
 
