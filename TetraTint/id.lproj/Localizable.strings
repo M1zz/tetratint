@@ -177,17 +177,23 @@
 "Email the Developer…" = "Kirim Email ke Developer…";
 
 /* Onboarding */
-"Accessibility work Apple doesn't do for your custom colors and fonts." = "Pekerjaan aksesibilitas untuk warna dan font kustom yang tidak dikerjakan Apple.";
-"Start with one color" = "Mulai dari satu warna";
-"Type a hex value, use the color well, or pick any pixel on screen with the eyedropper. Every screen works on this same color." = "Ketik nilai hex, pakai color well, atau ambil piksel mana pun di layar dengan pipet. Semua layar bekerja dengan warna yang sama ini.";
-"Look at it through three lenses" = "Lihat lewat tiga sudut pandang";
-"Generate light, dark, and high-contrast variants, check WCAG contrast, and see how it looks with color vision deficiency." = "Buat varian terang, gelap, dan kontras tinggi, periksa kontras WCAG, dan lihat tampilannya bagi penderita gangguan penglihatan warna.";
-"Save and export" = "Simpan dan ekspor";
-"Save colors to your palette, then export a .colorset, SwiftUI or UIKit code, or one .xcassets catalog for Xcode." = "Simpan warna ke palet, lalu ekspor sebagai .colorset, kode SwiftUI atau UIKit, atau satu katalog .xcassets untuk Xcode.";
-"Custom fonts too" = "Font kustom juga";
-"Dynamic Type shows every text style at every size and writes the scaling code for your custom font." = "Dynamic Type menampilkan setiap gaya teks di setiap ukuran dan menulis kode penskalaan untuk font kustom Anda.";
-"You can open this guide again from the Help menu." = "Panduan ini bisa dibuka lagi dari menu Bantuan.";
-"Get Started" = "Mulai";
+"Step %lld of %lld" = "Langkah %1$lld dari %2$lld";
+"Pick a color for your app" = "Pilih warna untuk app Anda";
+"Choose one below, or open the color picker for your own brand color." = "Pilih salah satu di bawah, atau buka pemilih warna untuk warna merek Anda sendiri.";
+"Your own color" = "Warna Anda sendiri";
+"See it in every mode" = "Lihat di setiap mode";
+"TetraTint made a dark and a high-contrast version of your color. Switch between them." = "TetraTint membuat versi gelap dan versi kontras tinggi dari warna Anda. Beralihlah di antaranya.";
+"Mode" = "Mode";
+"Your color" = "Warna Anda";
+"Take it to your code" = "Bawa ke kode Anda";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Salin kodenya lalu tempel ke proyek Xcode Anda. Setiap mode berganti dengan sendirinya.";
+"Copy code" = "Salin kode";
+"Skip" = "Lewati";
+"Next" = "Lanjut";
+"Later" = "Nanti";
+"Save to palette and start" = "Simpan ke palet dan mulai";
+"Try it on your first visit" = "Coba sejak pertama dibuka";
+"The first time you open TetraTint, pick a color, see it in every mode, and copy the code." = "Saat pertama membuka TetraTint, pilih warna, lihat di setiap mode, lalu salin kodenya.";
 
 /* Tips */
 "Pick any color on screen" = "Ambil warna apa pun di layar";

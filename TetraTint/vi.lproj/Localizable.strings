@@ -177,17 +177,23 @@
 "Email the Developer…" = "Gửi email cho nhà phát triển…";
 
 /* Onboarding */
-"Accessibility work Apple doesn't do for your custom colors and fonts." = "Phần việc trợ năng mà Apple không làm sẵn cho màu và phông chữ tùy chỉnh của bạn.";
-"Start with one color" = "Bắt đầu từ một màu";
-"Type a hex value, use the color well, or pick any pixel on screen with the eyedropper. Every screen works on this same color." = "Nhập giá trị hex, dùng ô chọn màu, hoặc dùng ống nhỏ giọt để lấy bất kỳ điểm ảnh nào trên màn hình. Mọi màn hình đều làm việc với cùng màu này.";
-"Look at it through three lenses" = "Nhìn màu qua ba góc độ";
-"Generate light, dark, and high-contrast variants, check WCAG contrast, and see how it looks with color vision deficiency." = "Tạo biến thể sáng, tối và tương phản cao, kiểm tra độ tương phản WCAG, và xem màu trông thế nào với người khiếm khuyết thị giác màu.";
-"Save and export" = "Lưu và xuất";
-"Save colors to your palette, then export a .colorset, SwiftUI or UIKit code, or one .xcassets catalog for Xcode." = "Lưu màu vào bảng màu, rồi xuất thành .colorset, mã SwiftUI hoặc UIKit, hay một catalog .xcassets cho Xcode.";
-"Custom fonts too" = "Cả phông chữ tùy chỉnh";
-"Dynamic Type shows every text style at every size and writes the scaling code for your custom font." = "Dynamic Type hiển thị mọi kiểu văn bản ở mọi cỡ chữ và tạo mã co giãn cho phông chữ tùy chỉnh của bạn.";
-"You can open this guide again from the Help menu." = "Bạn có thể mở lại hướng dẫn này từ menu Trợ giúp.";
-"Get Started" = "Bắt đầu";
+"Step %lld of %lld" = "Bước %1$lld/%2$lld";
+"Pick a color for your app" = "Chọn một màu cho ứng dụng của bạn";
+"Choose one below, or open the color picker for your own brand color." = "Chọn một màu bên dưới, hoặc mở bộ chọn màu để lấy màu thương hiệu của bạn.";
+"Your own color" = "Màu của riêng bạn";
+"See it in every mode" = "Xem ở mọi chế độ";
+"TetraTint made a dark and a high-contrast version of your color. Switch between them." = "TetraTint đã tạo bản tối và bản tương phản cao cho màu của bạn. Hãy chuyển qua lại để xem.";
+"Mode" = "Chế độ";
+"Your color" = "Màu của bạn";
+"Take it to your code" = "Đưa vào mã của bạn";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Sao chép mã rồi dán vào dự án Xcode. Mỗi chế độ sẽ tự đổi màu.";
+"Copy code" = "Sao chép mã";
+"Skip" = "Bỏ qua";
+"Next" = "Tiếp";
+"Later" = "Để sau";
+"Save to palette and start" = "Lưu vào bảng màu và bắt đầu";
+"Try it on your first visit" = "Thử ngay lần đầu mở";
+"The first time you open TetraTint, pick a color, see it in every mode, and copy the code." = "Lần đầu mở TetraTint, bạn chọn một màu, xem nó ở mọi chế độ và sao chép mã.";
 
 /* Tips */
 "Pick any color on screen" = "Lấy bất kỳ màu nào trên màn hình";

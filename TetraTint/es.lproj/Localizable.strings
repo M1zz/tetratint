@@ -177,17 +177,23 @@
 "Email the Developer…" = "Escribir al desarrollador…";
 
 /* Onboarding */
-"Accessibility work Apple doesn't do for your custom colors and fonts." = "El trabajo de accesibilidad que Apple no hace por tus colores y fuentes personalizados.";
-"Start with one color" = "Empieza con un color";
-"Type a hex value, use the color well, or pick any pixel on screen with the eyedropper. Every screen works on this same color." = "Escribe un valor hex, usa el selector de color o toma cualquier píxel de la pantalla con el gotero. Todas las pantallas trabajan con este mismo color.";
-"Look at it through three lenses" = "Míralo desde tres perspectivas";
-"Generate light, dark, and high-contrast variants, check WCAG contrast, and see how it looks with color vision deficiency." = "Genera variantes clara, oscura y de alto contraste, revisa el contraste con WCAG y mira cómo se ve con deficiencia de visión del color.";
-"Save and export" = "Guarda y exporta";
-"Save colors to your palette, then export a .colorset, SwiftUI or UIKit code, or one .xcassets catalog for Xcode." = "Guarda los colores en tu paleta y luego expórtalos como .colorset, código SwiftUI o UIKit, o un solo catálogo .xcassets para Xcode.";
-"Custom fonts too" = "También fuentes personalizadas";
-"Dynamic Type shows every text style at every size and writes the scaling code for your custom font." = "Dynamic Type muestra cada estilo de texto en todos los tamaños y escribe el código de escalado para tu fuente personalizada.";
-"You can open this guide again from the Help menu." = "Puedes volver a abrir esta guía desde el menú Ayuda.";
-"Get Started" = "Comenzar";
+"Step %lld of %lld" = "Paso %1$lld de %2$lld";
+"Pick a color for your app" = "Elige un color para tu app";
+"Choose one below, or open the color picker for your own brand color." = "Elige uno de abajo o abre el selector de color para usar el color de tu marca.";
+"Your own color" = "Tu propio color";
+"See it in every mode" = "Míralo en cada modo";
+"TetraTint made a dark and a high-contrast version of your color. Switch between them." = "TetraTint creó una versión oscura y otra de alto contraste de tu color. Cambia entre ellas.";
+"Mode" = "Modo";
+"Your color" = "Tu color";
+"Take it to your code" = "Llévalo a tu código";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Copia el código y pégalo en tu proyecto de Xcode. Cada modo cambia por sí solo.";
+"Copy code" = "Copiar código";
+"Skip" = "Omitir";
+"Next" = "Siguiente";
+"Later" = "Más tarde";
+"Save to palette and start" = "Guardar en la paleta y empezar";
+"Try it on your first visit" = "Pruébalo la primera vez";
+"The first time you open TetraTint, pick a color, see it in every mode, and copy the code." = "La primera vez que abras TetraTint, elige un color, míralo en cada modo y copia el código.";
 
 /* Tips */
 "Pick any color on screen" = "Toma cualquier color de la pantalla";

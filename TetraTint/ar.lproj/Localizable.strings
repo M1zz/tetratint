@@ -179,17 +179,23 @@
 "Email the Developer…" = "راسل المطوّر عبر البريد…";
 
 /* Onboarding */
-"Accessibility work Apple doesn't do for your custom colors and fonts." = "يتولى عنك أعمال إمكانية الوصول التي لا تقوم بها Apple لألوانك وخطوطك المخصصة.";
-"Start with one color" = "ابدأ بلون واحد";
-"Type a hex value, use the color well, or pick any pixel on screen with the eyedropper. Every screen works on this same color." = "اكتب قيمة hex أو استخدم منتقي الألوان أو التقط أي نقطة على الشاشة بالقطّارة. كل الشاشات تعمل على هذا اللون نفسه.";
-"Look at it through three lenses" = "افحصه من ثلاث زوايا";
-"Generate light, dark, and high-contrast variants, check WCAG contrast, and see how it looks with color vision deficiency." = "أنشئ أنماط الوضع الفاتح والداكن والتباين العالي، وافحص التباين وفق WCAG، وشاهد كيف يبدو لمن لديه قصور في رؤية الألوان.";
-"Save and export" = "احفظ وصدّر";
-"Save colors to your palette, then export a .colorset, SwiftUI or UIKit code, or one .xcassets catalog for Xcode." = "احفظ الألوان في لوحتك، ثم صدّرها ملف ⁨.colorset⁩ أو شيفرة SwiftUI وUIKit أو كتالوج ⁨.xcassets⁩ واحدًا لـ Xcode.";
-"Custom fonts too" = "والخطوط المخصصة أيضًا";
-"Dynamic Type shows every text style at every size and writes the scaling code for your custom font." = "تعرض شاشة Dynamic Type كل أنماط النص بكل الأحجام، وتكتب شيفرة تغيير الحجم لخطك المخصص.";
-"You can open this guide again from the Help menu." = "يمكنك فتح هذا الدليل مجددًا من قائمة المساعدة.";
-"Get Started" = "ابدأ الآن";
+"Step %lld of %lld" = "الخطوة %1$lld من %2$lld";
+"Pick a color for your app" = "اختر لونًا لتطبيقك";
+"Choose one below, or open the color picker for your own brand color." = "اختر لونًا من الأسفل، أو افتح منتقي الألوان لاختيار لون علامتك التجارية.";
+"Your own color" = "لونك الخاص";
+"See it in every mode" = "شاهده في كل وضع";
+"TetraTint made a dark and a high-contrast version of your color. Switch between them." = "أنشأ TetraTint نسخة داكنة ونسخة عالية التباين من لونك. بدّل بينهما.";
+"Mode" = "الوضع";
+"Your color" = "لونك";
+"Take it to your code" = "انقله إلى الكود";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "انسخ الكود والصقه في مشروع Xcode الخاص بك. يتبدّل كل وضع تلقائيًا.";
+"Copy code" = "نسخ الكود";
+"Skip" = "تخطٍّ";
+"Next" = "التالي";
+"Later" = "لاحقًا";
+"Save to palette and start" = "حفظ في لوحة الألوان والبدء";
+"Try it on your first visit" = "جرّبه من أول مرة";
+"The first time you open TetraTint, pick a color, see it in every mode, and copy the code." = "عند فتح TetraTint لأول مرة، اختر لونًا وشاهده في كل وضع وانسخ الكود.";
 
 /* Tips */
 "Pick any color on screen" = "التقط أي لون على الشاشة";

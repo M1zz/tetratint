@@ -177,17 +177,23 @@
 "Email the Developer…" = "Geliştiriciye E-posta Gönder…";
 
 /* Onboarding */
-"Accessibility work Apple doesn't do for your custom colors and fonts." = "Apple’ın özel renkleriniz ve yazı tipleriniz için yapmadığı erişilebilirlik işini sizin yerinize yapar.";
-"Start with one color" = "Tek bir renkle başlayın";
-"Type a hex value, use the color well, or pick any pixel on screen with the eyedropper. Every screen works on this same color." = "Bir hex değeri yazın, renk kutusunu kullanın ya da damlalıkla ekrandaki herhangi bir pikseli seçin. Tüm ekranlar bu tek renk üzerinde çalışır.";
-"Look at it through three lenses" = "Üç farklı mercekten bakın";
-"Generate light, dark, and high-contrast variants, check WCAG contrast, and see how it looks with color vision deficiency." = "Açık, koyu ve yüksek kontrastlı varyantlar oluşturun, WCAG kontrastını denetleyin ve rengin renk görme bozukluğunda nasıl göründüğüne bakın.";
-"Save and export" = "Kaydedin ve dışa aktarın";
-"Save colors to your palette, then export a .colorset, SwiftUI or UIKit code, or one .xcassets catalog for Xcode." = "Renkleri paletinize kaydedin, ardından bir .colorset, SwiftUI veya UIKit kodu ya da Xcode için tek bir .xcassets kataloğu dışa aktarın.";
-"Custom fonts too" = "Özel yazı tipleri de var";
-"Dynamic Type shows every text style at every size and writes the scaling code for your custom font." = "Dynamic Type her metin stilini her boyutta gösterir ve özel yazı tipiniz için ölçekleme kodunu yazar.";
-"You can open this guide again from the Help menu." = "Bu rehberi Yardım menüsünden yeniden açabilirsiniz.";
-"Get Started" = "Başla";
+"Step %lld of %lld" = "Adım %1$lld/%2$lld";
+"Pick a color for your app" = "Uygulaman için bir renk seç";
+"Choose one below, or open the color picker for your own brand color." = "Aşağıdan birini seç ya da renk seçiciyi açıp kendi marka rengini seç.";
+"Your own color" = "Kendi rengin";
+"See it in every mode" = "Her modda gör";
+"TetraTint made a dark and a high-contrast version of your color. Switch between them." = "TetraTint, rengin için koyu ve yüksek kontrastlı birer sürüm hazırladı. Aralarında geçiş yap.";
+"Mode" = "Mod";
+"Your color" = "Rengin";
+"Take it to your code" = "Koduna taşı";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Kodu kopyala ve Xcode projene yapıştır. Her mod kendiliğinden değişir.";
+"Copy code" = "Kodu kopyala";
+"Skip" = "Atla";
+"Next" = "İleri";
+"Later" = "Sonra";
+"Save to palette and start" = "Palete kaydet ve başla";
+"Try it on your first visit" = "İlk açılışta hemen dene";
+"The first time you open TetraTint, pick a color, see it in every mode, and copy the code." = "TetraTint’i ilk açtığında bir renk seçip onu her modda görebilir ve kodunu kopyalayabilirsin.";
 
 /* Tips */
 "Pick any color on screen" = "Ekrandaki herhangi bir rengi seçin";
