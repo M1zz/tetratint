@@ -3,6 +3,158 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.49.1
+
+### 앱스토어 (영어 en-US)
+
+Cleaner screens with no repeated text
+Save now fits in narrow windows
+The quick question window looks new
+
+### 앱스토어 (한국어 ko)
+
+화면마다 겹치던 설명을 덜어 더 깔끔해졌어요
+좁은 창에서도 저장 단추가 잘리지 않아요
+짧은 질문 창이 새 모습으로 바뀌었어요
+
+### 앱스토어 (영국 영어 en-GB)
+
+Tidier screens with no repeated text
+Save now fits in narrow windows
+The quick question window looks new
+
+### 앱스토어 (중국어 간체 zh-Hans)
+
+去掉重复的说明文字，界面更简洁
+窄窗口中保存按钮也不会被截断
+简短提问窗口换上了新外观
+
+### 앱스토어 (중국어 번체 zh-Hant)
+
+移除重複的說明文字，畫面更簡潔
+視窗變窄時儲存按鈕也不會被截斷
+簡短提問視窗換上了新外觀
+
+### 앱스토어 (일본어 ja)
+
+重複していた説明を減らし画面がすっきりしました
+狭いウインドウでも保存ボタンが切れません
+ひとこと質問の画面が新しくなりました
+
+### 앱스토어 (러시아어 ru)
+
+Экраны стали чище без повторов
+Кнопка сохранения видна в узком окне
+Окно короткого вопроса обновилось
+
+### 앱스토어 (스페인어 멕시코 es-MX)
+
+Pantallas limpias, sin textos repetidos
+Guardar ya cabe en ventanas angostas
+Nueva ventana de preguntas rápidas
+
+### 앱스토어 (독일어 de-DE)
+
+Klarere Ansichten ohne doppelte Texte
+Sichern passt in schmale Fenster
+Das Fenster für Kurzfragen sieht neu aus
+
+### 앱스토어 (프랑스어 fr-FR)
+
+Des écrans plus nets, sans texte répété
+Enregistrer tient en fenêtre étroite
+Nouvelle fenêtre de question rapide
+
+### 앱스토어 (이탈리아어 it)
+
+Schermate pulite, senza ripetizioni
+Salva ora sta nelle finestre strette
+Finestra delle domande rapide rinnovata
+
+### 앱스토어 (포르투갈어 브라질 pt-BR)
+
+Telas mais limpas, sem textos repetidos
+Salvar agora cabe em janelas estreitas
+Nova janela de perguntas rápidas
+
+### 앱스토어 (태국어 th)
+
+หน้าจอดูสะอาดตาขึ้น ไม่มีข้อความซ้ำ
+ปุ่มบันทึกไม่ถูกตัดแม้หน้าต่างแคบ
+หน้าต่างคำถามสั้นมีหน้าตาใหม่
+
+### 앱스토어 (베트남어 vi)
+
+Màn hình gọn gàng hơn, bớt chữ lặp lại
+Nút Lưu không còn bị cắt khi cửa sổ hẹp
+Cửa sổ câu hỏi nhanh có giao diện mới
+
+### 앱스토어 (체코어 cs)
+
+Přehlednější obrazovky bez opakování
+Uložit se vejde i do úzkého okna
+Okno rychlé otázky má nový vzhled
+
+### 앱스토어 (덴마크어 da)
+
+Renere skærme uden gentaget tekst
+Knappen Gem passer nu i smalle vinduer
+Nyt vindue til hurtige spørgsmål
+
+### 앱스토어 (그리스어 el)
+
+Πιο καθαρές οθόνες χωρίς επαναλήψεις
+Η Αποθήκευση χωρά σε στενά παράθυρα
+Νέο παράθυρο γρήγορης ερώτησης
+
+### 앱스토어 (핀란드어 fi)
+
+Selkeämmät näkymät ilman toistoa
+Tallenna mahtuu nyt kapeaan ikkunaan
+Pikakysymysikkuna sai uuden ilmeen
+
+### 앱스토어 (인도네시아어 id)
+
+Layar lebih rapi tanpa teks berulang
+Simpan kini muat di jendela sempit
+Jendela pertanyaan singkat tampil baru
+
+### 앱스토어 (노르웨이어 no)
+
+Ryddigere skjermer uten gjentatt tekst
+Arkiver får plass i smale vinduer
+Nytt vindu for korte spørsmål
+
+### 앱스토어 (네덜란드어 nl-NL)
+
+Rustiger schermen zonder herhaalde tekst
+De bewaarknop past nu in smalle vensters
+Nieuw venster voor snelle vragen
+
+### 앱스토어 (폴란드어 pl)
+
+Czytelniejsze ekrany bez powtórzeń
+Zapisz mieści się w wąskim oknie
+Okno szybkiego pytania ma nowy wygląd
+
+### 앱스토어 (스웨덴어 sv)
+
+Renare skärmar utan upprepad text
+Knappen Spara får plats i smala fönster
+Nytt fönster för snabbfrågor
+
+### 앱스토어 (터키어 tr)
+
+Tekrarlar kalktı, ekranlar sadeleşti
+Kaydet düğmesi dar pencereye de sığıyor
+Kısa soru penceresi yeni görünümünde
+
+### 앱스토어 (아랍어 ar)
+
+شاشات أوضح بلا نصوص مكررة
+زر الحفظ يظهر كاملا في النوافذ الضيقة
+نافذة الأسئلة السريعة بمظهر جديد
+
 ## 1.0.5
 
 ### App Store (English, en)
