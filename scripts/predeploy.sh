@@ -14,12 +14,25 @@ set -e
 ROOT="$(git rev-parse --show-toplevel 2>/dev/null || pwd)"
 cd "$ROOT"
 
+# Xcode 계정 로그인이 풀려 있어도 서명되게 App Store Connect API 키로 인증한다
+# (DeployBar 아카이브와 같은 키 — fastlane-shared/asc.env). 키가 없으면 Xcode 계정에 맡긴다.
+AUTH=""
+ASC_ENV="$HOME/Documents/workspace/fastlane-shared/asc.env"
+if [ -f "$ASC_ENV" ]; then
+  . "$ASC_ENV"
+  KEY="$HOME/.appstoreconnect/private_keys/AuthKey_${ASC_KEY_ID}.p8"
+  [ -f "$KEY" ] || KEY="$(eval echo "${ASC_KEY_PATH:-}")"
+  if [ -n "$ASC_KEY_ID" ] && [ -n "$ASC_ISSUER_ID" ] && [ -f "$KEY" ]; then
+    AUTH="-authenticationKeyPath $KEY -authenticationKeyID $ASC_KEY_ID -authenticationKeyIssuerID $ASC_ISSUER_ID"
+  fi
+fi
+
 echo "🧪 단위 테스트 (TetraTintTests)"
 xcodebuild test \
   -project TetraTint.xcodeproj \
   -scheme TetraTint \
   -destination 'platform=macOS' \
-  -allowProvisioningUpdates \
+  -allowProvisioningUpdates $AUTH \
   -quiet
 
 echo "🔨 Release 빌드 (TetraTint)"
@@ -28,7 +41,7 @@ xcodebuild build \
   -scheme TetraTint \
   -configuration Release \
   -destination 'platform=macOS' \
-  -allowProvisioningUpdates \
+  -allowProvisioningUpdates $AUTH \
   -quiet
 
 echo ""
