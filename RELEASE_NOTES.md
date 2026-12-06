@@ -3,6 +3,158 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.50.1
+
+### 앱스토어 (영어 en-US)
+
+Fixed a rare crash with certain colors
+Colors are calculated more reliably
+Smoother and more stable overall
+
+### 앱스토어 (한국어 ko)
+
+색을 계산하다 드물게 꺼지던 문제를 고쳤어요
+색 계산이 더 정확하고 안정적이에요
+전반적으로 더 안정적으로 움직여요
+
+### 앱스토어 (영국 영어 en-GB)
+
+Fixed a rare crash with certain colours
+Colours are calculated more reliably
+Smoother and more stable overall
+
+### 앱스토어 (중국어 간체 zh-Hans)
+
+修复了计算颜色时偶尔闪退的问题
+颜色计算更可靠
+整体运行更稳定
+
+### 앱스토어 (중국어 번체 zh-Hant)
+
+修正了計算顏色時偶爾閃退的問題
+顏色計算更可靠
+整體運作更穩定
+
+### 앱스토어 (일본어 ja)
+
+色の計算中にまれに終了する問題を修正しました
+色の計算がより確実になりました
+全体的に動作がより安定しました
+
+### 앱스토어 (러시아어 ru)
+
+Исправлен редкий сбой при расчёте цветов
+Цвета рассчитываются надёжнее
+Приложение работает стабильнее
+
+### 앱스토어 (스페인어 멕시코 es-MX)
+
+Corregimos un cierre raro con los colores
+El cálculo de colores es más fiable
+Funciona de forma más estable
+
+### 앱스토어 (독일어 de-DE)
+
+Seltenen Absturz bei Farben behoben
+Farben werden zuverlässiger berechnet
+Läuft insgesamt stabiler
+
+### 앱스토어 (프랑스어 fr-FR)
+
+Un plantage rare lié aux couleurs corrigé
+Un calcul des couleurs plus fiable
+Un fonctionnement plus stable
+
+### 앱스토어 (이탈리아어 it)
+
+Risolto un raro blocco con i colori
+Calcolo dei colori più affidabile
+Funzionamento più stabile
+
+### 앱스토어 (포르투갈어 브라질 pt-BR)
+
+Corrigida uma falha rara com as cores
+Cálculo de cores mais confiável
+Funcionamento mais estável
+
+### 앱스토어 (태국어 th)
+
+แก้ปัญหาแอปปิดเองขณะคำนวณสีซึ่งพบได้น้อย
+คำนวณสีได้แม่นยำและเสถียรขึ้น
+ทำงานเสถียรขึ้นโดยรวม
+
+### 앱스토어 (베트남어 vi)
+
+Sửa lỗi hiếm gặp làm thoát khi tính màu
+Màu được tính ổn định hơn
+Hoạt động ổn định hơn
+
+### 앱스토어 (체코어 cs)
+
+Opraven vzácný pád při výpočtu barev
+Barvy se počítají spolehlivěji
+Celkově stabilnější chod
+
+### 앱스토어 (덴마크어 da)
+
+Rettede et sjældent nedbrud med farver
+Farver beregnes mere pålideligt
+Kører mere stabilt
+
+### 앱스토어 (그리스어 el)
+
+Διορθώθηκε σπάνιο κλείσιμο στα χρώματα
+Τα χρώματα υπολογίζονται πιο αξιόπιστα
+Πιο σταθερή λειτουργία
+
+### 앱스토어 (핀란드어 fi)
+
+Korjattu harvinainen kaatuminen väreissä
+Värit lasketaan luotettavammin
+Toimii kaikkiaan vakaammin
+
+### 앱스토어 (인도네시아어 id)
+
+Memperbaiki crash langka pada warna
+Warna dihitung dengan lebih andal
+Berjalan lebih stabil
+
+### 앱스토어 (노르웨이어 no)
+
+Rettet et sjeldent krasj med farger
+Farger beregnes mer pålitelig
+Kjører mer stabilt
+
+### 앱스토어 (네덜란드어 nl-NL)
+
+Zeldzame crash bij kleuren verholpen
+Kleuren worden betrouwbaarder berekend
+Werkt over het geheel stabieler
+
+### 앱스토어 (폴란드어 pl)
+
+Naprawiono rzadki błąd przy kolorach
+Kolory są obliczane pewniej
+Stabilniejsze działanie
+
+### 앱스토어 (스웨덴어 sv)
+
+Åtgärdade en sällsynt krasch med färger
+Färger beräknas mer tillförlitligt
+Fungerar stabilare
+
+### 앱스토어 (터키어 tr)
+
+Renk hesabındaki nadir çökme giderildi
+Renkler daha güvenilir hesaplanıyor
+Genel olarak daha kararlı çalışıyor
+
+### 앱스토어 (아랍어 ar)
+
+إصلاح توقف نادر عند حساب الألوان
+حساب الألوان أصبح أكثر موثوقية
+أداء أكثر ثباتًا
+
 ## 2026.49.1
 
 ### 앱스토어 (영어 en-US)
