@@ -104,7 +104,7 @@ enum VariantDeriver {
         let dark = deriveDark(from: baseHSL)
         return AppearanceSet(
             light: base.hexString,
-            lightHighContrast: deriveLightHC(from: baseHSL, baseHex: base.hexString),
+            lightHighContrast: deriveLightHC(from: baseHSL, base: base),
             dark: dark.rgb.hexString,
             darkHighContrast: deriveDarkHC(from: dark)
         )
@@ -118,13 +118,13 @@ enum VariantDeriver {
         )
     }
 
-    private static func deriveLightHC(from hsl: HSL, baseHex: String) -> String {
+    private static func deriveLightHC(from hsl: HSL, base: RGB) -> String {
         let white = RGB(r: 255, g: 255, b: 255)
         var l = hsl.l
         let s = (hsl.s + 8).clamped(0, 100)
         // Already accessible colors still get a small nudge, matching how
         // Apple's accessible variants are visibly stronger than the defaults.
-        if WCAG.contrast(RGB(hex: baseHex)!, white) >= 4.5 {
+        if WCAG.contrast(base, white) >= 4.5 {
             l = (l - 5).clamped(3, 100)
         }
         var candidate = HSL(h: hsl.h, s: s, l: l)

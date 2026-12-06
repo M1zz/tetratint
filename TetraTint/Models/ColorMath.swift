@@ -117,8 +117,9 @@ enum WCAG {
 // MARK: - Helpers
 
 extension Double {
+    /// NaN 은 lo 로 — 뒤따르는 Int(...) 변환이 NaN 에서 멈추지 않게.
     func clamped(_ lo: Double, _ hi: Double) -> Double {
-        Swift.min(Swift.max(self, lo), hi)
+        isNaN ? lo : Swift.min(Swift.max(self, lo), hi)
     }
 }
 
