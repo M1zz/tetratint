@@ -49,7 +49,7 @@ Smoother and more stable overall
 
 ### 앱스토어 (스페인어 멕시코 es-MX)
 
-Corregimos un cierre raro con los colores
+Corregimos un cierre raro con colores
 El cálculo de colores es más fiable
 Funciona de forma más estable
 
@@ -61,7 +61,7 @@ Läuft insgesamt stabiler
 
 ### 앱스토어 (프랑스어 fr-FR)
 
-Un plantage rare lié aux couleurs corrigé
+Plantage rare lié aux couleurs corrigé
 Un calcul des couleurs plus fiable
 Un fonctionnement plus stable
 
