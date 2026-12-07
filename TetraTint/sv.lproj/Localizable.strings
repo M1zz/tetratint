@@ -177,17 +177,23 @@
 "Email the Developer…" = "Mejla utvecklaren …";
 
 /* Onboarding */
-"Accessibility work Apple doesn't do for your custom colors and fonts." = "Tillgänglighetsarbetet som Apple inte gör åt dina egna färger och typsnitt.";
-"Start with one color" = "Börja med en färg";
-"Type a hex value, use the color well, or pick any pixel on screen with the eyedropper. Every screen works on this same color." = "Skriv ett hex-värde, använd färgrutan eller välj valfri pixel på skärmen med pipetten. Alla skärmar arbetar med just den här färgen.";
-"Look at it through three lenses" = "Se den genom tre linser";
-"Generate light, dark, and high-contrast variants, check WCAG contrast, and see how it looks with color vision deficiency." = "Skapa ljusa, mörka och högkontrastvarianter, kontrollera WCAG-kontrasten och se hur färgen ser ut vid nedsatt färgseende.";
-"Save and export" = "Spara och exportera";
-"Save colors to your palette, then export a .colorset, SwiftUI or UIKit code, or one .xcassets catalog for Xcode." = "Spara färgerna i paletten och exportera sedan en .colorset, SwiftUI- eller UIKit-kod, eller en .xcassets-katalog för Xcode.";
-"Custom fonts too" = "Egna typsnitt också";
-"Dynamic Type shows every text style at every size and writes the scaling code for your custom font." = "Dynamic Type visar varje textstil i varje storlek och skriver skalningskoden för ditt egna typsnitt.";
-"You can open this guide again from the Help menu." = "Du kan öppna den här guiden igen från hjälpmenyn.";
-"Get Started" = "Kom igång";
+"Step %lld of %lld" = "Steg %1$lld av %2$lld";
+"Pick a color for your app" = "Välj en färg till din app";
+"Choose one below, or open the color picker for your own brand color." = "Välj en nedan eller öppna färgväljaren för din egen varumärkesfärg.";
+"Your own color" = "Egen färg";
+"See it in every mode" = "Se den i alla lägen";
+"TetraTint made a dark and a high-contrast version of your color. Switch between them." = "TetraTint har gjort en mörk version och en version med hög kontrast av din färg. Växla mellan dem.";
+"Mode" = "Läge";
+"Your color" = "Din färg";
+"Take it to your code" = "Ta med den till din kod";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Kopiera koden och klistra in den i ditt Xcode-projekt. Varje läge växlar av sig självt.";
+"Copy code" = "Kopiera koden";
+"Skip" = "Hoppa över";
+"Next" = "Nästa";
+"Later" = "Senare";
+"Save to palette and start" = "Spara i paletten och börja";
+"Try it on your first visit" = "Prova direkt första gången";
+"The first time you open TetraTint, pick a color, see it in every mode, and copy the code." = "Första gången du öppnar TetraTint väljer du en färg, ser den i alla lägen och kopierar koden.";
 
 /* Tips */
 "Pick any color on screen" = "Hämta valfri färg från skärmen";

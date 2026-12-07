@@ -177,17 +177,23 @@
 "Email the Developer…" = "寄電子郵件給開發者⋯";
 
 /* Onboarding */
-"Accessibility work Apple doesn't do for your custom colors and fonts." = "Apple 不會替自訂色彩與字體處理的輔助使用工作，交給 TetraTint。";
-"Start with one color" = "從一個顏色開始";
-"Type a hex value, use the color well, or pick any pixel on screen with the eyedropper. Every screen works on this same color." = "輸入 hex 值、使用顏色選取器，或用滴管點選螢幕上的任何一點。所有畫面都會共用這個顏色。";
-"Look at it through three lenses" = "從三個角度檢視";
-"Generate light, dark, and high-contrast variants, check WCAG contrast, and see how it looks with color vision deficiency." = "產生淺色、深色與高對比版本，檢查 WCAG 對比，並看看色覺異常者眼中的樣子。";
-"Save and export" = "儲存並匯出";
-"Save colors to your palette, then export a .colorset, SwiftUI or UIKit code, or one .xcassets catalog for Xcode." = "將顏色儲存到色票後，可匯出 .colorset、SwiftUI 或 UIKit 程式碼，或是供 Xcode 使用的 .xcassets 目錄。";
-"Custom fonts too" = "自訂字體也沒問題";
-"Dynamic Type shows every text style at every size and writes the scaling code for your custom font." = "「動態字體」畫面會以各種大小呈現所有文字樣式，並為你的自訂字體產生縮放程式碼。";
-"You can open this guide again from the Help menu." = "之後可以從「說明」選單再次開啟這份導覽。";
-"Get Started" = "開始使用";
+"Step %lld of %lld" = "第 %1$lld 步，共 %2$lld 步";
+"Pick a color for your app" = "為你的 App 選一個顏色";
+"Choose one below, or open the color picker for your own brand color." = "從下方選一個，或打開顏色選擇器挑選你的品牌色。";
+"Your own color" = "自選顏色";
+"See it in every mode" = "在各種模式下查看";
+"TetraTint made a dark and a high-contrast version of your color. Switch between them." = "TetraTint 已為這個顏色產生深色版和高對比版。切換看看吧。";
+"Mode" = "模式";
+"Your color" = "你的顏色";
+"Take it to your code" = "帶進你的程式碼";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "拷貝程式碼並貼到 Xcode 專案中。各個模式會自動切換。";
+"Copy code" = "拷貝程式碼";
+"Skip" = "略過";
+"Next" = "下一步";
+"Later" = "稍後";
+"Save to palette and start" = "儲存到色票並開始";
+"Try it on your first visit" = "第一次打開就能上手";
+"The first time you open TetraTint, pick a color, see it in every mode, and copy the code." = "第一次打開 TetraTint 時，可以選顏色、查看各模式效果並拷貝程式碼。";
 
 /* Tips */
 "Pick any color on screen" = "取得螢幕上的任何顏色";

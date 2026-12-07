@@ -177,17 +177,23 @@
 "Email the Developer…" = "Email the Developer…";
 
 /* Onboarding */
-"Accessibility work Apple doesn't do for your custom colors and fonts." = "Accessibility work Apple doesn't do for your custom colours and fonts.";
-"Start with one color" = "Start with one colour";
-"Type a hex value, use the color well, or pick any pixel on screen with the eyedropper. Every screen works on this same color." = "Type a hex value, use the colour well, or pick any pixel on screen with the eyedropper. Every screen works on this same colour.";
-"Look at it through three lenses" = "Look at it through three lenses";
-"Generate light, dark, and high-contrast variants, check WCAG contrast, and see how it looks with color vision deficiency." = "Generate light, dark, and high-contrast variants, check WCAG contrast, and see how it looks with colour vision deficiency.";
-"Save and export" = "Save and export";
-"Save colors to your palette, then export a .colorset, SwiftUI or UIKit code, or one .xcassets catalog for Xcode." = "Save colours to your palette, then export a .colorset, SwiftUI or UIKit code, or one .xcassets catalog for Xcode.";
-"Custom fonts too" = "Custom fonts too";
-"Dynamic Type shows every text style at every size and writes the scaling code for your custom font." = "Dynamic Type shows every text style at every size and writes the scaling code for your custom font.";
-"You can open this guide again from the Help menu." = "You can open this guide again from the Help menu.";
-"Get Started" = "Get Started";
+"Step %lld of %lld" = "Step %1$lld of %2$lld";
+"Pick a color for your app" = "Pick a colour for your app";
+"Choose one below, or open the color picker for your own brand color." = "Choose one below, or open the colour picker for your own brand colour.";
+"Your own color" = "Your own colour";
+"See it in every mode" = "See it in every mode";
+"TetraTint made a dark and a high-contrast version of your color. Switch between them." = "TetraTint made a dark and a high-contrast version of your colour. Switch between them.";
+"Mode" = "Mode";
+"Your color" = "Your colour";
+"Take it to your code" = "Take it to your code";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Copy the code and paste it into your Xcode project. Every mode switches on its own.";
+"Copy code" = "Copy code";
+"Skip" = "Skip";
+"Next" = "Next";
+"Later" = "Later";
+"Save to palette and start" = "Save to palette and start";
+"Try it on your first visit" = "Try it on your first visit";
+"The first time you open TetraTint, pick a color, see it in every mode, and copy the code." = "The first time you open TetraTint, pick a colour, see it in every mode and copy the code.";
 
 /* Tips */
 "Pick any color on screen" = "Pick any colour on screen";

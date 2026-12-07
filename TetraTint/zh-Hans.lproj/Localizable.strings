@@ -177,17 +177,23 @@
 "Email the Developer…" = "给开发者发邮件…";
 
 /* Onboarding */
-"Accessibility work Apple doesn't do for your custom colors and fonts." = "为你的自定义颜色和字体，补上 Apple 没有代劳的无障碍工作。";
-"Start with one color" = "从一种颜色开始";
-"Type a hex value, use the color well, or pick any pixel on screen with the eyedropper. Every screen works on this same color." = "输入 hex 值，使用颜色面板，或用吸管在屏幕上任意取色。所有页面都围绕这同一种颜色工作。";
-"Look at it through three lenses" = "用三种视角检视";
-"Generate light, dark, and high-contrast variants, check WCAG contrast, and see how it looks with color vision deficiency." = "生成浅色、深色和高对比度变体，检查 WCAG 对比度，并查看色觉缺陷用户眼中的效果。";
-"Save and export" = "存储并导出";
-"Save colors to your palette, then export a .colorset, SwiftUI or UIKit code, or one .xcassets catalog for Xcode." = "将颜色存入调色板，再导出为 .colorset、SwiftUI 或 UIKit 代码，或导出供 Xcode 使用的 .xcassets 目录。";
-"Custom fonts too" = "自定义字体同样适用";
-"Dynamic Type shows every text style at every size and writes the scaling code for your custom font." = "“动态字体”页面可查看所有文本样式在各种字号下的效果，并为你的自定义字体生成缩放代码。";
-"You can open this guide again from the Help menu." = "你可以随时在“帮助”菜单中重新打开此引导。";
-"Get Started" = "开始使用";
+"Step %lld of %lld" = "第 %1$lld 步，共 %2$lld 步";
+"Pick a color for your app" = "为你的 App 选一个颜色";
+"Choose one below, or open the color picker for your own brand color." = "从下面选一个，或打开颜色选择器挑选你的品牌色。";
+"Your own color" = "自选颜色";
+"See it in every mode" = "在各种模式下查看";
+"TetraTint made a dark and a high-contrast version of your color. Switch between them." = "TetraTint 已为这个颜色生成深色版和高对比度版。切换看看吧。";
+"Mode" = "模式";
+"Your color" = "你的颜色";
+"Take it to your code" = "带进你的代码";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "拷贝代码并粘贴到 Xcode 项目中。各个模式会自动切换。";
+"Copy code" = "拷贝代码";
+"Skip" = "跳过";
+"Next" = "下一步";
+"Later" = "稍后";
+"Save to palette and start" = "存入调色板并开始";
+"Try it on your first visit" = "首次打开即可上手";
+"The first time you open TetraTint, pick a color, see it in every mode, and copy the code." = "首次打开 TetraTint 时，可以选颜色、查看各模式效果并拷贝代码。";
 
 /* Tips */
 "Pick any color on screen" = "在屏幕上随意取色";

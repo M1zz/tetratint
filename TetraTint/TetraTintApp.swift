@@ -83,7 +83,8 @@ struct TetraTintApp: App {
         // 전부 실패해도 앱 동작에는 영향이 없다. (macOS 에서 MetricKit 진단은 LeeoKit 안에서 no-op.)
         LeeoKit.bootstrap(TetraTintSpec.self, flags: TetraTintFlag.self)
         satisfactionPromptEnabled = LeeoRemoteFlags.isEnabled(TetraTintFlag.satisfactionPromptEnabled)
-        TetraTintTips.configure()
+        // 팁 말풍선은 첫 실행 안내가 끝난 뒤에 켠다 (→ ContentView.onChange(hasSeenOnboarding)).
+        if UserDefaults.standard.bool(forKey: OnboardingState.storageKey) { TetraTintTips.configure() }
     }
 
     var body: some Scene {
@@ -128,6 +129,8 @@ struct ContentView: View {
     @StateObject private var fly = FlyOverlayModel()
     @AppStorage(OnboardingState.storageKey) private var hasSeenOnboarding = false
     @State private var showOnboarding = false
+    /// 새 설치에서 저절로 뜬 안내만 끝냄 · 건너뜀을 센다 (도움말로 다시 연 것은 세지 않는다).
+    @State private var reportsOnboarding = false
     /// 구독 졸업 제안 (구독 6개월째 · 갱신 7일 전에 한 번씩).
     @State private var showGraduation = false
     private let purchases = PurchaseManager.shared
@@ -166,12 +169,11 @@ struct ContentView: View {
         }
         // Scale every semantic text style up one step so the whole app reads larger.
         .dynamicTypeSize(.xLarge)
-        .sheet(isPresented: $showOnboarding, onDismiss: {
-            hasSeenOnboarding = true
-            // 허브 품질 탭의 온보딩 줄 — 새 설치 중 안내를 지나 들어온 몫.
-            LeeoAnalyticsCenter.track(.custom(name: "onboarding_completed", parameters: [:]))
-        }) {
-            TetraTintOnboardingView { showOnboarding = false }
+        .sheet(isPresented: $showOnboarding) {
+            TetraTintOnboardingView(onFinish: finishOnboarding)
+                .environmentObject(store)
+                .environmentObject(appState)
+                .interactiveDismissDisabled()
                 .arabicLayout()
         }
         .sheet(item: $appState.paywall) { feature in
@@ -194,14 +196,28 @@ struct ContentView: View {
             if purchases.takeGraduationOffer() { showGraduation = true }
         }
         .onAppear {
-            guard !hasSeenOnboarding else { return }
+            guard !hasSeenOnboarding, !OnboardingState.isAutomatedLaunch else { return }
             // People who already saved colors before this guide existed know the app.
-            if store.items.isEmpty { showOnboarding = true } else { hasSeenOnboarding = true }
+            if store.items.isEmpty {
+                reportsOnboarding = true
+                showOnboarding = true
+            } else {
+                hasSeenOnboarding = true
+            }
         }
         .onChange(of: hasSeenOnboarding) { seen in
             // Help ▸ Welcome to TetraTint (or Settings) asks for the guide again.
-            if !seen { showOnboarding = true }
+            if seen { TetraTintTips.configure() } else { showOnboarding = true }
         }
+    }
+
+    /// 허브 품질 탭의 온보딩 줄 — 새 설치 중 안내를 끝까지 지났는지, 건너뛰었는지.
+    private func finishOnboarding(skipped: Bool) {
+        showOnboarding = false
+        hasSeenOnboarding = true
+        guard reportsOnboarding else { return }
+        reportsOnboarding = false
+        LeeoAnalyticsCenter.track(.custom(name: skipped ? "onboarding_skipped" : "onboarding_completed", parameters: [:]))
     }
 
     private var splitView: some View {

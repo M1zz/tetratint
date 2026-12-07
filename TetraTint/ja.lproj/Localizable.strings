@@ -177,17 +177,23 @@
 "Email the Developer…" = "開発者にメールを送る…";
 
 /* Onboarding */
-"Accessibility work Apple doesn't do for your custom colors and fonts." = "Appleがカスタムカラーやカスタムフォントに対しては行ってくれないアクセシビリティ対応を、お任せください。";
-"Start with one color" = "まずは1色から";
-"Type a hex value, use the color well, or pick any pixel on screen with the eyedropper. Every screen works on this same color." = "hex値を入力するか、カラーウェルを使うか、スポイトで画面上の好きな1ピクセルを選びます。すべての画面が、この1色をもとに動作します。";
-"Look at it through three lenses" = "3つの視点で確認";
-"Generate light, dark, and high-contrast variants, check WCAG contrast, and see how it looks with color vision deficiency." = "ライト、ダーク、ハイコントラストのバリエーションを作成し、WCAGのコントラストをチェックして、色覚特性のある人の見え方も確認できます。";
-"Save and export" = "保存して書き出し";
-"Save colors to your palette, then export a .colorset, SwiftUI or UIKit code, or one .xcassets catalog for Xcode." = "色をパレットに保存したら、.colorset、SwiftUIやUIKitのコード、またはXcode用の.xcassetsカタログ1つにまとめて書き出せます。";
-"Custom fonts too" = "カスタムフォントにも対応";
-"Dynamic Type shows every text style at every size and writes the scaling code for your custom font." = "Dynamic Typeの画面では、すべてのテキストスタイルをすべてのサイズで確認でき、カスタムフォント用の拡大縮小コードも生成できます。";
-"You can open this guide again from the Help menu." = "このガイドは、ヘルプメニューからいつでも開き直せます。";
-"Get Started" = "はじめる";
+"Step %lld of %lld" = "ステップ %1$lld/%2$lld";
+"Pick a color for your app" = "アプリの色を選びましょう";
+"Choose one below, or open the color picker for your own brand color." = "下から1つ選ぶか、カラーピッカーでブランドカラーを選んでください。";
+"Your own color" = "自分で選ぶ";
+"See it in every mode" = "すべてのモードで確認";
+"TetraTint made a dark and a high-contrast version of your color. Switch between them." = "TetraTintがこの色のダーク版とハイコントラスト版を作りました。切り替えてみましょう。";
+"Mode" = "モード";
+"Your color" = "あなたの色";
+"Take it to your code" = "コードに取り込む";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "コードをコピーしてXcodeプロジェクトに貼り付けてください。モードに合わせて自動で切り替わります。";
+"Copy code" = "コードをコピー";
+"Skip" = "スキップ";
+"Next" = "次へ";
+"Later" = "あとで";
+"Save to palette and start" = "パレットに保存して始める";
+"Try it on your first visit" = "初回起動で試せるガイド";
+"The first time you open TetraTint, pick a color, see it in every mode, and copy the code." = "TetraTintを初めて開いたときに、色を選び、モードごとの見え方を確かめ、コードをコピーできます。";
 
 /* Tips */
 "Pick any color on screen" = "画面上の好きな色を取得";
