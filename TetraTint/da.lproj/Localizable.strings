@@ -306,3 +306,20 @@
 "Original" = "Original";
 "Preview in use" = "Se i brug";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "Se farven i brug, som den er, og som personer med farvesvaghed eller farveblindhed ser den";
+
+/* Siri · 단축어: 대비 계산 */
+"Check Contrast" = "Tjek kontrast";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "Beregner WCAG-kontrastforholdet mellem to farver angivet som hex-tekst, fx #1A73E8, og fortæller, om tekst består.";
+"Text Color" = "Tekstfarve";
+"Hex text, like #1A73E8 or 1A73E8" = "Hex-tekst, fx #1A73E8 eller 1A73E8";
+"What’s the hex code of the text color?" = "Hvad er hex-koden for tekstfarven?";
+"Background Color" = "Baggrundsfarve";
+"Hex text, like #FFFFFF or FFF" = "Hex-tekst, fx #FFFFFF eller FFF";
+"What’s the hex code of the background color?" = "Hvad er hex-koden for baggrundsfarven?";
+"Contrast of ${foreground} on ${background}" = "Kontrast for ${foreground} på ${background}";
+"%@:1 — passes AAA for all text." = "%@:1 — består AAA for al tekst.";
+"%@:1 — passes AA for body text." = "%@:1 — består AA for brødtekst.";
+"%@:1 — passes AA for large text only." = "%@:1 — består kun AA for stor tekst.";
+"%@:1 — not enough contrast for text." = "%@:1 — for lidt kontrast til tekst.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Genveje er en del af TetraTint Pro. Åbn TetraTint for at se abonnementerne.";
+"“%@” isn’t a hex color. Try something like #1A73E8." = "“%@” er ikke en hex-farve. Prøv fx #1A73E8.";

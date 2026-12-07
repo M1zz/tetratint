@@ -306,3 +306,20 @@
 "Original" = "Originál";
 "Preview in use" = "Náhled v použití";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "Podívejte se na barvu v použití, jak skutečně vypadá a jak ji vidí lidé s barvoslabostí nebo barvoslepostí";
+
+/* Siri · 단축어: 대비 계산 */
+"Check Contrast" = "Zkontrolovat kontrast";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "Spočítá kontrastní poměr WCAG mezi dvěma barvami zadanými jako hex text, třeba #1A73E8, a řekne, zda text vyhoví.";
+"Text Color" = "Barva textu";
+"Hex text, like #1A73E8 or 1A73E8" = "Hex text, třeba #1A73E8 nebo 1A73E8";
+"What’s the hex code of the text color?" = "Jaký je hex kód barvy textu?";
+"Background Color" = "Barva pozadí";
+"Hex text, like #FFFFFF or FFF" = "Hex text, třeba #FFFFFF nebo FFF";
+"What’s the hex code of the background color?" = "Jaký je hex kód barvy pozadí?";
+"Contrast of ${foreground} on ${background}" = "Kontrast ${foreground} na ${background}";
+"%@:1 — passes AAA for all text." = "%@:1 — vyhovuje AAA pro veškerý text.";
+"%@:1 — passes AA for body text." = "%@:1 — vyhovuje AA pro běžný text.";
+"%@:1 — passes AA for large text only." = "%@:1 — vyhovuje AA jen pro velký text.";
+"%@:1 — not enough contrast for text." = "%@:1 — na text je kontrast příliš nízký.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Zkratky jsou součástí TetraTint Pro. Otevřete TetraTint a podívejte se na tarify.";
+"“%@” isn’t a hex color. Try something like #1A73E8." = "„%@“ není hex barva. Zkuste třeba #1A73E8.";

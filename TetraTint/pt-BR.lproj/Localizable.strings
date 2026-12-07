@@ -306,3 +306,20 @@
 "Original" = "Original";
 "Preview in use" = "Ver em uso";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "Veja a cor em uso, como ela é e como pessoas com visão de cores fraca ou daltonismo a veem";
+
+/* Siri · 단축어: 대비 계산 */
+"Check Contrast" = "Verificar contraste";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "Calcula o contraste WCAG entre duas cores em texto hexadecimal, como #1A73E8, e diz se o texto passa.";
+"Text Color" = "Cor do texto";
+"Hex text, like #1A73E8 or 1A73E8" = "Texto hexadecimal, como #1A73E8 ou 1A73E8";
+"What’s the hex code of the text color?" = "Qual é o código hex da cor do texto?";
+"Background Color" = "Cor de fundo";
+"Hex text, like #FFFFFF or FFF" = "Texto hexadecimal, como #FFFFFF ou FFF";
+"What’s the hex code of the background color?" = "Qual é o código hex da cor de fundo?";
+"Contrast of ${foreground} on ${background}" = "Contraste de ${foreground} sobre ${background}";
+"%@:1 — passes AAA for all text." = "%@:1 — passa no AAA para todo texto.";
+"%@:1 — passes AA for body text." = "%@:1 — passa no AA para texto normal.";
+"%@:1 — passes AA for large text only." = "%@:1 — passa no AA só para texto grande.";
+"%@:1 — not enough contrast for text." = "%@:1 — contraste insuficiente para texto.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Atalhos fazem parte do TetraTint Pro. Abra o TetraTint para ver os planos.";
+"“%@” isn’t a hex color. Try something like #1A73E8." = "“%@” não é uma cor hex. Tente algo como #1A73E8.";

@@ -306,3 +306,20 @@
 "Original" = "Origineel";
 "Preview in use" = "Bekijken in gebruik";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "Bekijk de kleur in gebruik, zoals hij is en zoals mensen met kleurzwakte of kleurenblindheid hem zien";
+
+/* Siri · 단축어: 대비 계산 */
+"Check Contrast" = "Contrast controleren";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "Berekent de WCAG-contrastverhouding tussen twee kleuren als hex-tekst, zoals #1A73E8, en vertelt of tekst voldoet.";
+"Text Color" = "Tekstkleur";
+"Hex text, like #1A73E8 or 1A73E8" = "Hex-tekst, zoals #1A73E8 of 1A73E8";
+"What’s the hex code of the text color?" = "Wat is de hexcode van de tekstkleur?";
+"Background Color" = "Achtergrondkleur";
+"Hex text, like #FFFFFF or FFF" = "Hex-tekst, zoals #FFFFFF of FFF";
+"What’s the hex code of the background color?" = "Wat is de hexcode van de achtergrondkleur?";
+"Contrast of ${foreground} on ${background}" = "Contrast van ${foreground} op ${background}";
+"%@:1 — passes AAA for all text." = "%@:1 — voldoet aan AAA voor alle tekst.";
+"%@:1 — passes AA for body text." = "%@:1 — voldoet aan AA voor gewone tekst.";
+"%@:1 — passes AA for large text only." = "%@:1 — voldoet alleen aan AA voor grote tekst.";
+"%@:1 — not enough contrast for text." = "%@:1 — te weinig contrast voor tekst.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Opdrachten horen bij TetraTint Pro. Open TetraTint om de abonnementen te zien.";
+"“%@” isn’t a hex color. Try something like #1A73E8." = "‘%@’ is geen hexkleur. Probeer iets als #1A73E8.";

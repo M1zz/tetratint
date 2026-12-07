@@ -3,3 +3,7 @@
 "Pick a color from screen in ${applicationName}" = "Επιλογή χρώματος από την οθόνη στο ${applicationName}";
 "Open ${section} in ${applicationName}" = "Άνοιγμα ${section} στο ${applicationName}";
 "Show ${applicationName} ${section}" = "Εμφάνιση ${section} στο ${applicationName}";
+
+/* 대비 계산 */
+"Check contrast in ${applicationName}" = "Έλεγξε την αντίθεση στο ${applicationName}";
+"Calculate contrast with ${applicationName}" = "Υπολόγισε την αντίθεση με το ${applicationName}";

@@ -212,3 +212,23 @@ final class PaletteStoreTests: XCTestCase {
         XCTAssertTrue(PaletteStore().items.isEmpty)
     }
 }
+
+/// Siri "TetraTint 대비 계산" 의 판정 — WCAG 2 경계값.
+final class ContrastLevelTests: XCTestCase {
+    func testLevelsAtWCAGThresholds() {
+        XCTAssertEqual(WCAG.level(21), .aaa)
+        XCTAssertEqual(WCAG.level(7), .aaa)
+        XCTAssertEqual(WCAG.level(6.99), .aa)
+        XCTAssertEqual(WCAG.level(4.5), .aa)
+        XCTAssertEqual(WCAG.level(4.499), .aa)      // 보이는 값 4.50 으로 판정
+        XCTAssertEqual(WCAG.level(4.49), .aaLarge)
+        XCTAssertEqual(WCAG.level(3), .aaLarge)
+        XCTAssertEqual(WCAG.level(2.99), .fail)
+    }
+
+    func testHexTextPairs() {
+        XCTAssertEqual(WCAG.contrast(hex: "#000", hex: "FFFFFF"), 21, accuracy: 0.001)
+        XCTAssertEqual(WCAG.level(WCAG.contrast(hex: "#777777", hex: "#FFFFFF")), .aaLarge)   // 4.48:1
+        XCTAssertNil(RGB(hex: "blue"))
+    }
+}

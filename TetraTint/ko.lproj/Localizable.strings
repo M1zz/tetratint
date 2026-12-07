@@ -306,3 +306,20 @@
 "Original" = "원래 색";
 "Preview in use" = "미리 보기";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "화면에 쓰인 색을 원래 모습과 색약이나 색맹인 사람에게 보이는 모습으로 나란히 봅니다";
+
+/* Siri · 단축어: 대비 계산 */
+"Check Contrast" = "대비 계산";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "#1A73E8 같은 hex 글로 받은 두 색의 WCAG 대비를 계산하고, 텍스트 기준을 통과하는지 알려 줍니다.";
+"Text Color" = "텍스트 색";
+"Hex text, like #1A73E8 or 1A73E8" = "#1A73E8 이나 1A73E8 같은 hex 글";
+"What’s the hex code of the text color?" = "텍스트 색의 hex 코드가 뭐예요?";
+"Background Color" = "배경 색";
+"Hex text, like #FFFFFF or FFF" = "#FFFFFF 나 FFF 같은 hex 글";
+"What’s the hex code of the background color?" = "배경 색의 hex 코드가 뭐예요?";
+"Contrast of ${foreground} on ${background}" = "${background} 위 ${foreground} 대비";
+"%@:1 — passes AAA for all text." = "%@:1 — 모든 텍스트가 AAA를 통과해요.";
+"%@:1 — passes AA for body text." = "%@:1 — 본문 텍스트가 AA를 통과해요.";
+"%@:1 — passes AA for large text only." = "%@:1 — 큰 텍스트만 AA를 통과해요.";
+"%@:1 — not enough contrast for text." = "%@:1 — 텍스트에 쓰기엔 대비가 모자라요.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "단축어는 TetraTint Pro에서 열려요. TetraTint를 열어 요금제를 확인해 주세요.";
+"“%@” isn’t a hex color. Try something like #1A73E8." = "hex 색이 아니에요: %@. #1A73E8 처럼 말해 주세요.";

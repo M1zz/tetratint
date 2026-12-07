@@ -112,6 +112,18 @@ enum WCAG {
         guard let ca = RGB(hex: a), let cb = RGB(hex: b) else { return 1 }
         return contrast(ca, cb)
     }
+
+    /// 글자에 대한 WCAG 2 판정. AAA 7:1 · AA 4.5:1 · 큰 글자 AA 3:1.
+    enum Level: Equatable { case aaa, aa, aaLarge, fail }
+
+    static func level(_ ratio: Double) -> Level {
+        // 보이는 값(소수 둘째 자리)으로 판정한다 — 4.499 가 "4.50:1 · 미달" 로 읽히지 않게.
+        let shown = (ratio * 100).rounded() / 100
+        if shown >= 7 { return .aaa }
+        if shown >= 4.5 { return .aa }
+        if shown >= 3 { return .aaLarge }
+        return .fail
+    }
 }
 
 // MARK: - Helpers

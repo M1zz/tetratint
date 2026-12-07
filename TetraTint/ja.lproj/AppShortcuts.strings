@@ -3,3 +3,7 @@
 "Pick a color from screen in ${applicationName}" = "${applicationName}で画面から色を取得";
 "Open ${section} in ${applicationName}" = "${applicationName}で${section}を開く";
 "Show ${applicationName} ${section}" = "${applicationName}の${section}を表示";
+
+/* 대비 계산 */
+"Check contrast in ${applicationName}" = "${applicationName}でコントラストを計算";
+"Calculate contrast with ${applicationName}" = "${applicationName}で2色のコントラスト比を出して";

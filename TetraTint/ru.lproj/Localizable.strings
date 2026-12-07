@@ -306,3 +306,20 @@
 "Original" = "Оригинал";
 "Preview in use" = "Предпросмотр в интерфейсе";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "Посмотрите, как цвет выглядит в интерфейсе на самом деле и как его видят люди с ослабленным цветовым зрением или цветовой слепотой";
+
+/* Siri · 단축어: 대비 계산 */
+"Check Contrast" = "Проверить контраст";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "Вычисляет контраст WCAG между двумя цветами в виде hex‑текста (например, #1A73E8) и сообщает, проходит ли текст.";
+"Text Color" = "Цвет текста";
+"Hex text, like #1A73E8 or 1A73E8" = "Hex‑текст, например #1A73E8 или 1A73E8";
+"What’s the hex code of the text color?" = "Какой hex‑код у цвета текста?";
+"Background Color" = "Цвет фона";
+"Hex text, like #FFFFFF or FFF" = "Hex‑текст, например #FFFFFF или FFF";
+"What’s the hex code of the background color?" = "Какой hex‑код у цвета фона?";
+"Contrast of ${foreground} on ${background}" = "Контраст ${foreground} на ${background}";
+"%@:1 — passes AAA for all text." = "%@:1 — проходит AAA для любого текста.";
+"%@:1 — passes AA for body text." = "%@:1 — проходит AA для основного текста.";
+"%@:1 — passes AA for large text only." = "%@:1 — AA только для крупного текста.";
+"%@:1 — not enough contrast for text." = "%@:1 — контраста для текста недостаточно.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Быстрые команды доступны в TetraTint Pro. Откройте TetraTint, чтобы посмотреть тарифы.";
+"“%@” isn’t a hex color. Try something like #1A73E8." = "«%@» — это не hex‑цвет. Попробуйте, например, #1A73E8.";

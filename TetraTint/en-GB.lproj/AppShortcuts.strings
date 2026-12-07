@@ -3,3 +3,7 @@
 "Pick a color from screen in ${applicationName}" = "Pick a colour from the screen in ${applicationName}";
 "Open ${section} in ${applicationName}" = "Open ${section} in ${applicationName}";
 "Show ${applicationName} ${section}" = "Show ${applicationName} ${section}";
+
+/* 대비 계산 */
+"Check contrast in ${applicationName}" = "Check contrast in ${applicationName}";
+"Calculate contrast with ${applicationName}" = "Calculate contrast with ${applicationName}";

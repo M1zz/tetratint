@@ -306,3 +306,20 @@
 "Original" = "原色";
 "Preview in use" = "实际效果预览";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "查看颜色在界面中的实际效果，并与色弱或色盲人士看到的效果并排对比";
+
+/* Siri · 단축어: 대비 계산 */
+"Check Contrast" = "检查对比度";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "计算以 #1A73E8 这类十六进制文字给出的两种颜色的 WCAG 对比度，并告诉你文字是否达标。";
+"Text Color" = "文字颜色";
+"Hex text, like #1A73E8 or 1A73E8" = "十六进制文字，如 #1A73E8 或 1A73E8";
+"What’s the hex code of the text color?" = "文字颜色的十六进制代码是什么？";
+"Background Color" = "背景颜色";
+"Hex text, like #FFFFFF or FFF" = "十六进制文字，如 #FFFFFF 或 FFF";
+"What’s the hex code of the background color?" = "背景颜色的十六进制代码是什么？";
+"Contrast of ${foreground} on ${background}" = "${foreground} 在 ${background} 上的对比度";
+"%@:1 — passes AAA for all text." = "%@:1 — 所有文字都达到 AAA。";
+"%@:1 — passes AA for body text." = "%@:1 — 正文文字达到 AA。";
+"%@:1 — passes AA for large text only." = "%@:1 — 只有大号文字达到 AA。";
+"%@:1 — not enough contrast for text." = "%@:1 — 对比度不足，不适合文字。";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "快捷指令属于 TetraTint Pro。请打开 TetraTint 查看方案。";
+"“%@” isn’t a hex color. Try something like #1A73E8." = "“%@”不是十六进制颜色。请用 #1A73E8 这样的格式。";

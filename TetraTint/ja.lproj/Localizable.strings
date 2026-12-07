@@ -306,3 +306,20 @@
 "Original" = "元の色";
 "Preview in use" = "使用例をプレビュー";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "実際の画面での色を、元の見え方と色覚特性のある人の見え方で並べて確認します";
+
+/* Siri · 단축어: 대비 계산 */
+"Check Contrast" = "コントラストを計算";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "#1A73E8 のような16進テキストで受け取った2色の WCAG コントラスト比を計算し、テキストの基準を満たすか伝えます。";
+"Text Color" = "文字の色";
+"Hex text, like #1A73E8 or 1A73E8" = "#1A73E8 や 1A73E8 のような16進テキスト";
+"What’s the hex code of the text color?" = "文字の色の16進コードは？";
+"Background Color" = "背景の色";
+"Hex text, like #FFFFFF or FFF" = "#FFFFFF や FFF のような16進テキスト";
+"What’s the hex code of the background color?" = "背景の色の16進コードは？";
+"Contrast of ${foreground} on ${background}" = "${background} 上の ${foreground} のコントラスト";
+"%@:1 — passes AAA for all text." = "%@:1 — すべてのテキストで AAA を満たします。";
+"%@:1 — passes AA for body text." = "%@:1 — 本文テキストで AA を満たします。";
+"%@:1 — passes AA for large text only." = "%@:1 — 大きな文字だけ AA を満たします。";
+"%@:1 — not enough contrast for text." = "%@:1 — テキストにはコントラストが足りません。";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "ショートカットは TetraTint Pro で使えます。TetraTint を開いてプランをご確認ください。";
+"“%@” isn’t a hex color. Try something like #1A73E8." = "「%@」は16進カラーではありません。#1A73E8 のように指定してください。";

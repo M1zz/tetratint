@@ -3,3 +3,7 @@
 "Pick a color from screen in ${applicationName}" = "Взять цвет с экрана в ${applicationName}";
 "Open ${section} in ${applicationName}" = "Открыть ${section} в ${applicationName}";
 "Show ${applicationName} ${section}" = "Показать ${section} в ${applicationName}";
+
+/* 대비 계산 */
+"Check contrast in ${applicationName}" = "Проверь контраст в ${applicationName}";
+"Calculate contrast with ${applicationName}" = "Посчитай контраст в ${applicationName}";

@@ -306,3 +306,20 @@
 "Original" = "Màu gốc";
 "Preview in use" = "Xem trước khi dùng";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "Xem màu khi được dùng thực tế, đúng như vốn có và như người yếu màu hoặc mù màu nhìn thấy";
+
+/* Siri · 단축어: 대비 계산 */
+"Check Contrast" = "Kiểm tra độ tương phản";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "Tính tỷ lệ tương phản WCAG giữa hai màu dạng mã hex như #1A73E8 và cho biết chữ có đạt chuẩn không.";
+"Text Color" = "Màu chữ";
+"Hex text, like #1A73E8 or 1A73E8" = "Mã hex, như #1A73E8 hoặc 1A73E8";
+"What’s the hex code of the text color?" = "Mã hex của màu chữ là gì?";
+"Background Color" = "Màu nền";
+"Hex text, like #FFFFFF or FFF" = "Mã hex, như #FFFFFF hoặc FFF";
+"What’s the hex code of the background color?" = "Mã hex của màu nền là gì?";
+"Contrast of ${foreground} on ${background}" = "Tương phản của ${foreground} trên ${background}";
+"%@:1 — passes AAA for all text." = "%@:1 — đạt AAA cho mọi cỡ chữ.";
+"%@:1 — passes AA for body text." = "%@:1 — đạt AA cho chữ thường.";
+"%@:1 — passes AA for large text only." = "%@:1 — chỉ đạt AA cho chữ lớn.";
+"%@:1 — not enough contrast for text." = "%@:1 — không đủ tương phản cho chữ.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Phím tắt thuộc gói TetraTint Pro. Mở TetraTint để xem các gói.";
+"“%@” isn’t a hex color. Try something like #1A73E8." = "“%@” không phải màu hex. Hãy thử dạng #1A73E8.";

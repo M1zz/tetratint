@@ -3,3 +3,7 @@
 "Pick a color from screen in ${applicationName}" = "Lấy màu từ màn hình trong ${applicationName}";
 "Open ${section} in ${applicationName}" = "Mở ${section} trong ${applicationName}";
 "Show ${applicationName} ${section}" = "Hiển thị ${section} của ${applicationName}";
+
+/* 대비 계산 */
+"Check contrast in ${applicationName}" = "Kiểm tra tương phản trong ${applicationName}";
+"Calculate contrast with ${applicationName}" = "Tính độ tương phản bằng ${applicationName}";

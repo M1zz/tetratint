@@ -306,3 +306,20 @@
 "Original" = "สีต้นฉบับ";
 "Preview in use" = "ดูตัวอย่างการใช้งาน";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "ดูสีในการใช้งานจริง เทียบกันระหว่างสีจริงกับสีที่ผู้ตาบอดสีบางส่วนหรือผู้ตาบอดสีมองเห็น";
+
+/* Siri · 단축어: 대비 계산 */
+"Check Contrast" = "ตรวจคอนทราสต์";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "คำนวณอัตราคอนทราสต์ WCAG ของสองสีจากรหัส hex เช่น #1A73E8 แล้วบอกว่าข้อความผ่านเกณฑ์หรือไม่";
+"Text Color" = "สีข้อความ";
+"Hex text, like #1A73E8 or 1A73E8" = "รหัส hex เช่น #1A73E8 หรือ 1A73E8";
+"What’s the hex code of the text color?" = "สีข้อความมีรหัส hex อะไร";
+"Background Color" = "สีพื้นหลัง";
+"Hex text, like #FFFFFF or FFF" = "รหัส hex เช่น #FFFFFF หรือ FFF";
+"What’s the hex code of the background color?" = "สีพื้นหลังมีรหัส hex อะไร";
+"Contrast of ${foreground} on ${background}" = "คอนทราสต์ของ ${foreground} บน ${background}";
+"%@:1 — passes AAA for all text." = "%@:1 — ผ่าน AAA สำหรับข้อความทุกขนาด";
+"%@:1 — passes AA for body text." = "%@:1 — ผ่าน AA สำหรับข้อความเนื้อหา";
+"%@:1 — passes AA for large text only." = "%@:1 — ผ่าน AA เฉพาะข้อความขนาดใหญ่";
+"%@:1 — not enough contrast for text." = "%@:1 — คอนทราสต์ไม่พอสำหรับข้อความ";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "คำสั่งลัดอยู่ใน TetraTint Pro เปิด TetraTint เพื่อดูแผน";
+"“%@” isn’t a hex color. Try something like #1A73E8." = "“%@” ไม่ใช่สี hex ลองแบบ #1A73E8";

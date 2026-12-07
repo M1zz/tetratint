@@ -308,3 +308,20 @@
 "Original" = "اللون الأصلي";
 "Preview in use" = "معاينة في الواجهة";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "شاهد اللون داخل الواجهة كما هو، وكما يراه من لديه ضعف في رؤية الألوان أو عمى الألوان";
+
+/* Siri · 단축어: 대비 계산 */
+"Check Contrast" = "فحص التباين";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "يحسب نسبة التباين وفق WCAG بين لونين مكتوبين بصيغة hex مثل ⁨#1A73E8⁩، ويخبرك إن كان النص يجتاز المعيار.";
+"Text Color" = "لون النص";
+"Hex text, like #1A73E8 or 1A73E8" = "نص hex مثل ⁨#1A73E8⁩ أو ⁨1A73E8⁩";
+"What’s the hex code of the text color?" = "ما رمز hex للون النص؟";
+"Background Color" = "لون الخلفية";
+"Hex text, like #FFFFFF or FFF" = "نص hex مثل ⁨#FFFFFF⁩ أو ⁨FFF⁩";
+"What’s the hex code of the background color?" = "ما رمز hex للون الخلفية؟";
+"Contrast of ${foreground} on ${background}" = "تباين ${foreground} على ${background}";
+"%@:1 — passes AAA for all text." = "⁨%@:1⁩ — يجتاز AAA لكل النصوص.";
+"%@:1 — passes AA for body text." = "⁨%@:1⁩ — يجتاز AA للنص العادي.";
+"%@:1 — passes AA for large text only." = "⁨%@:1⁩ — يجتاز AA للنص الكبير فقط.";
+"%@:1 — not enough contrast for text." = "⁨%@:1⁩ — التباين غير كافٍ للنص.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "الاختصارات جزء من TetraTint Pro. افتح TetraTint لرؤية الخطط.";
+"“%@” isn’t a hex color. Try something like #1A73E8." = "«%@» ليس لونًا بصيغة hex. جرّب مثلًا ⁨#1A73E8⁩.";

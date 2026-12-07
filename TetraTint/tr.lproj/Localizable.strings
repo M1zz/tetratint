@@ -306,3 +306,20 @@
 "Original" = "Orijinal";
 "Preview in use" = "Kullanımda önizle";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "Rengi kullanımda, olduğu gibi ve renk zayıflığı ya da renk körlüğü olan kişilerin gördüğü gibi yan yana görün";
+
+/* Siri · 단축어: 대비 계산 */
+"Check Contrast" = "Kontrastı kontrol et";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "#1A73E8 gibi hex metin olarak verilen iki rengin WCAG kontrast oranını hesaplar ve metnin geçip geçmediğini söyler.";
+"Text Color" = "Metin rengi";
+"Hex text, like #1A73E8 or 1A73E8" = "#1A73E8 ya da 1A73E8 gibi hex metin";
+"What’s the hex code of the text color?" = "Metin renginin hex kodu ne?";
+"Background Color" = "Arka plan rengi";
+"Hex text, like #FFFFFF or FFF" = "#FFFFFF ya da FFF gibi hex metin";
+"What’s the hex code of the background color?" = "Arka plan renginin hex kodu ne?";
+"Contrast of ${foreground} on ${background}" = "${background} üzerinde ${foreground} kontrastı";
+"%@:1 — passes AAA for all text." = "%@:1 — tüm metinler için AAA’yı geçer.";
+"%@:1 — passes AA for body text." = "%@:1 — gövde metni için AA’yı geçer.";
+"%@:1 — passes AA for large text only." = "%@:1 — yalnızca büyük metin için AA’yı geçer.";
+"%@:1 — not enough contrast for text." = "%@:1 — metin için kontrast yetersiz.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Kestirmeler TetraTint Pro’ya dahildir. Planları görmek için TetraTint’i aç.";
+"“%@” isn’t a hex color. Try something like #1A73E8." = "“%@” bir hex renk değil. #1A73E8 gibi bir şey dene.";

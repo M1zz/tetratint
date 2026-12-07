@@ -3,3 +3,7 @@
 "Pick a color from screen in ${applicationName}" = "${applicationName}에서 화면 색 추출";
 "Open ${section} in ${applicationName}" = "${applicationName}에서 ${section} 열기";
 "Show ${applicationName} ${section}" = "${applicationName} ${section} 보기";
+
+/* 대비 계산 */
+"Check contrast in ${applicationName}" = "${applicationName}에서 대비 계산";
+"Calculate contrast with ${applicationName}" = "${applicationName}로 두 색 대비 알려줘";

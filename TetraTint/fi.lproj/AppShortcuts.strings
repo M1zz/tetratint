@@ -3,3 +3,7 @@
 "Pick a color from screen in ${applicationName}" = "Poimi väri näytöltä sovelluksessa ${applicationName}";
 "Open ${section} in ${applicationName}" = "Avaa ${section} sovelluksessa ${applicationName}";
 "Show ${applicationName} ${section}" = "Näytä ${applicationName} ${section}";
+
+/* 대비 계산 */
+"Check contrast in ${applicationName}" = "Tarkista kontrasti sovelluksessa ${applicationName}";
+"Calculate contrast with ${applicationName}" = "Laske kontrasti sovelluksella ${applicationName}";

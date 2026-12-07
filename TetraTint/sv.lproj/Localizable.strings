@@ -306,3 +306,20 @@
 "Original" = "Original";
 "Preview in use" = "Förhandsvisa i bruk";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "Se färgen i bruk, som den är och som personer med färgsvaghet eller färgblindhet ser den";
+
+/* Siri · 단축어: 대비 계산 */
+"Check Contrast" = "Kontrollera kontrast";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "Beräknar WCAG-kontrastförhållandet mellan två färger angivna som hex-text, till exempel #1A73E8, och berättar om text klarar kraven.";
+"Text Color" = "Textfärg";
+"Hex text, like #1A73E8 or 1A73E8" = "Hex-text, till exempel #1A73E8 eller 1A73E8";
+"What’s the hex code of the text color?" = "Vad är hex-koden för textfärgen?";
+"Background Color" = "Bakgrundsfärg";
+"Hex text, like #FFFFFF or FFF" = "Hex-text, till exempel #FFFFFF eller FFF";
+"What’s the hex code of the background color?" = "Vad är hex-koden för bakgrundsfärgen?";
+"Contrast of ${foreground} on ${background}" = "Kontrast för ${foreground} på ${background}";
+"%@:1 — passes AAA for all text." = "%@:1 — klarar AAA för all text.";
+"%@:1 — passes AA for body text." = "%@:1 — klarar AA för brödtext.";
+"%@:1 — passes AA for large text only." = "%@:1 — klarar AA bara för stor text.";
+"%@:1 — not enough contrast for text." = "%@:1 — för låg kontrast för text.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Genvägar ingår i TetraTint Pro. Öppna TetraTint för att se abonnemangen.";
+"“%@” isn’t a hex color. Try something like #1A73E8." = "”%@” är inte en hex-färg. Prova till exempel #1A73E8.";

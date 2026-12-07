@@ -306,3 +306,20 @@
 "Original" = "Αρχικό";
 "Preview in use" = "Προεπισκόπηση σε χρήση";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "Δείτε το χρώμα σε χρήση, όπως είναι και όπως το βλέπουν άτομα με μειωμένη χρωματική όραση ή αχρωματοψία";
+
+/* Siri · 단축어: 대비 계산 */
+"Check Contrast" = "Έλεγχος αντίθεσης";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "Υπολογίζει τον λόγο αντίθεσης WCAG ανάμεσα σε δύο χρώματα σε μορφή hex, όπως #1A73E8, και σου λέει αν το κείμενο περνά.";
+"Text Color" = "Χρώμα κειμένου";
+"Hex text, like #1A73E8 or 1A73E8" = "Κείμενο hex, όπως #1A73E8 ή 1A73E8";
+"What’s the hex code of the text color?" = "Ποιος είναι ο κωδικός hex του χρώματος κειμένου;";
+"Background Color" = "Χρώμα φόντου";
+"Hex text, like #FFFFFF or FFF" = "Κείμενο hex, όπως #FFFFFF ή FFF";
+"What’s the hex code of the background color?" = "Ποιος είναι ο κωδικός hex του χρώματος φόντου;";
+"Contrast of ${foreground} on ${background}" = "Αντίθεση του ${foreground} σε ${background}";
+"%@:1 — passes AAA for all text." = "%@:1 — περνά AAA για κάθε κείμενο.";
+"%@:1 — passes AA for body text." = "%@:1 — περνά AA για κανονικό κείμενο.";
+"%@:1 — passes AA for large text only." = "%@:1 — περνά AA μόνο για μεγάλο κείμενο.";
+"%@:1 — not enough contrast for text." = "%@:1 — η αντίθεση δεν αρκεί για κείμενο.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Οι Συντομεύσεις ανήκουν στο TetraTint Pro. Άνοιξε το TetraTint για να δεις τα πακέτα.";
+"“%@” isn’t a hex color. Try something like #1A73E8." = "Το «%@» δεν είναι χρώμα hex. Δοκίμασε κάτι σαν #1A73E8.";

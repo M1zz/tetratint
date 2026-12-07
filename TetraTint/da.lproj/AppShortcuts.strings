@@ -3,3 +3,7 @@
 "Pick a color from screen in ${applicationName}" = "Vælg en farve fra skærmen i ${applicationName}";
 "Open ${section} in ${applicationName}" = "Åbn ${section} i ${applicationName}";
 "Show ${applicationName} ${section}" = "Vis ${section} i ${applicationName}";
+
+/* 대비 계산 */
+"Check contrast in ${applicationName}" = "Tjek kontrast i ${applicationName}";
+"Calculate contrast with ${applicationName}" = "Beregn kontrast med ${applicationName}";

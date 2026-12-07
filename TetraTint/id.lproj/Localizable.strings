@@ -306,3 +306,20 @@
 "Original" = "Asli";
 "Preview in use" = "Pratinjau penggunaan";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "Lihat warna saat digunakan, seperti aslinya dan seperti yang dilihat orang dengan buta warna parsial atau buta warna";
+
+/* Siri · 단축어: 대비 계산 */
+"Check Contrast" = "Periksa kontras";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "Menghitung rasio kontras WCAG antara dua warna dalam teks hex, seperti #1A73E8, dan memberi tahu apakah teks lolos.";
+"Text Color" = "Warna teks";
+"Hex text, like #1A73E8 or 1A73E8" = "Teks hex, seperti #1A73E8 atau 1A73E8";
+"What’s the hex code of the text color?" = "Apa kode hex warna teksnya?";
+"Background Color" = "Warna latar";
+"Hex text, like #FFFFFF or FFF" = "Teks hex, seperti #FFFFFF atau FFF";
+"What’s the hex code of the background color?" = "Apa kode hex warna latarnya?";
+"Contrast of ${foreground} on ${background}" = "Kontras ${foreground} di atas ${background}";
+"%@:1 — passes AAA for all text." = "%@:1 — lolos AAA untuk semua teks.";
+"%@:1 — passes AA for body text." = "%@:1 — lolos AA untuk teks biasa.";
+"%@:1 — passes AA for large text only." = "%@:1 — lolos AA hanya untuk teks besar.";
+"%@:1 — not enough contrast for text." = "%@:1 — kontras tidak cukup untuk teks.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Pintasan termasuk dalam TetraTint Pro. Buka TetraTint untuk melihat paketnya.";
+"“%@” isn’t a hex color. Try something like #1A73E8." = "“%@” bukan warna hex. Coba seperti #1A73E8.";
