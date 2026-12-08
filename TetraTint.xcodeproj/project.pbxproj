@@ -97,6 +97,7 @@
 		F06064A412D0DA771A7033D3 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 97112E12F74B962618F747EB /* Localizable.strings */; };
 		F305E2EF5303648014914C73 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = D4713939951FD538CED80AE7 /* Localizable.strings */; };
 		F3EBC7978332C90BFD48588B /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = E84AB77C1E5D2B7009562F93 /* Localizable.strings */; };
+		FC696D77CDFDA4853F368C30 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = E7BB4E3D1261E000B7444FBB /* PrivacyInfo.xcprivacy */; };
 		FD91DB1DBCF7BFA717384342 /* ColorMathTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01DBAFD98538906C328B28B8 /* ColorMathTests.swift */; };
 /* End PBXBuildFile section */
 
@@ -173,6 +174,7 @@
 		DB684D194CF269FD4E12C0AF /* AppShortcuts.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = AppShortcuts.strings; path = ru.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
 		DE9EA715460FE43571D0BAA5 /* PurchaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseManager.swift; sourceTree = "<group>"; };
 		E7A5DAF0302F7D99CA2D343B /* GeneratorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneratorView.swift; sourceTree = "<group>"; };
+		E7BB4E3D1261E000B7444FBB /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		E84AB77C1E5D2B7009562F93 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = nl.lproj/Localizable.strings; sourceTree = "<group>"; };
 		E93E8E56DAB95E33EAD0FE82 /* AppShortcuts.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = AppShortcuts.strings; path = fr.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
 		E9A8357A8FC31F178F37F180 /* AppShortcuts.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = AppShortcuts.strings; path = fi.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
@@ -312,6 +314,7 @@
 				EBCAF320FB05F011EEF09241 /* Models */,
 				5725FADEC3EFD89E73A6142E /* Support */,
 				F92ACD76112E3BC7E823EF06 /* Views */,
+				E7BB4E3D1261E000B7444FBB /* PrivacyInfo.xcprivacy */,
 			);
 			path = TetraTint;
 			sourceTree = "<group>";
@@ -392,8 +395,6 @@
 			dependencies = (
 			);
 			name = TetraTintTests;
-			packageProductDependencies = (
-			);
 			productName = TetraTintTests;
 			productReference = 1D6EC2F451FB1BBAECA73E83 /* TetraTintTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -455,6 +456,7 @@
 				85F3329A5666EEBFD7D2DA61 /* XCRemoteSwiftPackageReference "LeeoKit" */,
 			);
 			preferredProjectObjectVersion = 77;
+			productRefGroup = 2CB2B0BE52D7225EFB596470 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -527,6 +529,7 @@
 				F3EBC7978332C90BFD48588B /* Localizable.strings in Resources */,
 				61CA3289CE8CABBF031E2639 /* Localizable.strings in Resources */,
 				DAAC26E6D2E04A72DFE21606 /* Localizable.stringsdict in Resources */,
+				FC696D77CDFDA4853F368C30 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
