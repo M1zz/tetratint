@@ -27,7 +27,7 @@ extension TetraTintSpec {
         .init(id: "a11y.motion", status: .building,
               title: NSLocalizedString("Reduced motion", comment: "Roadmap item: a11y.motion"),
               detail: NSLocalizedString("With Reduce Motion on, effects like colors flying into your palette get calmer.", comment: "Roadmap item detail: a11y.motion")),
-        .init(id: "onboarding", status: .building,
+        .init(id: "onboarding", status: .shipped("2026.50.2"),
               title: NSLocalizedString("Try it on your first visit", comment: "Roadmap item: onboarding"),
               detail: NSLocalizedString("The first time you open TetraTint, pick a color, see it in every mode, and copy the code.", comment: "Roadmap item detail: onboarding")),
         .init(id: "lang.more", status: .planned,

@@ -3,6 +3,158 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.50.2
+
+### App Store (English, en-US)
+
+A quick first-run guide gets you started
+Check color contrast with Siri
+Learn what you can ask Siri in the app
+
+### 앱스토어 (한국어, ko)
+
+처음 열면 세 단계로 쓰는 법을 알려 줘요
+Siri와 단축어로 두 색의 대비를 계산해요
+Siri에게 할 수 있는 말을 앱에서 알려 줘요
+
+### App Store (en-GB)
+
+A quick first-run guide gets you started
+Check colour contrast with Siri
+Learn what you can ask Siri in the app
+
+### App Store (Chinese Simplified, zh-Hans)
+
+首次打开时有三步上手引导
+可用 Siri 和快捷指令计算两色对比度
+App 内会提示可以对 Siri 说什么
+
+### App Store (Chinese Traditional, zh-Hant)
+
+首次開啟時有三步驟上手導覽
+可用 Siri 和捷徑計算兩色對比度
+App 內會提示可以對 Siri 說什麼
+
+### App Store (Japanese, ja)
+
+初回起動時に3ステップの使い方ガイドを表示
+Siriとショートカットで2色のコントラストを計算
+Siriへの話しかけ方をアプリでご案内します
+
+### App Store (Russian, ru)
+
+Короткое знакомство при первом запуске
+Контраст двух цветов через Siri
+Приложение подскажет, что сказать Siri
+
+### App Store (Spanish Mexico, es-MX)
+
+Guía rápida la primera vez que abres
+Calcula el contraste de colores con Siri
+La app te indica qué decirle a Siri
+
+### App Store (German, de-DE)
+
+Kurze Einführung beim ersten Start
+Farbkontrast mit Siri berechnen
+Die App zeigt, was du Siri sagen kannst
+
+### App Store (French, fr-FR)
+
+Un guide rapide au premier lancement
+Calculez le contraste avec Siri
+L’app vous dit quoi demander à Siri
+
+### App Store (Italian, it)
+
+Guida rapida alla prima apertura
+Calcola il contrasto dei colori con Siri
+L’app ti suggerisce cosa dire a Siri
+
+### App Store (Portuguese Brazil, pt-BR)
+
+Guia rápido na primeira vez que abrir
+Calcule o contraste de cores com a Siri
+O app mostra o que dizer à Siri
+
+### App Store (Thai, th)
+
+มีคู่มือเริ่มต้นสั้น ๆ เมื่อเปิดครั้งแรก
+คำนวณคอนทราสต์ของสองสีด้วย Siri
+แอปจะแนะนำว่าพูดกับ Siri ได้อย่างไร
+
+### App Store (Vietnamese, vi)
+
+Hướng dẫn nhanh khi mở lần đầu
+Tính độ tương phản hai màu bằng Siri
+Ứng dụng gợi ý câu để nói với Siri
+
+### App Store (Czech, cs)
+
+Krátký průvodce při prvním spuštění
+Kontrast dvou barev spočítá Siri
+Aplikace poradí, co říct Siri
+
+### App Store (Danish, da)
+
+En kort guide første gang du åbner appen
+Beregn farvekontrast med Siri
+Appen viser, hvad du kan sige til Siri
+
+### App Store (Greek, el)
+
+Σύντομος οδηγός στο πρώτο άνοιγμα
+Υπολογίστε την αντίθεση με το Siri
+Η εφαρμογή δείχνει τι να πείτε στο Siri
+
+### App Store (Finnish, fi)
+
+Lyhyt opastus ensimmäisellä kerralla
+Laske värien kontrasti Sirillä
+Appi kertoo, mitä Sirille voi sanoa
+
+### App Store (Indonesian, id)
+
+Panduan singkat saat pertama kali dibuka
+Hitung kontras dua warna dengan Siri
+App memberi tahu cara berbicara ke Siri
+
+### App Store (Norwegian, no)
+
+En kort guide første gang du åpner appen
+Beregn fargekontrast med Siri
+Appen viser hva du kan si til Siri
+
+### App Store (Dutch, nl-NL)
+
+Korte rondleiding bij de eerste start
+Bereken kleurcontrast met Siri
+De app toont wat je Siri kunt vragen
+
+### App Store (Polish, pl)
+
+Krótki samouczek na pierwszy start
+Oblicz kontrast dwóch kolorów z Siri
+Aplikacja podpowie, co powiedzieć Siri
+
+### App Store (Swedish, sv)
+
+En kort guide vid första starten
+Beräkna färgkontrast med Siri
+Appen visar vad du kan säga till Siri
+
+### App Store (Turkish, tr)
+
+İlk açılışta kısa bir başlangıç rehberi
+Siri ile iki rengin kontrastını hesapla
+Uygulama Siri’ye ne diyeceğini gösterir
+
+### App Store (Arabic, ar)
+
+دليل سريع عند فتح التطبيق لأول مرة
+احسب تباين لونين باستخدام Siri
+يوضّح التطبيق ما يمكنك قوله لـ Siri
+
 ## 2026.50.1
 
 ### 앱스토어 (영어 en-US)
