@@ -24,7 +24,7 @@ Dark & High-Contrast Colors
 
 ### 키워드
 
-colorblind,accessibility,WCAG,a11y,palette,checker,ratio,dynamic,type,font,picker,hex,developer
+colorblind,blind,accessibility,wcag,a11y,checker,dynamic,type,mode,swiftui,ui,palette,converter,tool
 
 ### 프로모션 텍스트
 
@@ -79,7 +79,7 @@ TetraTint: 접근성 디자인 도구
 
 ### 키워드
 
-색상대비,명도대비,대비검사,색맹,색약,색각이상,명암비,WCAG,웹접근성,컬러팔레트,다이나믹타입,글자크기,시스템컬러,컬러피커,색변환,개발자,스위프트,hex,색상표,브랜드컬러
+색상대비,명도대비,대비검사,색맹,색약,색각이상,명암비,WCAG,웹접근성,다크모드,앱개발,iOS개발,UI디자인,디자인툴,팔레트,색상코드,컬러,다이나믹타입,글자크기,컬러피커,개발자
 
 ### 프로모션 텍스트
 
@@ -359,7 +359,7 @@ TetraTint：色のアクセシビリティ
 
 ### 키워드
 
-色覚,色弱,色盲,コントラスト比,コントラストチェッカー,カラーパレット,スポイト,カラーピッカー,開発者,文字サイズ,フォント,カラーコード,配色,WCAG,hex,バリアフリー,シミュレーション
+色覚,色弱,色覚異常,色覚シミュレーション,コントラスト比,コントラストチェッカー,配色ツール,カラーツール,ダークモード,UIデザイン,デザインツール,色変換,カラーコード,配色,WCAG,hex
 
 ### 프로모션 텍스트
 
