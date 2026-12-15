@@ -82,6 +82,12 @@ enum Plan {
     static let proUpgradeID = "com.leeo.TetraTint.pro.upgrade"
     /// 구독 졸업: 구독 중인 사람에게만 보이는 Pro 평생.
     static let proGraduateID = "com.leeo.TetraTint.pro.graduate"
+    /// 구독 선물(소모성). 사면 받는 사람에게 그 구독의 무료 기간(1개월 · 1년)이 App Store 오퍼 코드로 간다.
+    /// 값은 같은 구독보다 20% 싸다(2026-12-15 결정). ⚠️ `saleProductIDs` · 권한 상품에 넣지 않는다 — 넣으면 선물을 산 사람이 그 칸이 된다.
+    static let giftPlusMonthlyID = "com.leeo.TetraTint.gift.plus.monthly"
+    static let giftPlusYearlyID = "com.leeo.TetraTint.gift.plus.yearly"
+    static let giftProMonthlyID = "com.leeo.TetraTint.gift.pro.monthly"
+    static let giftProYearlyID = "com.leeo.TetraTint.gift.pro.yearly"
 
     /// 개발자 응원하기. **기능을 열지 않는다** — 권한 목록에 넣지 않는다.
     static let tipProductIDs = ["com.leeo.TetraTint.tip.small",
