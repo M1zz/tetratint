@@ -26,11 +26,6 @@ struct TetraTintSettingsView: View {
                     NavigationLink(LeeoRoadmapText.entry) { RoadmapScreen() }
                     // 친구에게 소개하기 — App Store ID 가 없으면 그리지 않는다
                     LeeoShareAppLink<TetraTintSpec>()
-                    // 개발자 응원하기 — 판매 중인 팁이 있어야 선다
-                    LeeoTipJarLink<TetraTintSpec>(tipJar: purchases.tipJar)
-                    if let first = purchases.store.gifts.first, let last = purchases.store.gifts.last {
-                        GiftLink(first: first, last: last, gifts: purchases.store.gifts)
-                    }
                 } header: {
                     Text("Support")
                 }
@@ -51,7 +46,7 @@ struct TetraTintSettingsView: View {
         }
     }
 
-    /// 지금 쓰는 칸 · 요금제 보기 · 구독 관리 · 평생으로 바꾸기 · 구매 복원.
+    /// 지금 쓰는 칸 · 요금제 보기 · 구독 관리 · 평생으로 바꾸기 · 응원 · 선물 · 구매 복원.
     private var planSection: some View {
         Section {
             LabeledContent("Your plan", value: purchases.tier.title)
@@ -75,6 +70,11 @@ struct TetraTintSettingsView: View {
                     }
                 }
             }
+            // 개발자 응원하기: 판매 중인 팁이 있어야 선다
+            LeeoTipJarLink<TetraTintSpec>(tipJar: purchases.tipJar)
+            if let first = purchases.store.gifts.first, let last = purchases.store.gifts.last {
+                GiftLink(first: first, last: last, gifts: purchases.store.gifts)
+            }
             Button("Restore Purchases") {
                 Task {
                     restoreMessage = nil
@@ -88,7 +88,7 @@ struct TetraTintSettingsView: View {
                     .foregroundStyle(.secondary)
             }
         } header: {
-            Text("Plan")
+            Text(LeeoTipText.planSection)
         }
     }
 
