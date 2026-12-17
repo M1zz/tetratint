@@ -1,0 +1,122 @@
+{
+  "color-space-for-untagged-svg-colors": "display-p3",
+  "fill-specializations": [
+    {
+      "value": {
+        "linear-gradient": [
+          "display-p3:0.98039,0.98039,0.98824,1.00000",
+          "display-p3:0.92549,0.92549,0.94118,1.00000"
+        ],
+        "orientation": {
+          "start": {
+            "x": 0.5,
+            "y": 0
+          },
+          "stop": {
+            "x": 0.5,
+            "y": 1
+          }
+        }
+      }
+    },
+    {
+      "appearance": "dark",
+      "value": {
+        "linear-gradient": [
+          "display-p3:0.33333,0.33725,0.36863,1.00000",
+          "display-p3:0.23529,0.23922,0.26667,1.00000"
+        ],
+        "orientation": {
+          "start": {
+            "x": 0.5,
+            "y": 0
+          },
+          "stop": {
+            "x": 0.5,
+            "y": 1
+          }
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "layers": [
+        {
+          "glass": true,
+          "image-name-specializations": [
+            {
+              "value": "tile1.svg"
+            }
+          ],
+          "name": "tile1"
+        },
+        {
+          "glass": true,
+          "image-name-specializations": [
+            {
+              "value": "tile2.svg"
+            }
+          ],
+          "name": "tile2"
+        },
+        {
+          "glass": true,
+          "image-name-specializations": [
+            {
+              "value": "tile3.svg"
+            }
+          ],
+          "name": "tile3"
+        },
+        {
+          "glass": true,
+          "image-name-specializations": [
+            {
+              "value": "tile4.svg"
+            }
+          ],
+          "name": "tile4"
+        }
+      ],
+      "lighting": "individual",
+      "name": "tiles",
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": true,
+        "value": 0.2
+      }
+    },
+    {
+      "layers": [
+        {
+          "glass": false,
+          "image-name-specializations": [
+            {
+              "value": "half.svg"
+            }
+          ],
+          "name": "half"
+        }
+      ],
+      "lighting": "individual",
+      "name": "half",
+      "shadow": {
+        "kind": "none",
+        "opacity": 0
+      },
+      "specular": false,
+      "translucency": {
+        "enabled": false,
+        "value": 0.3
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}
