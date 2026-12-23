@@ -323,3 +323,22 @@
 "Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Zkratky jsou součástí TetraTint Pro. Otevřete TetraTint a podívejte se na tarify.";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "„%@“ není hex barva. Zkuste třeba #1A73E8.";
 "Send a Gift" = "Poslat dárek";
+
+/* Expert tools: two colors, menu bar, report, import */
+"Click a value to copy" = "Kliknutím hodnotu zkopírujete";
+"Show eyedropper in menu bar" = "Zobrazit kapátko v řádku nabídek";
+"Contrast between any two colors" = "Kontrast libovolných dvou barev";
+"Menu bar eyedropper" = "Kapátko v řádku nabídek";
+"Use closest passing color: %@" = "Použít nejbližší vyhovující barvu: %@";
+"Save report" = "Uložit zprávu";
+"Contrast report" = "Zpráva o kontrastu";
+"Import Xcode colors" = "Importovat barvy z Xcode";
+"No colors found. Choose an .xcassets or .colorset folder." = "Nenašly se žádné barvy. Vyberte složku .xcassets nebo .colorset.";
+"Use palette colors" = "Použít barvy z palety";
+
+/* Older eyes */
+"Aging eyes" = "Stárnoucí oči";
+"Yellowed lens, around age 75" = "Zažloutlá čočka, kolem 75 let";
+"Aging eyes simulation" = "Simulace stárnoucích očí";
+"Easy for older eyes too (7:1)" = "Dobře čitelné i pro starší oči (7:1)";
+"Hard for older eyes. Aim for 7:1." = "Pro starší oči hůř čitelné. Miřte na 7:1.";

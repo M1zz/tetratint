@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 /// Paste every color already used in an app and get a triage verdict:
 /// which colors are fine as-is, which need a High Contrast variant to
@@ -12,6 +13,9 @@ struct ContrastLens: View {
 
     @State private var input: String = "#007AFF\n#8E8E93\n#FFCC00\n#34C759"
     @State private var results: [AuditResult] = []
+    /// 작업 색을 맞대어 볼 배경색. 마지막으로 고른 색을 기억한다.
+    @AppStorage("tetratint.contrast.background") private var background = "#F2F2F7"
+    @State private var backgroundField = ""
     private let purchases = PurchaseManager.shared
 
     struct AuditResult: Identifiable {
@@ -24,6 +28,14 @@ struct ContrastLens: View {
             case passes            // 4.5:1 on its background already
             case needsHCVariant    // 3.0–4.5, fine for UI but text needs an HC variant
             case decorativeOnly    // below 3.0, avoid for text and key UI
+
+            init(ratio: Double) {
+                switch WCAG.level(ratio) {
+                case .aaa, .aa: self = .passes
+                case .aaLarge: self = .needsHCVariant
+                case .fail: self = .decorativeOnly
+                }
+            }
 
             var label: String {
                 switch self {
@@ -58,19 +70,14 @@ struct ContrastLens: View {
             }
         }
 
-        var lightVerdict: Verdict { verdict(for: contrastOnWhite) }
-        var darkVerdict: Verdict { verdict(for: contrastOnBlack) }
-
-        private func verdict(for ratio: Double) -> Verdict {
-            if ratio >= 4.5 { return .passes }
-            if ratio >= 3.0 { return .needsHCVariant }
-            return .decorativeOnly
-        }
+        var lightVerdict: Verdict { Verdict(ratio: contrastOnWhite) }
+        var darkVerdict: Verdict { Verdict(ratio: contrastOnBlack) }
     }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 20) {
             workingColorSection
+            pairSection
             Divider()
             inputSection
             if !results.isEmpty {
@@ -88,6 +95,123 @@ struct ContrastLens: View {
                 .font(.title3.weight(.semibold))
                 .accessibilityAddTraits(.isHeader)
             row(auditResult(for: appState.set.light))
+        }
+    }
+
+    // MARK: Two colors
+
+    /// 작업 색을 글자로, 고른 색을 배경으로 맞대어 본다 (Pro).
+    private var pairSection: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text("Contrast between any two colors")
+                .font(.title3.weight(.semibold))
+                .accessibilityAddTraits(.isHeader)
+            if let lock = purchases.lock(.contrastPair) {
+                Button { appState.paywall = lock } label: {
+                    Label("Background Color", systemImage: "lock")
+                }
+            } else {
+                pairRow
+            }
+        }
+    }
+
+    private var pairRow: some View {
+        let ratio = WCAG.contrast(hex: appState.set.light, hex: background)
+        return HStack(spacing: 14) {
+            Text(verbatim: "Aa")
+                .font(.largeTitle.weight(.semibold))
+                .foregroundStyle(Color(hex: appState.set.light))
+                .frame(width: 88, height: 64)
+                .background(Color(hex: background), in: RoundedRectangle(cornerRadius: 6))
+                .overlay(
+                    RoundedRectangle(cornerRadius: 6)
+                        .strokeBorder(Color.primary.opacity(0.15), lineWidth: 1)
+                )
+                .accessibilityHidden(true)
+
+            VStack(alignment: .leading, spacing: 8) {
+                backgroundControls
+                verdictCell(title: appState.set.light, ratio: ratio, verdict: .init(ratio: ratio))
+                if WCAG.level(ratio) == .aaLarge || WCAG.level(ratio) == .fail { closestPassingButton(target: 4.5) }
+                olderEyesCell(ratio)
+            }
+        }
+        .padding(12)
+        .background(Color(nsColor: .controlBackgroundColor))
+        .clipShape(RoundedRectangle(cornerRadius: 10))
+    }
+
+    /// 시니어 기준 7:1. 못 미치면 그 기준을 통과하는 가까운 색을 권한다.
+    @ViewBuilder
+    private func olderEyesCell(_ ratio: Double) -> some View {
+        let easy = WCAG.level(ratio) == .aaa
+        Label {
+            Text(easy ? "Easy for older eyes too (7:1)" : "Hard for older eyes. Aim for 7:1.")
+        } icon: {
+            Image(systemName: easy ? "checkmark.circle.fill" : "eyeglasses")
+                .foregroundStyle(easy ? .green : .orange)
+        }
+        .font(.body)
+        if !easy { closestPassingButton(target: WCAG.olderEyesTarget) }
+    }
+
+    /// 기준에 못 미치면, 가장 가까운 통과 색으로 바로 바꾼다. 어떤 밝기로도 안 되는 배경이면 단추가 없다.
+    @ViewBuilder
+    private func closestPassingButton(target: Double) -> some View {
+        if let text = RGB(hex: appState.set.light), let back = RGB(hex: background),
+           let fixed = WCAG.closestPassing(text, on: back, target: target)?.hexString {
+            Button { appState.applyBase(fixed) } label: {
+                Label {
+                    Text("Use closest passing color: \(fixed)")
+                } icon: {
+                    RoundedRectangle(cornerRadius: 3)
+                        .fill(Color(hex: fixed))
+                        .frame(width: 16, height: 16)
+                }
+            }
+        }
+    }
+
+    private var backgroundControls: some View {
+        HStack(spacing: 8) {
+            Text("Background Color")
+            ColorPicker(
+                "Background Color",
+                selection: Binding(
+                    get: { Color(hex: background) },
+                    set: { if let hex = NSColor($0).hexString { background = hex } }
+                ),
+                supportsOpacity: false
+            )
+            .labelsHidden()
+            .accessibilityValue(Text(verbatim: "\(background.colorName), \(background)"))
+
+            TextField("#FFFFFF", text: $backgroundField)
+                .accessibilityLabel(Text("Background Color"))
+                .textFieldStyle(.roundedBorder)
+                .font(.system(.title3, design: .monospaced))
+                .keepsLeftToRight()
+                .frame(width: 120)
+                .onChange(of: backgroundField) { _, typed in
+                    if let hex = RGB(hex: typed)?.hexString { background = hex }
+                }
+                .onSubmit { backgroundField = background }
+                // 색 우물 · 스포이드로 바뀐 색만 칸에 옮긴다. 치는 중인 글자("FFF")는 건드리지 않는다.
+                .onChange(of: background, initial: true) { _, hex in
+                    if RGB(hex: backgroundField)?.hexString != hex { backgroundField = hex }
+                }
+
+            Button {
+                appState.sampleScreen { hex in
+                    background = hex
+                    NSApp.activate(ignoringOtherApps: true)
+                }
+            } label: {
+                Label("Pick color from screen", systemImage: "eyedropper")
+                    .labelStyle(.iconOnly)
+            }
+            .help("Pick color from screen")
         }
     }
 
@@ -131,6 +255,12 @@ struct ContrastLens: View {
                     Label("Audit", systemImage: lock == nil ? "checklist" : "lock")
                 }
                 .keyboardShortcut(.return, modifiers: [.command])
+
+                if !store.items.isEmpty {
+                    Button("Use palette colors") {
+                        input = store.items.map(\.set.light).joined(separator: "\n")
+                    }
+                }
 
                 Text("Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds.")
                     .font(.callout)
@@ -238,9 +368,22 @@ struct ContrastLens: View {
             let needsWork = results.filter {
                 $0.lightVerdict != .passes || $0.darkVerdict != .passes
             }.count
-            Text("\(needsWork) of \(results.count) colors need a high-contrast variant")
-                .font(.title3.weight(.semibold))
-                .accessibilityAddTraits(.isHeader)
+            HStack {
+                Text("\(needsWork) of \(results.count) colors need a high-contrast variant")
+                    .font(.title3.weight(.semibold))
+                    .accessibilityAddTraits(.isHeader)
+                Spacer()
+                let lock = purchases.lock(.contrastReport)
+                Button {
+                    if let lock {
+                        appState.paywall = lock
+                    } else if ContrastReport.save(hexes: results.map(\.hex), background: background) {
+                        LeeoEngagement.shared.registerSignificantEvent()
+                    }
+                } label: {
+                    Label("Save report", systemImage: lock == nil ? "doc.richtext" : "lock")
+                }
+            }
 
             ForEach(results) { result in
                 row(result)

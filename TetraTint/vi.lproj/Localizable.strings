@@ -323,3 +323,22 @@
 "Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Phím tắt thuộc gói TetraTint Pro. Mở TetraTint để xem các gói.";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "“%@” không phải màu hex. Hãy thử dạng #1A73E8.";
 "Send a Gift" = "Tặng quà";
+
+/* Expert tools: two colors, menu bar, report, import */
+"Click a value to copy" = "Nhấp vào một giá trị để sao chép";
+"Show eyedropper in menu bar" = "Hiện ống nhỏ giọt trên thanh menu";
+"Contrast between any two colors" = "Tương phản giữa hai màu bất kỳ";
+"Menu bar eyedropper" = "Ống nhỏ giọt trên thanh menu";
+"Use closest passing color: %@" = "Dùng màu đạt chuẩn gần nhất: %@";
+"Save report" = "Lưu báo cáo";
+"Contrast report" = "Báo cáo tương phản";
+"Import Xcode colors" = "Nhập màu từ Xcode";
+"No colors found. Choose an .xcassets or .colorset folder." = "Không tìm thấy màu. Hãy chọn thư mục .xcassets hoặc .colorset.";
+"Use palette colors" = "Dùng màu trong bảng màu";
+
+/* Older eyes */
+"Aging eyes" = "Mắt người cao tuổi";
+"Yellowed lens, around age 75" = "Thủy tinh thể ngả vàng, khoảng 75 tuổi";
+"Aging eyes simulation" = "Mô phỏng mắt người cao tuổi";
+"Easy for older eyes too (7:1)" = "Người cao tuổi cũng dễ đọc (7:1)";
+"Hard for older eyes. Aim for 7:1." = "Người cao tuổi khó đọc. Hãy nhắm tới 7:1.";

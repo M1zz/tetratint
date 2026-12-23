@@ -57,15 +57,20 @@ final class AppState: ObservableObject {
         hasManualEdits = false
     }
 
+    /// Sample any pixel on screen. Esc cancels, and then `picked` is never called.
+    func sampleScreen(_ picked: @escaping @MainActor (String) -> Void) {
+        sampler.show { color in
+            guard let hex = color?.hexString else { return }
+            Task { @MainActor in picked(hex) }
+        }
+    }
+
     /// Sample any pixel on screen and make it the working color.
     func pickFromScreen(switchToColor: Bool = false) {
-        sampler.show { [weak self] color in
-            guard let color, let hex = color.hexString else { return }
-            Task { @MainActor in
-                self?.applyBase(hex)
-                if switchToColor { self?.section = .color }
-                NSApp.activate(ignoringOtherApps: true)
-            }
+        sampleScreen { [weak self] hex in
+            self?.applyBase(hex)
+            if switchToColor { self?.section = .color }
+            NSApp.activate(ignoringOtherApps: true)
         }
     }
 }
@@ -74,6 +79,7 @@ final class AppState: ObservableObject {
 struct TetraTintApp: App {
     @StateObject private var store = PaletteStore()
     @StateObject private var appState = AppState.shared
+    @AppStorage(MenuBarPicker.enabledKey) private var menuBarPickerEnabled = true
 
     /// Read once per launch so a flag that flips mid-session never swaps the root view.
     private let satisfactionPromptEnabled: Bool
@@ -100,6 +106,10 @@ struct TetraTintApp: App {
                 .frame(minWidth: 860, minHeight: 620)
                 // 영수증 · 상품 · 구독을 읽는다 (→ PurchaseManager). 팁 결제도 같은 리스너가 받는다.
                 .task { await PurchaseManager.shared.refresh() }
+        }
+        // 창이 없어도(뒤에서 켜짐 · 창을 닫음) 요금제와 설정에 맞춰 메뉴바 스포이드를 세우고 치운다.
+        .onChange(of: menuBarPickerEnabled && PurchaseManager.shared.allows(.menuBarPicker), initial: true) { _, visible in
+            MenuBarPicker.shared.setVisible(visible)
         }
         .commands {
             TetraTintPlanCommands()

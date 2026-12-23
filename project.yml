@@ -13,7 +13,7 @@ configFiles:
 packages:
   LeeoKit:
     url: https://github.com/M1zz/LeeoKit.git
-    from: 3.94.0
+    from: 3.96.0
 
 targets:
   TetraTint:
@@ -52,6 +52,7 @@ targets:
       - TetraTint/Models/CVDSimulation.swift
       - TetraTint/Models/ColorNaming.swift
       - TetraTint/Models/PaletteStore.swift
+      - TetraTint/Models/ColorSetImporter.swift
       - TetraTint/Export/Exporters.swift
       - TetraTint/Support/Plan.swift
       # 가짜 스토어(→ TetraTint.storekit)로 상품 · 구매 흐름을 시험한다 (StoreKitTests).

@@ -17,6 +17,15 @@ struct PaletteView: View {
         .navigationTitle("Palette")
         .toolbar {
             ToolbarItem {
+                let lock = purchases.lock(.importColors)
+                Button {
+                    if let lock { appState.paywall = lock } else { importColors() }
+                } label: {
+                    Label("Import Xcode colors", systemImage: lock == nil ? "square.and.arrow.down.on.square" : "lock")
+                }
+                .help("Import Xcode colors")
+            }
+            ToolbarItem {
                 let lock = purchases.lock(.assetCatalog)
                 Button {
                     if let lock {
@@ -25,12 +34,30 @@ struct PaletteView: View {
                         LeeoEngagement.shared.registerSignificantEvent()
                     }
                 } label: {
-                    Label("Export .xcassets", systemImage: lock == nil ? "square.and.arrow.down.on.square" : "lock")
+                    Label("Export .xcassets", systemImage: lock == nil ? "square.and.arrow.up.on.square" : "lock")
                 }
                 .disabled(store.items.isEmpty)
                 .help("Export every saved color as one asset catalog")
             }
         }
+    }
+
+    /// .xcassets · .colorset 을 골라 네 모드 색을 그대로 팔레트에 담는다.
+    private func importColors() {
+        let panel = NSOpenPanel()
+        panel.canChooseDirectories = true
+        panel.allowsMultipleSelection = true
+        guard panel.runModal() == .OK else { return }
+        let found = panel.urls.flatMap(ColorSetImporter.read)
+        guard !found.isEmpty else {
+            let alert = NSAlert()
+            alert.messageText = String(localized: "No colors found. Choose an .xcassets or .colorset folder.")
+            alert.runModal()
+            return
+        }
+        for color in found { store.add(name: color.name, set: color.set) }
+        // 팔레트를 보고 있으니 "새 색" 배지는 필요 없다.
+        store.unseenCount = 0
     }
 
     private var emptyState: some View {

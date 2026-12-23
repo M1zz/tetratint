@@ -34,6 +34,19 @@ struct RGB: Equatable, Codable {
         )
     }
 
+    /// `rgb(26, 115, 232)`
+    var rgbString: String {
+        let v = [r, g, b].map { Int($0.rounded().clamped(0, 255)) }
+        return "rgb(\(v[0]), \(v[1]), \(v[2]))"
+    }
+
+    /// `hsl(214, 82%, 51%)`
+    var hslString: String {
+        let c = hsl
+        // 359.6° 는 360 이 아니라 0 이다.
+        return "hsl(\(Int(c.h.rounded()) % 360), \(Int(c.s.rounded()))%, \(Int(c.l.rounded()))%)"
+    }
+
     // MARK: HSL conversion
 
     var hsl: HSL {
@@ -112,6 +125,22 @@ enum WCAG {
         guard let ca = RGB(hex: a), let cb = RGB(hex: b) else { return 1 }
         return contrast(ca, cb)
     }
+
+    /// 색조와 채도는 두고 밝기만 가장 적게 옮겨 `target` 을 통과하는 색.
+    static func closestPassing(_ color: RGB, on background: RGB, target: Double = 4.5) -> RGB? {
+        let base = color.hsl
+        for step in stride(from: 0.0, through: 100, by: 0.5) {
+            for l in [base.l - step, base.l + step] where (0...100).contains(l) {
+                // 실제로 쓰일 hex(반올림한 값)로 판정한다.
+                guard let candidate = RGB(hex: HSL(h: base.h, s: base.s, l: l).rgb.hexString) else { continue }
+                if contrast(candidate, background) >= target { return candidate }
+            }
+        }
+        return nil
+    }
+
+    /// 시니어도 편하게 읽는 글자 대비. 시력이 20/80 쯤으로 떨어진 눈을 메우는 AAA 기준이다.
+    static let olderEyesTarget = 7.0
 
     /// 글자에 대한 WCAG 2 판정. AAA 7:1 · AA 4.5:1 · 큰 글자 AA 3:1.
     enum Level: Equatable { case aaa, aa, aaLarge, fail }

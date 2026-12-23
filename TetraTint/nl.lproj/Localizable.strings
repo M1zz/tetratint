@@ -323,3 +323,22 @@
 "Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Opdrachten horen bij TetraTint Pro. Open TetraTint om de abonnementen te zien.";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "‘%@’ is geen hexkleur. Probeer iets als #1A73E8.";
 "Send a Gift" = "Cadeau geven";
+
+/* Expert tools: two colors, menu bar, report, import */
+"Click a value to copy" = "Klik op een waarde om te kopiëren";
+"Show eyedropper in menu bar" = "Toon pipet in menubalk";
+"Contrast between any two colors" = "Contrast tussen twee willekeurige kleuren";
+"Menu bar eyedropper" = "Pipet in de menubalk";
+"Use closest passing color: %@" = "Gebruik dichtstbijzijnde kleur die voldoet: %@";
+"Save report" = "Bewaar rapport";
+"Contrast report" = "Contrastrapport";
+"Import Xcode colors" = "Importeer Xcode-kleuren";
+"No colors found. Choose an .xcassets or .colorset folder." = "Geen kleuren gevonden. Kies een .xcassets- of .colorset-map.";
+"Use palette colors" = "Gebruik paletkleuren";
+
+/* Older eyes */
+"Aging eyes" = "Ouder wordende ogen";
+"Yellowed lens, around age 75" = "Vergeelde lens, rond 75 jaar";
+"Aging eyes simulation" = "Simulatie van ouder wordende ogen";
+"Easy for older eyes too (7:1)" = "Ook goed leesbaar voor oudere ogen (7:1)";
+"Hard for older eyes. Aim for 7:1." = "Lastig voor oudere ogen. Mik op 7:1.";

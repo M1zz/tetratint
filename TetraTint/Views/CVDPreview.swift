@@ -73,6 +73,8 @@ struct CVDTypeOptions: View {
         Text(LocalizedStringKey(CVDType.normal.rawValue)).tag(CVDType.normal)
         Section("Color weakness") { rows(CVDType.weak) }
         Section("Color blindness") { rows(CVDType.missing) }
+        Divider()
+        rows([.agingEyes])
     }
 
     private func rows(_ types: [CVDType]) -> some View {

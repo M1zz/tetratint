@@ -323,3 +323,22 @@
 "Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Genvägar ingår i TetraTint Pro. Öppna TetraTint för att se abonnemangen.";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "”%@” är inte en hex-färg. Prova till exempel #1A73E8.";
 "Send a Gift" = "Skicka en gåva";
+
+/* Expert tools: two colors, menu bar, report, import */
+"Click a value to copy" = "Klicka på ett värde för att kopiera";
+"Show eyedropper in menu bar" = "Visa pipett i menyraden";
+"Contrast between any two colors" = "Kontrast mellan två valfria färger";
+"Menu bar eyedropper" = "Pipett i menyraden";
+"Use closest passing color: %@" = "Använd närmaste godkända färg: %@";
+"Save report" = "Spara rapport";
+"Contrast report" = "Kontrastrapport";
+"Import Xcode colors" = "Importera Xcode-färger";
+"No colors found. Choose an .xcassets or .colorset folder." = "Inga färger hittades. Välj en .xcassets- eller .colorset-mapp.";
+"Use palette colors" = "Använd palettens färger";
+
+/* Older eyes */
+"Aging eyes" = "Åldrande ögon";
+"Yellowed lens, around age 75" = "Gulnad lins, runt 75 års ålder";
+"Aging eyes simulation" = "Simulering av åldrande ögon";
+"Easy for older eyes too (7:1)" = "Lätt att läsa även för äldre ögon (7:1)";
+"Hard for older eyes. Aim for 7:1." = "Svårt för äldre ögon. Sikta på 7:1.";

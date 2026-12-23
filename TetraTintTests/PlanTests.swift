@@ -34,6 +34,11 @@ final class PlanTests: XCTestCase {
         XCTAssertEqual(PlanFeature.colorVision.tier, .plus)
         XCTAssertEqual(PlanFeature.assetCatalog.tier, .pro)
         XCTAssertEqual(PlanFeature.shortcuts.tier, .pro)
+        XCTAssertEqual(PlanFeature.contrastPair.tier, .pro)
+        XCTAssertEqual(PlanFeature.menuBarPicker.tier, .pro)
+        XCTAssertEqual(PlanFeature.contrastReport.tier, .pro)
+        XCTAssertEqual(PlanFeature.importColors.tier, .pro)
+        XCTAssertEqual(PlanFeature.agingEyes.tier, .pro)
     }
 
     func testEarlyUsersUpToTheLastFreeVersion() {
@@ -64,12 +69,14 @@ final class PlanTests: XCTestCase {
         let subs = try XCTUnwrap(groups.first?["subscriptions"] as? [[String: Any]])
 
         let lifetimeIDs = Set(products.filter { $0["type"] as? String == "NonConsumable" }.compactMap { $0["productID"] as? String })
-        let tipIDs = Set(products.filter { $0["type"] as? String == "Consumable" }.compactMap { $0["productID"] as? String })
+        let consumableIDs = Set(products.filter { $0["type"] as? String == "Consumable" }.compactMap { $0["productID"] as? String })
         let subIDs = Set(subs.compactMap { $0["productID"] as? String })
 
         XCTAssertEqual(subIDs, Plan.subscriptionIDs)
         XCTAssertEqual(lifetimeIDs.union(subIDs), Set(Plan.saleProductIDs))
-        XCTAssertEqual(tipIDs, Set(Plan.tipProductIDs))
+        // 소모성은 팁과 구독 선물뿐이다.
+        let giftIDs = [Plan.giftPlusMonthlyID, Plan.giftPlusYearlyID, Plan.giftProMonthlyID, Plan.giftProYearlyID]
+        XCTAssertEqual(consumableIDs, Set(Plan.tipProductIDs + giftIDs))
 
         // Pro 가 위 등급(숫자가 작을수록 위), 연 구독에는 첫 해 할인이 있다.
         for sub in subs {

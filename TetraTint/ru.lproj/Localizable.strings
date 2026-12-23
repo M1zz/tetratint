@@ -323,3 +323,22 @@
 "Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Быстрые команды доступны в TetraTint Pro. Откройте TetraTint, чтобы посмотреть тарифы.";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "«%@» — это не hex‑цвет. Попробуйте, например, #1A73E8.";
 "Send a Gift" = "Подарить";
+
+/* Expert tools: two colors, menu bar, report, import */
+"Click a value to copy" = "Нажмите значение, чтобы скопировать";
+"Show eyedropper in menu bar" = "Показывать пипетку в строке меню";
+"Contrast between any two colors" = "Контраст между любыми двумя цветами";
+"Menu bar eyedropper" = "Пипетка в строке меню";
+"Use closest passing color: %@" = "Взять ближайший подходящий цвет: %@";
+"Save report" = "Сохранить отчёт";
+"Contrast report" = "Отчёт о контрасте";
+"Import Xcode colors" = "Импорт цветов Xcode";
+"No colors found. Choose an .xcassets or .colorset folder." = "Цвета не найдены. Выберите папку .xcassets или .colorset.";
+"Use palette colors" = "Взять цвета из палитры";
+
+/* Older eyes */
+"Aging eyes" = "Возрастное зрение";
+"Yellowed lens, around age 75" = "Пожелтевший хрусталик, около 75 лет";
+"Aging eyes simulation" = "Имитация возрастного зрения";
+"Easy for older eyes too (7:1)" = "Легко читать и пожилым людям (7:1)";
+"Hard for older eyes. Aim for 7:1." = "Пожилым людям читать трудно. Нужно 7:1.";

@@ -20,7 +20,11 @@ struct ColorVisionLens: View {
 
     /// Grid columns and conflict checks use the missing-cone forms: a pair that
     /// survives 색맹 also survives the milder 색약.
-    private let columns: [CVDType] = [.normal] + CVDType.missing
+    /// 노안 색감은 Pro.
+    private var checked: [CVDType] {
+        CVDType.missing + (purchases.allows(.agingEyes) ? [.agingEyes] : [])
+    }
+    private var columns: [CVDType] { [.normal] + checked }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 24) {
@@ -61,8 +65,10 @@ struct ColorVisionLens: View {
                             Text(type.subtitle)
                                 .font(.callout)
                                 .foregroundStyle(.secondary)
+                                .fixedSize(horizontal: false, vertical: true)
                         }
-                        .frame(maxWidth: .infinity)
+                        .multilineTextAlignment(.center)
+                        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
                     }
                 }
                 .font(.callout.weight(.medium))
@@ -95,6 +101,12 @@ struct ColorVisionLens: View {
                     }
                 }
             }
+
+            if let lock = purchases.lock(.agingEyes) {
+                Button { appState.paywall = lock } label: {
+                    Label(PlanFeature.agingEyes.title, systemImage: "lock")
+                }
+            }
         }
     }
 
@@ -116,7 +128,7 @@ struct ColorVisionLens: View {
     private var conflicts: [Conflict] {
         var result: [Conflict] = []
         let items = inspected
-        for type in CVDType.missing {
+        for type in checked {
             for i in items.indices {
                 for j in items.indices where j > i {
                     guard

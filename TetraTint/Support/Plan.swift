@@ -8,7 +8,9 @@
 //   · 무료: 색 하나를 네 모드로 만들고 다듬기 · 화면에서 집기, 색 하나씩 대비 · WCAG, 텍스트 복사
 //           (hex · SwiftUI · UIKit · Contents.json), Dynamic Type 표 · 미리보기, 시스템 색, 팔레트 6색
 //   · Plus: 팔레트 무제한, 대비 일괄 검사, 색각 시뮬레이션 · 헷갈리는 짝, 색각 안전 팔레트
-//   · Pro:  Plus 전부 + .colorset 저장, .xcassets 내보내기, Dynamic Type 코드, 단축어 · Spotlight
+//   · Pro:  Plus 전부 + .colorset 저장, .xcassets 내보내기, Dynamic Type 코드, 단축어 · Spotlight,
+//           두 색 맞대어 대비, 메뉴바 스포이드, 대비 보고서, Xcode 색 불러오기,
+//           노안 색감 (색각 화면. 툴바 · 미리 보기에서는 손쉬운 사용이라 무료)
 //
 //  ⚠️ 절대 잠그지 않는 것: 이미 담은 팔레트 색을 보고 지우는 일(6색을 넘어도), 텍스트 복사,
 //     앱 전체 색각 프리뷰(툴바 눈 아이콘 — 손쉬운 사용), VoiceOver 같은 손쉬운 사용.
@@ -50,13 +52,25 @@ enum PlanFeature: String, Identifiable, CaseIterable {
     case dynamicTypeCode
     /// 단축어 · Spotlight 로 색 집기 · 화면 열기.
     case shortcuts
+    /// 작업 색을 고른 배경색과 맞대어 대비 판정 (흰색 · 검정 판정은 무료).
+    case contrastPair
+    /// 메뉴바에서 색을 찍고 값 보기 (앱 안 스포이드는 무료).
+    case menuBarPicker
+    /// 검사 결과를 PDF 로 저장.
+    case contrastReport
+    /// .xcassets · .colorset 을 팔레트로 불러오기.
+    case importColors
+    /// 색각 화면에서 노안 색감과 그때 헷갈리는 짝.
+    case agingEyes
 
     var id: String { rawValue }
 
     var tier: PlanTier {
         switch self {
         case .unlimitedPalette, .bulkAudit, .colorVision, .safePalettes: .plus
-        case .colorSetFiles, .assetCatalog, .dynamicTypeCode, .shortcuts: .pro
+        case .colorSetFiles, .assetCatalog, .dynamicTypeCode, .shortcuts,
+             .contrastPair, .menuBarPicker, .contrastReport, .importColors,
+             .agingEyes: .pro
         }
     }
 }

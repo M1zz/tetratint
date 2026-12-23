@@ -323,3 +323,22 @@
 "Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Atalhos fazem parte do TetraTint Pro. Abra o TetraTint para ver os planos.";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "“%@” não é uma cor hex. Tente algo como #1A73E8.";
 "Send a Gift" = "Presentear";
+
+/* Expert tools: two colors, menu bar, report, import */
+"Click a value to copy" = "Clique em um valor para copiar";
+"Show eyedropper in menu bar" = "Mostrar conta-gotas na barra de menus";
+"Contrast between any two colors" = "Contraste entre duas cores quaisquer";
+"Menu bar eyedropper" = "Conta-gotas na barra de menus";
+"Use closest passing color: %@" = "Usar a cor aprovada mais próxima: %@";
+"Save report" = "Salvar relatório";
+"Contrast report" = "Relatório de contraste";
+"Import Xcode colors" = "Importar cores do Xcode";
+"No colors found. Choose an .xcassets or .colorset folder." = "Nenhuma cor encontrada. Escolha uma pasta .xcassets ou .colorset.";
+"Use palette colors" = "Usar cores da paleta";
+
+/* Older eyes */
+"Aging eyes" = "Olhos envelhecidos";
+"Yellowed lens, around age 75" = "Cristalino amarelado, por volta dos 75 anos";
+"Aging eyes simulation" = "Simulação de olhos envelhecidos";
+"Easy for older eyes too (7:1)" = "Fácil de ler também para idosos (7:1)";
+"Hard for older eyes. Aim for 7:1." = "Difícil para idosos. Busque 7:1.";

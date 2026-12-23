@@ -323,3 +323,22 @@
 "Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "คำสั่งลัดอยู่ใน TetraTint Pro เปิด TetraTint เพื่อดูแผน";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "“%@” ไม่ใช่สี hex ลองแบบ #1A73E8";
 "Send a Gift" = "ส่งของขวัญ";
+
+/* Expert tools: two colors, menu bar, report, import */
+"Click a value to copy" = "คลิกค่าเพื่อคัดลอก";
+"Show eyedropper in menu bar" = "แสดงหลอดดูดสีในแถบเมนู";
+"Contrast between any two colors" = "คอนทราสต์ระหว่างสองสีใดก็ได้";
+"Menu bar eyedropper" = "หลอดดูดสีในแถบเมนู";
+"Use closest passing color: %@" = "ใช้สีใกล้เคียงที่สุดที่ผ่านเกณฑ์: %@";
+"Save report" = "บันทึกรายงาน";
+"Contrast report" = "รายงานคอนทราสต์";
+"Import Xcode colors" = "นำเข้าสีจาก Xcode";
+"No colors found. Choose an .xcassets or .colorset folder." = "ไม่พบสี เลือกโฟลเดอร์ .xcassets หรือ .colorset";
+"Use palette colors" = "ใช้สีจากจานสี";
+
+/* Older eyes */
+"Aging eyes" = "ดวงตาผู้สูงวัย";
+"Yellowed lens, around age 75" = "เลนส์ตาเหลือง อายุราว 75 ปี";
+"Aging eyes simulation" = "จำลองดวงตาผู้สูงวัย";
+"Easy for older eyes too (7:1)" = "ผู้สูงวัยก็อ่านง่าย (7:1)";
+"Hard for older eyes. Aim for 7:1." = "ผู้สูงวัยอ่านยาก ควรให้ได้ 7:1";

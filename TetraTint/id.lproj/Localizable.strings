@@ -323,3 +323,22 @@
 "Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Pintasan termasuk dalam TetraTint Pro. Buka TetraTint untuk melihat paketnya.";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "“%@” bukan warna hex. Coba seperti #1A73E8.";
 "Send a Gift" = "Kirim hadiah";
+
+/* Expert tools: two colors, menu bar, report, import */
+"Click a value to copy" = "Klik nilai untuk menyalin";
+"Show eyedropper in menu bar" = "Tampilkan pipet di bar menu";
+"Contrast between any two colors" = "Kontras antara dua warna apa pun";
+"Menu bar eyedropper" = "Pipet di bar menu";
+"Use closest passing color: %@" = "Gunakan warna lolos terdekat: %@";
+"Save report" = "Simpan laporan";
+"Contrast report" = "Laporan kontras";
+"Import Xcode colors" = "Impor warna Xcode";
+"No colors found. Choose an .xcassets or .colorset folder." = "Warna tidak ditemukan. Pilih folder .xcassets atau .colorset.";
+"Use palette colors" = "Gunakan warna palet";
+
+/* Older eyes */
+"Aging eyes" = "Mata lansia";
+"Yellowed lens, around age 75" = "Lensa menguning, sekitar usia 75";
+"Aging eyes simulation" = "Simulasi mata lansia";
+"Easy for older eyes too (7:1)" = "Mudah dibaca lansia juga (7:1)";
+"Hard for older eyes. Aim for 7:1." = "Sulit dibaca lansia. Targetkan 7:1.";

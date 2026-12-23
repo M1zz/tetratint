@@ -13,6 +13,8 @@ enum CVDType: String, CaseIterable, Identifiable {
     case deuteranopia = "Deuteranopia"
     case tritanopia = "Tritanopia"
     case grayscale = "Grayscale"
+    /// 나이가 들어 노래진 수정체. 파랑이 어둡고 탁해지고 흰색도 누렇게 보인다.
+    case agingEyes = "Aging eyes"
 
     var id: String { rawValue }
 
@@ -29,6 +31,7 @@ enum CVDType: String, CaseIterable, Identifiable {
         case .deuteranopia: return String(localized: "Deutan, about 1% of men")
         case .tritanopia: return String(localized: "Tritan, rare")
         case .grayscale: return String(localized: "Monochromacy")
+        case .agingEyes: return String(localized: "Yellowed lens, around age 75")
         }
     }
 
@@ -68,6 +71,13 @@ enum CVDSimulator {
             [1.255528, -0.076749, -0.178779],
             [-0.078411, 0.930809, 0.147602],
             [0.004733, 0.691367, 0.303900]
+        ],
+        // 25세에 견준 75세 수정체의 투과율 근사값: 빨강(610nm) · 초록(545nm) · 파랑(460nm).
+        // 나이별 수정체 밀도 모델(van de Kraats · van Norren 2007)로 어림했다. 사람마다 차이가 크다.
+        .agingEyes: [
+            [0.925, 0, 0],
+            [0, 0.817, 0],
+            [0, 0, 0.411]
         ]
     ]
 

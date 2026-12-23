@@ -323,3 +323,22 @@
 "Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "ショートカットは TetraTint Pro で使えます。TetraTint を開いてプランをご確認ください。";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "「%@」は16進カラーではありません。#1A73E8 のように指定してください。";
 "Send a Gift" = "ギフトを贈る";
+
+/* Expert tools: two colors, menu bar, report, import */
+"Click a value to copy" = "値をクリックしてコピー";
+"Show eyedropper in menu bar" = "メニューバーにスポイトを表示";
+"Contrast between any two colors" = "好きな2色のコントラスト";
+"Menu bar eyedropper" = "メニューバーのスポイト";
+"Use closest passing color: %@" = "基準を満たす最も近い色を使う: %@";
+"Save report" = "レポートを保存";
+"Contrast report" = "コントラストレポート";
+"Import Xcode colors" = "Xcodeの色を読み込む";
+"No colors found. Choose an .xcassets or .colorset folder." = "色が見つかりませんでした。.xcassetsまたは.colorsetフォルダを選んでください。";
+"Use palette colors" = "パレットの色を使う";
+
+/* Older eyes */
+"Aging eyes" = "加齢した目";
+"Yellowed lens, around age 75" = "黄ばんだ水晶体、75歳前後";
+"Aging eyes simulation" = "加齢した目のシミュレーション";
+"Easy for older eyes too (7:1)" = "シニアの目にも読みやすい (7:1)";
+"Hard for older eyes. Aim for 7:1." = "シニアの目には読みにくい。7:1を目安に。";

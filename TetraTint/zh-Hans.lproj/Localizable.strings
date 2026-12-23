@@ -323,3 +323,22 @@
 "Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "快捷指令属于 TetraTint Pro。请打开 TetraTint 查看方案。";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "“%@”不是十六进制颜色。请用 #1A73E8 这样的格式。";
 "Send a Gift" = "送礼物";
+
+/* Expert tools: two colors, menu bar, report, import */
+"Click a value to copy" = "点按数值即可拷贝";
+"Show eyedropper in menu bar" = "在菜单栏中显示吸管";
+"Contrast between any two colors" = "任意两种颜色的对比度";
+"Menu bar eyedropper" = "菜单栏吸管";
+"Use closest passing color: %@" = "使用最接近的达标颜色：%@";
+"Save report" = "存储报告";
+"Contrast report" = "对比度报告";
+"Import Xcode colors" = "导入 Xcode 颜色";
+"No colors found. Choose an .xcassets or .colorset folder." = "未找到颜色。请选择 .xcassets 或 .colorset 文件夹。";
+"Use palette colors" = "使用调色板中的颜色";
+
+/* Older eyes */
+"Aging eyes" = "老年人的眼睛";
+"Yellowed lens, around age 75" = "晶状体变黄，约 75 岁";
+"Aging eyes simulation" = "老年视觉模拟";
+"Easy for older eyes too (7:1)" = "老年人也能轻松阅读 (7:1)";
+"Hard for older eyes. Aim for 7:1." = "老年人较难阅读，建议达到 7:1。";

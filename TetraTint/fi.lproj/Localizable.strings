@@ -323,3 +323,22 @@
 "Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Pikakomennot kuuluvat TetraTint Prohon. Avaa TetraTint nähdäksesi tilaukset.";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "”%@” ei ole hex-väri. Kokeile esimerkiksi #1A73E8.";
 "Send a Gift" = "Lähetä lahja";
+
+/* Expert tools: two colors, menu bar, report, import */
+"Click a value to copy" = "Kopioi arvo napsauttamalla";
+"Show eyedropper in menu bar" = "Näytä pipetti valikkorivillä";
+"Contrast between any two colors" = "Minkä tahansa kahden värin kontrasti";
+"Menu bar eyedropper" = "Pipetti valikkorivillä";
+"Use closest passing color: %@" = "Käytä lähintä riittävää väriä: %@";
+"Save report" = "Tallenna raportti";
+"Contrast report" = "Kontrastiraportti";
+"Import Xcode colors" = "Tuo Xcode-värit";
+"No colors found. Choose an .xcassets or .colorset folder." = "Värejä ei löytynyt. Valitse .xcassets- tai .colorset-kansio.";
+"Use palette colors" = "Käytä paletin värejä";
+
+/* Older eyes */
+"Aging eyes" = "Ikääntyvät silmät";
+"Yellowed lens, around age 75" = "Kellastunut mykiö, noin 75-vuotiaana";
+"Aging eyes simulation" = "Ikääntyvien silmien simulointi";
+"Easy for older eyes too (7:1)" = "Helppolukuinen myös ikääntyville (7:1)";
+"Hard for older eyes. Aim for 7:1." = "Vaikealukuinen ikääntyville. Tavoittele suhdetta 7:1.";

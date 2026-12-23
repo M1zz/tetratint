@@ -111,8 +111,25 @@ final class CVDSimulationTests: XCTestCase {
     func testSimulationKeepsBlackAndWhite() {
         for type in CVDType.allCases {
             XCTAssertEqual(CVDSimulator.simulate(RGB(hex: "#000000")!, type: type).hexString, "#000000", "\(type)")
+            // 노래진 수정체는 흰색도 누렇게 보는 것이 맞다 (→ testAgingEyes…).
+            guard type != .agingEyes else { continue }
             XCTAssertEqual(CVDSimulator.simulate(RGB(hex: "#FFFFFF")!, type: type).hexString, "#FFFFFF", "\(type)")
         }
+    }
+
+    /// 나이 든 눈: 흰색은 누렇게, 파랑은 가장 많이 어두워진다. 흰 바탕의 노랑은 더 구별하기 어렵다.
+    func testAgingEyesYellowWhiteAndDimBlueMost() {
+        let white = CVDSimulator.simulate(RGB(hex: "#FFFFFF")!, type: .agingEyes)
+        XCTAssertGreaterThan(white.r, white.g)
+        XCTAssertGreaterThan(white.g, white.b)
+        let kept = { (hex: String) in
+            CVDSimulator.simulate(RGB(hex: hex)!, type: .agingEyes).luminance / RGB(hex: hex)!.luminance
+        }
+        XCTAssertLessThan(kept("#0000FF"), kept("#00FF00"))
+        XCTAssertLessThan(kept("#00FF00"), kept("#FF0000"))
+        let yellow = RGB(hex: "#FFFFCC")!, paper = RGB(hex: "#FFFFFF")!
+        XCTAssertLessThan(LabColor.deltaE(CVDSimulator.simulate(yellow, type: .agingEyes), white),
+                          LabColor.deltaE(yellow, paper))
     }
 
     /// Red and green are the classic pair that protan and deutan viewers confuse:
@@ -230,5 +247,68 @@ final class ContrastLevelTests: XCTestCase {
         XCTAssertEqual(WCAG.contrast(hex: "#000", hex: "FFFFFF"), 21, accuracy: 0.001)
         XCTAssertEqual(WCAG.level(WCAG.contrast(hex: "#777777", hex: "#FFFFFF")), .aaLarge)   // 4.48:1
         XCTAssertNil(RGB(hex: "blue"))
+    }
+
+    // MARK: 찍은 색의 값 (메뉴바 스포이드)
+
+    func testColorValueStrings() {
+        let blue = RGB(hex: "#1A73E8")!
+        XCTAssertEqual(blue.rgbString, "rgb(26, 115, 232)")
+        XCTAssertEqual(blue.hslString, "hsl(214, 82%, 51%)")
+        XCTAssertEqual(RGB(hex: "#FFFFFF")!.hslString, "hsl(0, 0%, 100%)")
+        // 색상각 359.8° 는 360 이 아니라 0 으로 쓴다.
+        XCTAssertEqual(RGB(hex: "#FF0001")!.hslString, "hsl(0, 100%, 50%)")
+    }
+
+    // MARK: 통과하는 가장 가까운 색
+
+    func testClosestPassingColorPassesAndKeepsTheHue() throws {
+        for (text, back) in [("#007AFF", "#F2F2F7"), ("#FFCC00", "#FFFFFF"), ("#333333", "#1C1C1E"), ("#808080", "#777777")] {
+            let color = RGB(hex: text)!, background = RGB(hex: back)!
+            let fixed = try XCTUnwrap(WCAG.closestPassing(color, on: background))
+            XCTAssertGreaterThanOrEqual(WCAG.contrast(fixed, background), 4.5, "\(text) on \(back)")
+            // 겨우 통과하는 색이어야 한다 — 검정 · 흰색으로 훌쩍 뛰지 않는다.
+            XCTAssertLessThan(WCAG.contrast(fixed, background), 4.8, "\(text) on \(back)")
+        }
+        let blue = RGB(hex: "#007AFF")!
+        XCTAssertEqual(WCAG.closestPassing(blue, on: RGB(hex: "#FFFFFF")!)!.hsl.h, blue.hsl.h, accuracy: 1)
+        // 시니어 기준 7:1. 중간 회색 배경처럼 어떤 밝기로도 안 되면 권하지 않는다.
+        let senior = try XCTUnwrap(WCAG.closestPassing(blue, on: RGB(hex: "#FFFFFF")!, target: WCAG.olderEyesTarget))
+        XCTAssertGreaterThanOrEqual(WCAG.contrast(senior, RGB(hex: "#FFFFFF")!), 7)
+        XCTAssertNil(WCAG.closestPassing(blue, on: RGB(hex: "#777777")!, target: WCAG.olderEyesTarget))
+        // 이미 통과하면 그대로 둔다.
+        XCTAssertEqual(WCAG.closestPassing(RGB(hex: "#000000")!, on: RGB(hex: "#FFFFFF")!)?.hexString, "#000000")
+    }
+
+    // MARK: Xcode 색 불러오기
+
+    func testImportReadsBackWhatWeExport() throws {
+        let root = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString + ".xcassets")
+        defer { try? FileManager.default.removeItem(at: root) }
+        let set = VariantDeriver.derive(fromLight: "#007AFF")
+        let folder = root.appendingPathComponent("Brand/primary.colorset")
+        try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        try Exporters.contentsJSON(for: set).write(to: folder.appendingPathComponent("Contents.json"), atomically: true, encoding: .utf8)
+
+        let expected = [ColorSetImporter.Imported(name: "primary", set: set)]
+        XCTAssertEqual(ColorSetImporter.read(root), expected)
+        XCTAssertEqual(ColorSetImporter.read(folder), expected)
+    }
+
+    func testImportUnderstandsEveryNumberFormAndFillsMissingModes() throws {
+        func json(_ space: String, _ r: String, _ g: String, _ b: String) -> Data {
+            Data("""
+            {"colors":[{"idiom":"universal","color":{"color-space":"\(space)","components":{"red":"\(r)","green":"\(g)","blue":"\(b)","alpha":"1.000"}}},
+            {"idiom":"universal","appearances":[{"appearance":"luminosity","value":"dark"}]}]}
+            """.utf8)
+        }
+        for data in [json("srgb", "0xFF", "0x00", "0x33"), json("srgb", "255", "0", "51"), json("srgb", "1.000", "0.000", "0.200")] {
+            let set = try XCTUnwrap(ColorSetImporter.appearanceSet(from: data))
+            XCTAssertEqual(set, AppearanceSet(light: "#FF0033", lightHighContrast: "#FF0033", dark: "#FF0033", darkHighContrast: "#FF0033"))
+        }
+        // Display P3 는 sRGB 로 바꾼다 (숫자를 그대로 옮기면 틀린 색이 된다).
+        let p3 = try XCTUnwrap(ColorSetImporter.appearanceSet(from: json("display-p3", "0.500", "0.300", "0.300")))
+        XCTAssertNotEqual(p3.light, "#804D4D")
+        XCTAssertNil(ColorSetImporter.appearanceSet(from: Data("{}".utf8)))
     }
 }

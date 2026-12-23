@@ -323,3 +323,22 @@
 "Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Οι Συντομεύσεις ανήκουν στο TetraTint Pro. Άνοιξε το TetraTint για να δεις τα πακέτα.";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "Το «%@» δεν είναι χρώμα hex. Δοκίμασε κάτι σαν #1A73E8.";
 "Send a Gift" = "Στείλτε δώρο";
+
+/* Expert tools: two colors, menu bar, report, import */
+"Click a value to copy" = "Κάντε κλικ σε μια τιμή για αντιγραφή";
+"Show eyedropper in menu bar" = "Εμφάνιση σταγονόμετρου στη γραμμή μενού";
+"Contrast between any two colors" = "Αντίθεση μεταξύ δύο οποιωνδήποτε χρωμάτων";
+"Menu bar eyedropper" = "Σταγονόμετρο στη γραμμή μενού";
+"Use closest passing color: %@" = "Χρήση του πλησιέστερου αποδεκτού χρώματος: %@";
+"Save report" = "Αποθήκευση αναφοράς";
+"Contrast report" = "Αναφορά αντίθεσης";
+"Import Xcode colors" = "Εισαγωγή χρωμάτων Xcode";
+"No colors found. Choose an .xcassets or .colorset folder." = "Δεν βρέθηκαν χρώματα. Επιλέξτε έναν φάκελο .xcassets ή .colorset.";
+"Use palette colors" = "Χρήση χρωμάτων παλέτας";
+
+/* Older eyes */
+"Aging eyes" = "Μάτια μεγάλης ηλικίας";
+"Yellowed lens, around age 75" = "Κιτρινισμένος φακός, περίπου στα 75";
+"Aging eyes simulation" = "Προσομοίωση ματιών μεγάλης ηλικίας";
+"Easy for older eyes too (7:1)" = "Ευανάγνωστο και για μεγαλύτερες ηλικίες (7:1)";
+"Hard for older eyes. Aim for 7:1." = "Δυσανάγνωστο για μεγαλύτερες ηλικίες. Στόχος: 7:1.";

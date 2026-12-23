@@ -323,3 +323,22 @@
 "Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Kestirmeler TetraTint Pro’ya dahildir. Planları görmek için TetraTint’i aç.";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "“%@” bir hex renk değil. #1A73E8 gibi bir şey dene.";
 "Send a Gift" = "Hediye et";
+
+/* Expert tools: two colors, menu bar, report, import */
+"Click a value to copy" = "Kopyalamak için bir değere tıklayın";
+"Show eyedropper in menu bar" = "Damlalığı menü çubuğunda göster";
+"Contrast between any two colors" = "Herhangi iki renk arasındaki kontrast";
+"Menu bar eyedropper" = "Menü çubuğu damlalığı";
+"Use closest passing color: %@" = "Geçen en yakın rengi kullan: %@";
+"Save report" = "Raporu kaydet";
+"Contrast report" = "Kontrast raporu";
+"Import Xcode colors" = "Xcode renklerini içe aktar";
+"No colors found. Choose an .xcassets or .colorset folder." = "Renk bulunamadı. Bir .xcassets veya .colorset klasörü seçin.";
+"Use palette colors" = "Palet renklerini kullan";
+
+/* Older eyes */
+"Aging eyes" = "Yaşlanan gözler";
+"Yellowed lens, around age 75" = "Sararmış göz merceği, 75 yaş civarı";
+"Aging eyes simulation" = "Yaşlanan göz simülasyonu";
+"Easy for older eyes too (7:1)" = "Yaşlı gözler için de kolay okunur (7:1)";
+"Hard for older eyes. Aim for 7:1." = "Yaşlı gözler için zor. 7:1 hedefleyin.";

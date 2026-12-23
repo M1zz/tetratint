@@ -420,6 +420,11 @@ private struct ComparisonTable: View {
             Row(title: PlanFeature.assetCatalog.title, cells: pro, feature: .assetCatalog),
             Row(title: PlanFeature.dynamicTypeCode.title, cells: pro, feature: .dynamicTypeCode),
             Row(title: PlanFeature.shortcuts.title, cells: pro, feature: .shortcuts),
+            Row(title: PlanFeature.contrastPair.title, cells: pro, feature: .contrastPair),
+            Row(title: PlanFeature.menuBarPicker.title, cells: pro, feature: .menuBarPicker),
+            Row(title: PlanFeature.contrastReport.title, cells: pro, feature: .contrastReport),
+            Row(title: PlanFeature.importColors.title, cells: pro, feature: .importColors),
+            Row(title: PlanFeature.agingEyes.title, cells: pro, feature: .agingEyes),
         ]
     }
 
@@ -493,6 +498,16 @@ extension PlanFeature {
             String(localized: "Dynamic Type code", comment: "Feature: generated @ScaledMetric and layout code")
         case .shortcuts:
             String(localized: "Shortcuts and Spotlight", comment: "Feature: pick a color or open a screen from Shortcuts")
+        case .contrastPair:
+            String(localized: "Contrast between any two colors", comment: "Feature: check the working color on a chosen background color")
+        case .menuBarPicker:
+            String(localized: "Menu bar eyedropper", comment: "Feature: pick a color from the menu bar and see its values")
+        case .contrastReport:
+            String(localized: "Contrast report", comment: "Feature: save audit results as a PDF")
+        case .importColors:
+            String(localized: "Import Xcode colors", comment: "Feature: read .xcassets and .colorset into the palette")
+        case .agingEyes:
+            String(localized: "Aging eyes simulation", comment: "Feature: how colors look through the yellowed lens of an older eye")
         }
     }
 

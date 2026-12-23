@@ -323,3 +323,22 @@
 "Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans.";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "‘%@’ isn’t a hex colour. Try something like #1A73E8.";
 "Send a Gift" = "Send a Gift";
+
+/* Expert tools: two colors, menu bar, report, import */
+"Click a value to copy" = "Click a value to copy";
+"Show eyedropper in menu bar" = "Show eyedropper in menu bar";
+"Contrast between any two colors" = "Contrast between any two colours";
+"Menu bar eyedropper" = "Menu bar eyedropper";
+"Use closest passing color: %@" = "Use closest passing colour: %@";
+"Save report" = "Save report";
+"Contrast report" = "Contrast report";
+"Import Xcode colors" = "Import Xcode colours";
+"No colors found. Choose an .xcassets or .colorset folder." = "No colours found. Choose an .xcassets or .colorset folder.";
+"Use palette colors" = "Use palette colours";
+
+/* Older eyes */
+"Aging eyes" = "Ageing eyes";
+"Yellowed lens, around age 75" = "Yellowed lens, around age 75";
+"Aging eyes simulation" = "Ageing eyes simulation";
+"Easy for older eyes too (7:1)" = "Easy for older eyes too (7:1)";
+"Hard for older eyes. Aim for 7:1." = "Hard for older eyes. Aim for 7:1.";

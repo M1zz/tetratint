@@ -10,15 +10,20 @@ struct TetraTintSettingsView: View {
     @State private var showingPaywall = false
     /// 페이월을 평생으로 골라 둔 채 여는가 ('평생으로 바꾸기').
     @State private var paywallTerm: PlanTerm = .yearly
+    /// 잠긴 기능에서 연 페이월이면 그 기능.
+    @State private var paywallFeature: PlanFeature?
     /// 구독을 평생으로 바꾸는 시트 (→ LeeoGraduationOfferView).
     @State private var showingGraduation = false
     @State private var restoreMessage: String?
+    @AppStorage(MenuBarPicker.enabledKey) private var showsMenuBarPicker = true
 
     var body: some View {
         // LeeoSupportSection 의 "피드백 보내기" 는 NavigationLink 라 스택 안에 있어야 열린다.
         NavigationStack {
             Form {
                 planSection
+
+                Section { menuBarRow }
 
                 Section {
                     LeeoSupportSection<TetraTintSpec>()
@@ -35,7 +40,7 @@ struct TetraTintSettingsView: View {
         .frame(width: 460)
         .frame(minHeight: 560)
         .sheet(isPresented: $showingPaywall) {
-            PaywallView(initialTerm: paywallTerm)
+            PaywallView(highlight: paywallFeature, initialTerm: paywallTerm)
                 .arabicLayout()
         }
         .sheet(isPresented: $showingGraduation) {
@@ -94,7 +99,19 @@ struct TetraTintSettingsView: View {
         }
     }
 
-    private func openPaywall(_ term: PlanTerm) {
+    @ViewBuilder
+    private var menuBarRow: some View {
+        if let lock = purchases.lock(.menuBarPicker) {
+            Button { openPaywall(.yearly, for: lock) } label: {
+                Label("Show eyedropper in menu bar", systemImage: "lock")
+            }
+        } else {
+            Toggle("Show eyedropper in menu bar", isOn: $showsMenuBarPicker)
+        }
+    }
+
+    private func openPaywall(_ term: PlanTerm, for feature: PlanFeature? = nil) {
+        paywallFeature = feature
         paywallTerm = term
         showingPaywall = true
     }
