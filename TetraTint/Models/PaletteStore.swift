@@ -48,6 +48,19 @@ final class PaletteStore: ObservableObject {
         items.removeAll { $0.id == item.id }
     }
 
+    // MARK: 백업
+
+    func backup() throws -> Data { try JSONEncoder().encode(items) }
+
+    /// 백업에 있는 색 중 지금 팔레트에 없는 것만 더한다. 있는 색은 지우거나 바꾸지 않는다.
+    func restore(from data: Data) throws {
+        let saved = try JSONDecoder().decode([PaletteItem].self, from: data)
+        for item in saved where !items.contains(where: { $0.id == item.id }) {
+            guard !items.contains(where: { $0.name == item.name && $0.set == item.set }) else { continue }
+            add(name: item.name, set: item.set)
+        }
+    }
+
     private func save() {
         guard let data = try? JSONEncoder().encode(items) else { return }
         UserDefaults.standard.set(data, forKey: Self.storageKey)

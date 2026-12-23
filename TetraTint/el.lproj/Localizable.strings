@@ -342,3 +342,8 @@
 "Aging eyes simulation" = "Προσομοίωση ματιών μεγάλης ηλικίας";
 "Easy for older eyes too (7:1)" = "Ευανάγνωστο και για μεγαλύτερες ηλικίες (7:1)";
 "Hard for older eyes. Aim for 7:1." = "Δυσανάγνωστο για μεγαλύτερες ηλικίες. Στόχος: 7:1.";
+
+/* Palette backup (preview) */
+"Back up palette…" = "Αντίγραφο ασφαλείας παλέτας…";
+"Restore palette…" = "Επαναφορά παλέτας…";
+"This file isn’t a TetraTint palette backup." = "Αυτό το αρχείο δεν είναι αντίγραφο ασφαλείας παλέτας του TetraTint.";

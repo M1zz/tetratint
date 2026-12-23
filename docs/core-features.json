@@ -1,0 +1,58 @@
+{
+  "features": [
+    {
+      "id": "variants",
+      "test": "TetraTintTests/VariantDeriverTests",
+      "title": "색 하나로 네 모드 만들기",
+      "steps": [
+        "색 화면에서 라이트 색 하나를 넣는다"
+      ],
+      "expect": "라이트 · 라이트 고대비 · 다크 · 다크 고대비 색이 나오고 고대비 색은 대비 기준을 통과한다"
+    },
+    {
+      "id": "contrast",
+      "test": "TetraTintTests/ContrastLevelTests",
+      "title": "대비 검사와 통과하는 가까운 색",
+      "steps": [
+        "대비 검사하기에서 배경색을 고른다"
+      ],
+      "expect": "대비와 통과 여부가 맞게 나오고, 권하는 색으로 바꾸면 기준을 통과한다"
+    },
+    {
+      "id": "color-vision",
+      "test": "TetraTintTests/CVDSimulationTests",
+      "title": "색각이상 · 시니어의 눈으로 보기",
+      "steps": [
+        "색각 확인하기를 연다"
+      ],
+      "expect": "유형마다 다르게 보이는 색과 헷갈리는 짝이 나온다"
+    },
+    {
+      "id": "export",
+      "test": "TetraTintTests/ExportTests",
+      "title": "Xcode 색 파일로 내보내기",
+      "steps": [
+        "색을 .colorset 으로 저장한다"
+      ],
+      "expect": "Xcode 가 네 모드 색이 든 색 세트로 읽는다"
+    },
+    {
+      "id": "import",
+      "test": "TetraTintTests/ColorSetImportTests",
+      "title": "Xcode 색 파일 불러오기",
+      "steps": [
+        "팔레트에서 .xcassets 를 고른다"
+      ],
+      "expect": "색마다 네 모드 값이 그대로 팔레트에 담긴다"
+    },
+    {
+      "id": "palette",
+      "test": "TetraTintTests/PaletteStoreTests",
+      "title": "팔레트에 담고 다시 열어도 남아 있기",
+      "steps": [
+        "색을 팔레트에 저장하고 앱을 다시 연다"
+      ],
+      "expect": "담은 색이 그대로 있다"
+    }
+  ]
+}

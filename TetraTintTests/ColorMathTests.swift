@@ -220,6 +220,22 @@ final class PaletteStoreTests: XCTestCase {
         XCTAssertEqual(store.unseenCount, 1)
     }
 
+    func testBackupRestoresOnlyMissingColors() throws {
+        let store = PaletteStore()
+        store.items = []
+        store.add(name: "a", set: VariantDeriver.derive(fromLight: "#007AFF"))
+        store.add(name: "b", set: VariantDeriver.derive(fromLight: "#FF3B30"))
+        let backup = try store.backup()
+        store.remove(store.items[0])
+        store.add(name: "c", set: VariantDeriver.derive(fromLight: "#34C759"))
+        try store.restore(from: backup)
+        XCTAssertEqual(store.items.map(\.name), ["b", "c", "a"])
+        // 두 번 되돌려도 늘지 않고, 엉뚱한 파일은 팔레트를 건드리지 않는다.
+        try store.restore(from: backup)
+        XCTAssertThrowsError(try store.restore(from: Data("nope".utf8)))
+        XCTAssertEqual(store.items.count, 3)
+    }
+
     func testPalettePersistsAcrossLaunches() {
         let first = PaletteStore()
         first.add(name: "accent", set: VariantDeriver.derive(fromLight: "#34C759"))
@@ -280,7 +296,10 @@ final class ContrastLevelTests: XCTestCase {
         XCTAssertEqual(WCAG.closestPassing(RGB(hex: "#000000")!, on: RGB(hex: "#FFFFFF")!)?.hexString, "#000000")
     }
 
-    // MARK: Xcode 색 불러오기
+}
+
+/// Xcode 색 파일 불러오기.
+final class ColorSetImportTests: XCTestCase {
 
     func testImportReadsBackWhatWeExport() throws {
         let root = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString + ".xcassets")

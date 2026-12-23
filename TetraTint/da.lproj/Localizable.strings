@@ -342,3 +342,8 @@
 "Aging eyes simulation" = "Simulering af aldrende øjne";
 "Easy for older eyes too (7:1)" = "Let at læse også for ældre øjne (7:1)";
 "Hard for older eyes. Aim for 7:1." = "Svært for ældre øjne. Gå efter 7:1.";
+
+/* Palette backup (preview) */
+"Back up palette…" = "Sikkerhedskopiér palet…";
+"Restore palette…" = "Gendan palet…";
+"This file isn’t a TetraTint palette backup." = "Filen er ikke en sikkerhedskopi af en TetraTint-palet.";

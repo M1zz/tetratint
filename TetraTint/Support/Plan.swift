@@ -62,6 +62,8 @@ enum PlanFeature: String, Identifiable, CaseIterable {
     case importColors
     /// 색각 화면에서 노안 색감과 그때 헷갈리는 짝.
     case agingEyes
+    /// 팔레트 백업 · 되돌리기. 아직 미리 써 보기라 비교표에는 없다 (→ TetraTintRoadmap `backup`).
+    case paletteBackup
 
     var id: String { rawValue }
 
@@ -70,7 +72,7 @@ enum PlanFeature: String, Identifiable, CaseIterable {
         case .unlimitedPalette, .bulkAudit, .colorVision, .safePalettes: .plus
         case .colorSetFiles, .assetCatalog, .dynamicTypeCode, .shortcuts,
              .contrastPair, .menuBarPicker, .contrastReport, .importColors,
-             .agingEyes: .pro
+             .agingEyes, .paletteBackup: .pro
         }
     }
 }

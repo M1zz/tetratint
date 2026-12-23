@@ -342,3 +342,8 @@
 "Aging eyes simulation" = "Simulación de vista envejecida";
 "Easy for older eyes too (7:1)" = "Fácil de leer también para personas mayores (7:1)";
 "Hard for older eyes. Aim for 7:1." = "Difícil para personas mayores. Apunta a 7:1.";
+
+/* Palette backup (preview) */
+"Back up palette…" = "Respaldar paleta…";
+"Restore palette…" = "Restaurar paleta…";
+"This file isn’t a TetraTint palette backup." = "Este archivo no es un respaldo de paleta de TetraTint.";

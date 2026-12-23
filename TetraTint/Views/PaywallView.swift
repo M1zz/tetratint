@@ -508,6 +508,8 @@ extension PlanFeature {
             String(localized: "Import Xcode colors", comment: "Feature: read .xcassets and .colorset into the palette")
         case .agingEyes:
             String(localized: "Aging eyes simulation", comment: "Feature: how colors look through the yellowed lens of an older eye")
+        case .paletteBackup:
+            String(localized: "Back up and restore palettes", comment: "Roadmap item: backup")
         }
     }
 

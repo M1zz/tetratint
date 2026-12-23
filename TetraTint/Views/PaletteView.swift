@@ -1,10 +1,13 @@
 import SwiftUI
+import UniformTypeIdentifiers
 import LeeoKit
 
 struct PaletteView: View {
     @EnvironmentObject private var store: PaletteStore
     @EnvironmentObject private var appState: AppState
     private let purchases = PurchaseManager.shared
+    /// 설정 ▸ 앞으로 만들 기능의 미리 써 보기 스위치.
+    @AppStorage(LeeoPreview.key("backup")) private var previewsBackup = false
 
     var body: some View {
         Group {
@@ -16,6 +19,9 @@ struct PaletteView: View {
         }
         .navigationTitle("Palette")
         .toolbar {
+            if previewsBackup {
+                ToolbarItem { backupMenu }
+            }
             ToolbarItem {
                 let lock = purchases.lock(.importColors)
                 Button {
@@ -58,6 +64,46 @@ struct PaletteView: View {
         for color in found { store.add(name: color.name, set: color.set) }
         // 팔레트를 보고 있으니 "새 색" 배지는 필요 없다.
         store.unseenCount = 0
+    }
+
+    // MARK: 백업 (미리 써 보기)
+
+    private var backupMenu: some View {
+        let lock = purchases.lock(.paletteBackup)
+        return Menu {
+            Button("Back up palette…") {
+                if let lock { appState.paywall = lock } else { backUp() }
+            }
+            .disabled(store.items.isEmpty)
+            Button("Restore palette…") {
+                if let lock { appState.paywall = lock } else { restore() }
+            }
+        } label: {
+            Label("Back up and restore palettes", systemImage: lock == nil ? "externaldrive" : "lock")
+        }
+        .help("Back up and restore palettes")
+    }
+
+    private func backUp() {
+        let panel = NSSavePanel()
+        panel.allowedContentTypes = [.json]
+        panel.nameFieldStringValue = "TetraTint.json"
+        guard panel.runModal() == .OK, let url = panel.url else { return }
+        do { try store.backup().write(to: url, options: .atomic) } catch { NSAlert(error: error).runModal() }
+    }
+
+    private func restore() {
+        let panel = NSOpenPanel()
+        panel.allowedContentTypes = [.json]
+        guard panel.runModal() == .OK, let url = panel.url else { return }
+        do {
+            try store.restore(from: Data(contentsOf: url))
+            store.unseenCount = 0
+        } catch {
+            let alert = NSAlert()
+            alert.messageText = String(localized: "This file isn’t a TetraTint palette backup.")
+            alert.runModal()
+        }
     }
 
     private var emptyState: some View {

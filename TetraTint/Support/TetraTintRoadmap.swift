@@ -18,13 +18,13 @@ import LeeoKit
 extension TetraTintSpec {
     static var roadmap: [LeeoRoadmapItem] {[
         // MARK: 다음에 만들어요
-        .init(id: "a11y.voiceover", status: .building,
+        .init(id: "a11y.voiceover", status: .shipped("1.0.2"),
               title: NSLocalizedString("Better VoiceOver support", comment: "Roadmap item: a11y.voiceover"),
               detail: NSLocalizedString("VoiceOver reads every color, button, and value in a sensible order.", comment: "Roadmap item detail: a11y.voiceover")),
         .init(id: "a11y.contrast", status: .building,
               title: NSLocalizedString("Easier-to-see interface", comment: "Roadmap item: a11y.contrast"),
               detail: NSLocalizedString("Labels and controls stay crisp with Increase Contrast turned on.", comment: "Roadmap item detail: a11y.contrast")),
-        .init(id: "a11y.motion", status: .building,
+        .init(id: "a11y.motion", status: .shipped("1.0.2"),
               title: NSLocalizedString("Reduced motion", comment: "Roadmap item: a11y.motion"),
               detail: NSLocalizedString("With Reduce Motion on, effects like colors flying into your palette get calmer.", comment: "Roadmap item detail: a11y.motion")),
         .init(id: "onboarding", status: .shipped("2026.50.2"),
@@ -45,9 +45,11 @@ extension TetraTintSpec {
         .init(id: "sync.icloud", status: .planned,
               title: NSLocalizedString("Palettes on all your Macs", comment: "Roadmap item: sync.icloud"),
               detail: NSLocalizedString("Pick up the same palette on your other Macs with iCloud.", comment: "Roadmap item detail: sync.icloud")),
-        .init(id: "backup", status: .planned,
+        .init(id: "backup", status: .building,
               title: NSLocalizedString("Back up and restore palettes", comment: "Roadmap item: backup"),
-              detail: NSLocalizedString("Save your palette to a file and load it back anytime.", comment: "Roadmap item detail: backup")),
+              detail: NSLocalizedString("Save your palette to a file and load it back anytime.", comment: "Roadmap item detail: backup"),
+              // 미리 써 보기: 스위치를 켜면 팔레트 툴바에 백업 메뉴가 선다 (→ PaletteView).
+              preview: true),
         .init(id: "data.delete", status: .planned,
               title: NSLocalizedString("Clear the whole palette", comment: "Roadmap item: data.delete"),
               detail: NSLocalizedString("Remove every saved color at once when you want a fresh start.", comment: "Roadmap item detail: data.delete")),

@@ -342,3 +342,8 @@
 "Aging eyes simulation" = "시니어의 눈 시뮬레이션";
 "Easy for older eyes too (7:1)" = "시니어도 편하게 읽어요 (7:1)";
 "Hard for older eyes. Aim for 7:1." = "시니어는 읽기 어려워요. 7:1을 목표로 하세요.";
+
+/* Palette backup (preview) */
+"Back up palette…" = "팔레트 백업…";
+"Restore palette…" = "팔레트 되돌리기…";
+"This file isn’t a TetraTint palette backup." = "TetraTint 팔레트 백업 파일이 아니에요.";

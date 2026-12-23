@@ -342,3 +342,8 @@
 "Aging eyes simulation" = "Simulasi mata lansia";
 "Easy for older eyes too (7:1)" = "Mudah dibaca lansia juga (7:1)";
 "Hard for older eyes. Aim for 7:1." = "Sulit dibaca lansia. Targetkan 7:1.";
+
+/* Palette backup (preview) */
+"Back up palette…" = "Cadangkan palet…";
+"Restore palette…" = "Pulihkan palet…";
+"This file isn’t a TetraTint palette backup." = "File ini bukan cadangan palet TetraTint.";

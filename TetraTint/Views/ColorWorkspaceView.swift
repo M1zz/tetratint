@@ -82,6 +82,7 @@ struct ColorWorkspaceView: View {
                     }
                     .font(.title3.weight(.semibold))
                     .padding(.vertical, 11)
+                    .padding(.horizontal, 12)
                     .frame(maxWidth: .infinity)
                     .background(lens == option ? Color.accentColor : Color(nsColor: .controlBackgroundColor))
                     .foregroundStyle(lens == option ? Color.white : Color.primary)
@@ -95,7 +96,7 @@ struct ColorWorkspaceView: View {
                 .accessibilityAddTraits(lens == option ? .isSelected : [])
             }
         }
-        .frame(maxWidth: 820)
+        .frame(maxWidth: 960)
     }
 
     @ViewBuilder

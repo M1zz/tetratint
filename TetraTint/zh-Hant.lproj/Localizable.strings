@@ -342,3 +342,8 @@
 "Aging eyes simulation" = "年長者視覺模擬";
 "Easy for older eyes too (7:1)" = "年長者也能輕鬆閱讀 (7:1)";
 "Hard for older eyes. Aim for 7:1." = "年長者較難閱讀，建議達到 7:1。";
+
+/* Palette backup (preview) */
+"Back up palette…" = "備份色票…";
+"Restore palette…" = "回復色票…";
+"This file isn’t a TetraTint palette backup." = "此檔案不是 TetraTint 色票備份。";

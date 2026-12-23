@@ -342,3 +342,8 @@
 "Aging eyes simulation" = "Mô phỏng mắt người cao tuổi";
 "Easy for older eyes too (7:1)" = "Người cao tuổi cũng dễ đọc (7:1)";
 "Hard for older eyes. Aim for 7:1." = "Người cao tuổi khó đọc. Hãy nhắm tới 7:1.";
+
+/* Palette backup (preview) */
+"Back up palette…" = "Sao lưu bảng màu…";
+"Restore palette…" = "Khôi phục bảng màu…";
+"This file isn’t a TetraTint palette backup." = "Tệp này không phải bản sao lưu bảng màu TetraTint.";

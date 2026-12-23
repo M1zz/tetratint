@@ -342,3 +342,8 @@
 "Aging eyes simulation" = "Simulace stárnoucích očí";
 "Easy for older eyes too (7:1)" = "Dobře čitelné i pro starší oči (7:1)";
 "Hard for older eyes. Aim for 7:1." = "Pro starší oči hůř čitelné. Miřte na 7:1.";
+
+/* Palette backup (preview) */
+"Back up palette…" = "Zálohovat paletu…";
+"Restore palette…" = "Obnovit paletu…";
+"This file isn’t a TetraTint palette backup." = "Tento soubor není záloha palety TetraTint.";

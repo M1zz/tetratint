@@ -342,3 +342,8 @@
 "Aging eyes simulation" = "Ikääntyvien silmien simulointi";
 "Easy for older eyes too (7:1)" = "Helppolukuinen myös ikääntyville (7:1)";
 "Hard for older eyes. Aim for 7:1." = "Vaikealukuinen ikääntyville. Tavoittele suhdetta 7:1.";
+
+/* Palette backup (preview) */
+"Back up palette…" = "Varmuuskopioi paletti…";
+"Restore palette…" = "Palauta paletti…";
+"This file isn’t a TetraTint palette backup." = "Tämä tiedosto ei ole TetraTint-paletin varmuuskopio.";

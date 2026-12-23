@@ -3,6 +3,183 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.52.1
+
+### App Store (English, en-US)
+
+Pick a color right from the menu bar
+Compare any text and background color
+See your colors through aging eyes
+Save PDF reports and import Xcode colors
+
+### 앱스토어 (한국어, ko)
+
+메뉴 막대에서 바로 색을 찍고 값을 봐요
+글자색과 배경색을 맞대어 대비를 확인해요
+시니어의 눈에 색이 어떻게 보이는지 봐요
+검사 결과를 PDF로 저장하고 Xcode 색을 불러와요
+
+### App Store (en-GB)
+
+Pick a colour right from the menu bar
+Compare any text and background colour
+See your colours through ageing eyes
+Save PDF reports, import Xcode colours
+
+### App Store (Chinese Simplified, zh-Hans)
+
+在菜单栏直接取色并查看色值
+任选文字色与背景色对比
+模拟老年人眼中的颜色
+对比度报告存为 PDF，并可导入 Xcode 颜色
+
+### App Store (Chinese Traditional, zh-Hant)
+
+從選單列直接取色並查看色值
+任選文字色與背景色來比較對比
+模擬年長者眼中的顏色
+對比報告存成 PDF，並可輸入 Xcode 顏色
+
+### App Store (Japanese, ja)
+
+メニューバーから色を取得して値を確認
+文字色と背景色を並べてコントラストを確認
+加齢した目での色の見え方を確認
+結果をPDFで保存、Xcodeの色も読み込めます
+
+### App Store (Russian, ru)
+
+Берите цвет прямо из строки меню
+Сравнивайте цвет текста и фона
+Смотрите на цвета глазами пожилых людей
+Отчёты в PDF и импорт цветов Xcode
+
+### App Store (Spanish Mexico, es-MX)
+
+Toma un color desde la barra de menús
+Compara el color del texto y del fondo
+Mira tus colores con vista envejecida
+Informes en PDF y colores de Xcode
+
+### App Store (German, de-DE)
+
+Farben direkt per Menüleiste aufnehmen
+Text- und Hintergrundfarbe vergleichen
+Farben mit alternden Augen sehen
+PDF-Berichte und Import von Xcode-Farben
+
+### App Store (French, fr-FR)
+
+Pipette dans la barre des menus
+Comparez couleur du texte et du fond
+Voyez vos couleurs avec des yeux âgés
+Rapports PDF et import de couleurs Xcode
+
+### App Store (Italian, it)
+
+Preleva colori dalla barra dei menu
+Confronta il colore di testo e sfondo
+Guarda i colori con occhi anziani
+Report in PDF e importazione da Xcode
+
+### App Store (Portuguese Brazil, pt-BR)
+
+Capture cores direto da barra de menus
+Compare a cor do texto com a do fundo
+Veja suas cores com olhos envelhecidos
+Relatórios em PDF e cores do Xcode
+
+### App Store (Thai, th)
+
+ดูดสีจากแถบเมนูและดูค่าสีได้ทันที
+เทียบสีตัวอักษรกับสีพื้นหลัง
+ดูสีผ่านดวงตาของผู้สูงวัย
+บันทึกรายงาน PDF และนำเข้าสีจาก Xcode
+
+### App Store (Vietnamese, vi)
+
+Lấy màu ngay từ thanh menu
+So sánh màu chữ với màu nền
+Xem màu qua mắt người cao tuổi
+Lưu báo cáo PDF và nhập màu từ Xcode
+
+### App Store (Czech, cs)
+
+Naberte barvu přímo z řádku nabídek
+Porovnejte barvu textu a pozadí
+Podívejte se na barvy staršíma očima
+Zprávy v PDF a import barev z Xcode
+
+### App Store (Danish, da)
+
+Vælg en farve direkte fra menulinjen
+Sammenlign tekst- og baggrundsfarve
+Se dine farver med aldrende øjne
+PDF-rapporter og import af Xcode-farver
+
+### App Store (Greek, el)
+
+Πάρτε χρώμα από τη γραμμή μενού
+Συγκρίνετε χρώμα κειμένου και φόντου
+Δείτε τα χρώματα με μάτια ηλικιωμένων
+Αναφορές PDF και εισαγωγή από το Xcode
+
+### App Store (Finnish, fi)
+
+Poimi väri suoraan valikkoriviltä
+Vertaa tekstin ja taustan väriä
+Katso värejä ikääntyvin silmin
+PDF-raportit ja Xcode-värien tuonti
+
+### App Store (Indonesian, id)
+
+Ambil warna langsung dari bar menu
+Bandingkan warna teks dan latar
+Lihat warna melalui mata lansia
+Laporan PDF dan impor warna Xcode
+
+### App Store (Norwegian, no)
+
+Hent en farge rett fra menylinjen
+Sammenlign tekst- og bakgrunnsfarge
+Se fargene dine med aldrende øyne
+PDF-rapporter og import av Xcode-farger
+
+### App Store (Dutch, nl-NL)
+
+Kies een kleur vanuit de menubalk
+Vergelijk tekst- en achtergrondkleur
+Bekijk kleuren door oudere ogen
+Pdf-rapporten en import uit Xcode
+
+### App Store (Polish, pl)
+
+Pobierz kolor prosto z paska menu
+Porównaj kolor tekstu i tła
+Zobacz kolory oczami seniora
+Raporty PDF i import kolorów z Xcode
+
+### App Store (Swedish, sv)
+
+Hämta en färg direkt från menyraden
+Jämför textfärg och bakgrundsfärg
+Se dina färger med åldrande ögon
+PDF-rapporter och import av Xcode-färger
+
+### App Store (Turkish, tr)
+
+Menü çubuğundan doğrudan renk seçin
+Metin ve arka plan rengini karşılaştırın
+Renkleri yaşlanan gözlerle görün
+PDF raporları ve Xcode renk aktarımı
+
+### App Store (Arabic, ar)
+
+التقط لونًا مباشرة من شريط القوائم
+قارن لون النص بلون الخلفية
+شاهد ألوانك بعيون كبار السن
+تقارير PDF واستيراد ألوان Xcode
+
 ## 2026.50.2
 
 ### App Store (English, en-US)

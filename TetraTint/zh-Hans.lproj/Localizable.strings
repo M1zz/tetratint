@@ -342,3 +342,8 @@
 "Aging eyes simulation" = "老年视觉模拟";
 "Easy for older eyes too (7:1)" = "老年人也能轻松阅读 (7:1)";
 "Hard for older eyes. Aim for 7:1." = "老年人较难阅读，建议达到 7:1。";
+
+/* Palette backup (preview) */
+"Back up palette…" = "备份调色板…";
+"Restore palette…" = "恢复调色板…";
+"This file isn’t a TetraTint palette backup." = "此文件不是 TetraTint 调色板备份。";
