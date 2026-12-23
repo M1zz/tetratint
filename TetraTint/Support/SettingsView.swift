@@ -54,7 +54,10 @@ struct TetraTintSettingsView: View {
     /// 지금 쓰는 칸 · 요금제 보기 · 구독 관리 · 평생으로 바꾸기 · 회원 카드 · 응원 · 선물 · 구매 복원.
     private var planSection: some View {
         Section {
-            LabeledContent("Your plan", value: purchases.tier.title)
+            // 산 사람은 눌러서 내 회원 카드로 들어간다
+            LeeoPlanLink<TetraTintSpec> {
+                LabeledContent("Your plan", value: purchases.tier.title)
+            }
             if purchases.isEarlyUser {
                 Text("You were here before plans existed, so Pro is yours to keep.")
                     .foregroundStyle(.secondary)
@@ -75,8 +78,6 @@ struct TetraTintSettingsView: View {
                     }
                 }
             }
-            // 내 회원 카드: 등급(요금제 · 응원)이 있을 때만 선다
-            LeeoMemberCardRow<TetraTintSpec>()
             // 개발자 응원하기: 판매 중인 팁이 있어야 선다
             LeeoTipJarLink<TetraTintSpec>(tipJar: purchases.tipJar)
             if let first = purchases.store.gifts.first, let last = purchases.store.gifts.last {
