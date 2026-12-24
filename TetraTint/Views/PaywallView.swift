@@ -525,3 +525,38 @@ extension PlanFeature {
         }
     }
 }
+
+// MARK: - 회원 카드 화면에 넘길 지금 요금제 (→ LeeoPlanLink)
+
+extension PlanFeature {
+    var systemImage: String {
+        switch self {
+        case .unlimitedPalette: "paintpalette"
+        case .bulkAudit: "checklist"
+        case .colorVision: "eye"
+        case .safePalettes: "swatchpalette"
+        case .colorSetFiles: "square.and.arrow.down"
+        case .assetCatalog: "shippingbox"
+        case .dynamicTypeCode: "textformat.size"
+        case .shortcuts: "command"
+        case .contrastPair: "circle.lefthalf.filled"
+        case .menuBarPicker: "eyedropper"
+        case .contrastReport: "doc.richtext"
+        case .importColors: "square.and.arrow.up.on.square"
+        case .agingEyes: "eyeglasses"
+        case .paletteBackup: "clock.arrow.circlepath"
+        }
+    }
+}
+
+extension PlanTier {
+    /// 팔레트 백업은 미리 써 보기라 비교표처럼 뺀다.
+    /// 무료면 nil. 새로 열린 것부터, 아래 칸에서 열린 것까지 적는다.
+    var plan: LeeoPlan? {
+        guard self > .free else { return nil }
+        return LeeoPlan(id: self == .pro ? "pro" : "plus", name: self == .pro ? "Pro" : "Plus",
+                        features: PlanFeature.allCases.filter { $0.tier <= self && $0 != .paletteBackup }
+                            .sorted { $0.tier > $1.tier }
+                            .map { .init(icon: $0.systemImage, title: $0.title) })
+    }
+}

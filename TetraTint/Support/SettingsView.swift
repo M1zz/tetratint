@@ -55,8 +55,10 @@ struct TetraTintSettingsView: View {
     private var planSection: some View {
         Section {
             // 산 사람은 눌러서 내 회원 카드로 들어간다
-            LeeoPlanLink<TetraTintSpec> {
+            LeeoPlanLink<TetraTintSpec>(purchases.tier.plan) {
                 LabeledContent("Your plan", value: purchases.tier.title)
+            } plans: {
+                PaywallView()
             }
             if purchases.isEarlyUser {
                 Text("You were here before plans existed, so Pro is yours to keep.")
