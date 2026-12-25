@@ -55,9 +55,9 @@
 "Light HC" = "라이트 고대비";
 "Dark HC" = "다크 고대비";
 "Light mode default (Any Appearance)" = "라이트 모드 기본값 (Any Appearance)";
-"Light with Increase Contrast on" = "라이트 + 손쉽게 사용 대비 증가 켰을 때";
+"Light with Increase Contrast on" = "라이트 + 손쉬운 사용의 대비 증가를 켰을 때";
 "Dark mode default" = "다크 모드 기본값";
-"Dark with Increase Contrast on" = "다크 + 손쉽게 사용 대비 증가 켰을 때";
+"Dark with Increase Contrast on" = "다크 + 손쉬운 사용의 대비 증가를 켰을 때";
 
 /* Color vision deficiency subtitles */
 "Normal vision" = "일반 색각";
@@ -69,7 +69,7 @@
 /* Safe palettes */
 "Scientific visualization standard, 8 colors" = "과학 시각화 표준, 8색";
 "IBM accessibility palette, 5 colors" = "IBM 접근성 팔레트, 5색";
-"Qualitative data visualization, 7 colors" = "정성적 데이터 시각화, 7색";
+"Qualitative data visualization, 7 colors" = "범주형 데이터 시각화, 7색";
 
 /* Generator */
 "Light mode base color" = "라이트 모드 기준 색상";
@@ -100,7 +100,7 @@
 "Finds color pairs that become too similar to tell apart under simulation." = "시뮬레이션했을 때 서로 너무 비슷해져 헷갈리는 색 쌍을 찾아냅니다.";
 "Recommended safe palettes" = "색맹 안전 팔레트";
 "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "위에서 충돌이 있었다면, 모든 색각 유형에서 잘 구분되는 검증된 팔레트로 교체하세요.";
-"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "저장된 팔레트가 없어 Okabe Ito 데모 팔레트를 표시합니다. Generator에서 색을 저장하면 내 팔레트가 검사됩니다.";
+"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "저장된 팔레트가 없어 Okabe Ito 데모 팔레트를 표시합니다. 색상 화면에서 색을 저장하면 내 팔레트가 검사됩니다.";
 "Color" = "색상";
 "All color pairs stay distinguishable across every vision type (ΔE ≥ 12)" = "모든 색상 쌍이 모든 색각 유형에서 구분 가능합니다 (ΔE ≥ 12)";
 "ΔE %@ under %@" = "%2$@에서 ΔE %1$@";
@@ -111,7 +111,7 @@
 /* Contrast audit */
 "Paste the colors your app uses (separated by line breaks or commas)" = "앱에서 사용 중인 색상 붙여넣기 (줄바꿈 또는 쉼표 구분)";
 "Audit" = "검사";
-"Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds." = "라이트(vs 흰색)와 다크(vs 검정) 배경 각각에 대해 WCAG 기준으로 선별합니다.";
+"Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds." = "라이트(vs 흰색)와 다크(vs 검정) 배경 각각에 대해 WCAG 기준으로 검사합니다.";
 "Preview: %lld colors" = "미리보기: %lld개";
 "Preview: %lld colors, %lld unrecognized" = "미리보기: %1$lld개 중 %2$lld개 인식 불가";
 "%lld of %lld colors need a high-contrast variant" = "총 %2$lld개 중 %1$lld개가 고대비 변형이 필요합니다";
@@ -151,7 +151,7 @@
 "Export .xcassets" = ".xcassets 내보내기";
 "Export every saved color as one asset catalog" = "저장된 모든 색을 하나의 에셋 카탈로그로 내보내기";
 "No saved colors" = "저장된 색상 없음";
-"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "Generator에서 색을 만들어 저장하고, 브랜드 팔레트 전체를 하나의 .xcassets 카탈로그로 내보내세요.";
+"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "색상 화면에서 색을 만들어 저장하고, 브랜드 팔레트 전체를 하나의 .xcassets 카탈로그로 내보내세요.";
 "Each color is saved as four variants" = "각 색은 4가지 변형으로 저장됩니다";
 "Export %@.colorset" = "%@.colorset 내보내기";
 "Delete" = "삭제";
@@ -197,13 +197,13 @@
 
 /* Tips */
 "Pick any color on screen" = "화면의 어떤 색이든 추출하세요";
-"Click the eyedropper, then click a pixel in any app, website, or design file. It becomes the working color everywhere." = "스포이드를 누른 뒤 다른 앱, 웹사이트, 디자인 파일의 아무 지점이나 클릭하세요. 그 색이 모든 화면의 작업 색상이 됩니다.";
+"Click the eyedropper, then click a pixel in any app, website, or design file. It becomes the working color everywhere." = "스포이트를 누른 뒤 다른 앱, 웹사이트, 디자인 파일의 아무 지점이나 클릭하세요. 그 색이 모든 화면의 작업 색상이 됩니다.";
 "See the whole app as others do" = "다른 사람의 눈으로 앱 전체를 보세요";
 "Turn on a color vision preview to view every screen as someone with protanopia, deuteranopia, or tritanopia sees it." = "색각 프리뷰를 켜면 적색맹, 녹색맹, 청색맹인 사람에게 보이는 대로 모든 화면을 볼 수 있습니다.";
 
 /* Shortcuts (App Intents) */
 "Pick Color from Screen" = "화면에서 색 추출";
-"Opens TetraTint and starts the eyedropper so you can pick any color on screen." = "TetraTint를 열고 스포이드를 켜서 화면의 어떤 색이든 추출할 수 있게 합니다.";
+"Opens TetraTint and starts the eyedropper so you can pick any color on screen." = "TetraTint를 열고 스포이트를 켜서 화면의 어떤 색이든 추출할 수 있게 합니다.";
 "Open in TetraTint" = "TetraTint에서 열기";
 "Opens a TetraTint screen: Color, Dynamic Type, System colors, or Palette." = "TetraTint의 화면 하나를 엽니다: 색상, 다이나믹 타입, 시스템 색상, 팔레트.";
 "Screen" = "화면";
@@ -216,9 +216,9 @@
 "Better VoiceOver support" = "VoiceOver로 더 편하게";
 "VoiceOver reads every color, button, and value in a sensible order." = "VoiceOver가 색과 단추, 값을 빠짐없이 알맞은 순서로 읽어 줘요.";
 "Easier-to-see interface" = "보기 편한 대비";
-"Labels and controls stay crisp with Increase Contrast turned on." = "대비 높이기를 켜도 글자와 단추가 또렷하게 보여요.";
-"Reduced motion" = "움직임 줄이기";
-"With Reduce Motion on, effects like colors flying into your palette get calmer." = "움직임 줄이기를 켜면 색이 팔레트로 날아가는 효과 같은 움직임이 차분해져요.";
+"Labels and controls stay crisp with Increase Contrast turned on." = "대비 증가를 켜도 글자와 단추가 또렷하게 보여요.";
+"Reduced motion" = "동작 줄이기";
+"With Reduce Motion on, effects like colors flying into your palette get calmer." = "동작 줄이기를 켜면 색이 팔레트로 날아가는 효과 같은 움직임이 차분해져요.";
 "More languages" = "더 많은 언어";
 "Use TetraTint in more languages, not just English and Korean." = "영어와 한국어 말고도 더 많은 나라 말로 쓸 수 있게 해요.";
 "What’s new" = "업데이트 소식";
@@ -237,7 +237,7 @@
 "Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "앱 이름을 말하지 않아도 Siri가 스포이트를 켜거나 필요한 화면을 바로 열어 줘요.";
 
 /* Tip ask card: how many times colors were saved or exported */
-"You've saved or exported colors %lld times with TetraTint" = "TetraTint 로 색을 %lld번 저장하거나 내보냈어요";
+"You've saved or exported colors %lld times with TetraTint" = "TetraTint로 색을 %lld번 저장하거나 내보냈어요";
 
 /* 손쉬운 사용: 사이드바 팔레트 배지(VoiceOver) */
 "%lld new colors" = "새 색 %lld개";
@@ -303,17 +303,17 @@
 "Color blindness" = "색맹";
 "Seen by" = "보는 눈";
 "Original" = "원래 색";
-"Preview in use" = "미리 보기";
+"Preview in use" = "미리보기";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "화면에 쓰인 색을 원래 모습과 색약이나 색맹인 사람에게 보이는 모습으로 나란히 봅니다";
 
 /* Siri · 단축어: 대비 계산 */
 "Check Contrast" = "대비 계산";
-"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "#1A73E8 같은 hex 글로 받은 두 색의 WCAG 대비를 계산하고, 텍스트 기준을 통과하는지 알려 줍니다.";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "#1A73E8 같은 hex 값으로 받은 두 색의 WCAG 대비를 계산하고, 텍스트 기준을 통과하는지 알려 줍니다.";
 "Text Color" = "텍스트 색";
-"Hex text, like #1A73E8 or 1A73E8" = "#1A73E8 이나 1A73E8 같은 hex 글";
+"Hex text, like #1A73E8 or 1A73E8" = "#1A73E8이나 1A73E8 같은 hex 값";
 "What’s the hex code of the text color?" = "텍스트 색의 hex 코드가 뭐예요?";
 "Background Color" = "배경 색";
-"Hex text, like #FFFFFF or FFF" = "#FFFFFF 나 FFF 같은 hex 글";
+"Hex text, like #FFFFFF or FFF" = "#FFFFFF나 FFF 같은 hex 값";
 "What’s the hex code of the background color?" = "배경 색의 hex 코드가 뭐예요?";
 "Contrast of ${foreground} on ${background}" = "${background} 위 ${foreground} 대비";
 "%@:1 — passes AAA for all text." = "%@:1 — 모든 텍스트가 AAA를 통과해요.";
@@ -321,14 +321,14 @@
 "%@:1 — passes AA for large text only." = "%@:1 — 큰 텍스트만 AA를 통과해요.";
 "%@:1 — not enough contrast for text." = "%@:1 — 텍스트에 쓰기엔 대비가 모자라요.";
 "Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "단축어는 TetraTint Pro에서 열려요. TetraTint를 열어 요금제를 확인해 주세요.";
-"“%@” isn’t a hex color. Try something like #1A73E8." = "hex 색이 아니에요: %@. #1A73E8 처럼 말해 주세요.";
+"“%@” isn’t a hex color. Try something like #1A73E8." = "hex 색이 아니에요: %@. #1A73E8처럼 말해 주세요.";
 "Send a Gift" = "선물하기";
 
 /* Expert tools: two colors, menu bar, report, import */
 "Click a value to copy" = "값을 누르면 복사돼요";
-"Show eyedropper in menu bar" = "메뉴 막대에 스포이드 보기";
+"Show eyedropper in menu bar" = "메뉴 막대에 스포이트 보기";
 "Contrast between any two colors" = "두 색 맞대어 대비 보기";
-"Menu bar eyedropper" = "메뉴 막대 스포이드";
+"Menu bar eyedropper" = "메뉴 막대 스포이트";
 "Use closest passing color: %@" = "통과하는 가장 가까운 색 쓰기: %@";
 "Save report" = "보고서 저장";
 "Contrast report" = "대비 보고서";
@@ -345,5 +345,5 @@
 
 /* Palette backup (preview) */
 "Back up palette…" = "팔레트 백업…";
-"Restore palette…" = "팔레트 되돌리기…";
+"Restore palette…" = "팔레트 복원…";
 "This file isn’t a TetraTint palette backup." = "TetraTint 팔레트 백업 파일이 아니에요.";

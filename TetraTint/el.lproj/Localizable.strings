@@ -1,8 +1,8 @@
 /* Color vision preview */
 "Color vision preview" = "Προεπισκόπηση όρασης χρωμάτων";
-"Preview the whole app as someone with color vision deficiency sees it" = "Δείτε ολόκληρη την εφαρμογή όπως τη βλέπει κάποιος με αχρωματοψία";
+"Preview the whole app as someone with color vision deficiency sees it" = "Δείτε ολόκληρη την εφαρμογή όπως τη βλέπει κάποιος με δυσχρωματοψία";
 "simulated colors, not the real ones" = "προσομοιωμένα χρώματα, όχι τα πραγματικά";
-"Exit" = "Έξοδος";
+"Exit" = "Απενεργοποίηση";
 "Normal" = "Κανονική";
 "Protanopia" = "Πρωτανοπία";
 "Deuteranopia" = "Δευτερανοπία";
@@ -39,9 +39,9 @@
 "Generate variants" = "Δημιουργία παραλλαγών";
 "Check contrast" = "Έλεγχος αντίθεσης";
 "Simulate color vision" = "Προσομοίωση όρασης χρωμάτων";
-"Generate and export light, dark, and high-contrast variants" = "Δημιουργήστε και εξαγάγετε παραλλαγές για φωτεινή, σκοτεινή και υψηλή αντίθεση";
+"Generate and export light, dark, and high-contrast variants" = "Δημιουργήστε και εξαγάγετε παραλλαγές φωτεινής και σκοτεινής λειτουργίας και υψηλής αντίθεσης";
 "Check the color against WCAG contrast thresholds" = "Ελέγξτε το χρώμα με βάση τα όρια αντίθεσης του WCAG";
-"Simulate how the color looks with color vision deficiency" = "Δείτε πώς φαίνεται το χρώμα σε άτομα με αχρωματοψία";
+"Simulate how the color looks with color vision deficiency" = "Δείτε πώς φαίνεται το χρώμα σε άτομα με δυσχρωματοψία";
 "Dynamic Type" = "Dynamic Type";
 "System colors" = "Χρώματα συστήματος";
 "Palette" = "Παλέτα";
@@ -95,12 +95,12 @@
 
 /* Color vision screen */
 "Color vision simulation" = "Προσομοίωση όρασης χρωμάτων";
-"This shows how your colors look to people with color vision deficiency. It is the current state, not a suggestion to change them." = "Εδώ βλέπετε πώς φαίνονται τα χρώματά σας σε άτομα με αχρωματοψία. Είναι η τρέχουσα κατάσταση και όχι πρόταση αλλαγής.";
-"Conflict warnings" = "Προειδοποιήσεις σύγχυσης";
+"This shows how your colors look to people with color vision deficiency. It is the current state, not a suggestion to change them." = "Εδώ βλέπετε πώς φαίνονται τα χρώματά σας σε άτομα με δυσχρωματοψία. Είναι η τρέχουσα κατάσταση και όχι πρόταση αλλαγής.";
+"Conflict warnings" = "Προειδοποιήσεις για χρώματα που συγχέονται";
 "Finds color pairs that become too similar to tell apart under simulation." = "Εντοπίζει ζεύγη χρωμάτων που στην προσομοίωση γίνονται πολύ όμοια και δεν ξεχωρίζουν.";
 "Recommended safe palettes" = "Προτεινόμενες ασφαλείς παλέτες";
 "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "Αν παραπάνω εμφανίστηκαν συγκρούσεις, αλλάξτε σε μια δοκιμασμένη παλέτα που ξεχωρίζει σε κάθε τύπο όρασης.";
-"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Δεν υπάρχει αποθηκευμένη παλέτα, γι' αυτό εμφανίζεται η δοκιμαστική παλέτα Okabe Ito. Αποθηκεύστε χρώματα στο Generator για να ελεγχθεί η δική σας παλέτα.";
+"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Δεν υπάρχει αποθηκευμένη παλέτα, γι’ αυτό εμφανίζεται η δοκιμαστική παλέτα Okabe Ito. Αποθηκεύστε χρώματα στη «Δημιουργία παραλλαγών» για να ελεγχθεί η δική σας παλέτα.";
 "Color" = "Χρώμα";
 "All color pairs stay distinguishable across every vision type (ΔE ≥ 12)" = "Όλα τα ζεύγη χρωμάτων ξεχωρίζουν σε κάθε τύπο όρασης (ΔE ≥ 12)";
 "ΔE %@ under %@" = "ΔE %1$@ σε %2$@";
@@ -112,9 +112,9 @@
 "Paste the colors your app uses (separated by line breaks or commas)" = "Επικολλήστε τα χρώματα που χρησιμοποιεί η εφαρμογή σας (χωρισμένα με αλλαγές γραμμής ή κόμματα)";
 "Audit" = "Έλεγχος";
 "Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds." = "Ελέγχει κάθε χρώμα σε φωτεινό (έναντι λευκού) και σκοτεινό (έναντι μαύρου) φόντο με τα όρια του WCAG.";
-"Preview: %lld colors" = "Προεπισκόπηση: %lld χρώματα";
-"Preview: %lld colors, %lld unrecognized" = "Προεπισκόπηση: %1$lld χρώματα, %2$lld μη αναγνωρισμένα";
-"%lld of %lld colors need a high-contrast variant" = "%1$lld από %2$lld χρώματα χρειάζονται παραλλαγή υψηλής αντίθεσης";
+"Preview: %lld colors" = "Χρώματα στην προεπισκόπηση: %lld";
+"Preview: %lld colors, %lld unrecognized" = "Χρώματα στην προεπισκόπηση: %1$lld, μη αναγνωρισμένα: %2$lld";
+"%lld of %lld colors need a high-contrast variant" = "Χρειάζονται παραλλαγή υψηλής αντίθεσης: %1$lld από %2$lld χρώματα";
 "Use as is" = "Κατάλληλο ως έχει";
 "Needs high contrast" = "Χρειάζεται υψηλή αντίθεση";
 "Decorative only" = "Μόνο για διακόσμηση";
@@ -151,7 +151,7 @@
 "Export .xcassets" = "Εξαγωγή .xcassets";
 "Export every saved color as one asset catalog" = "Εξαγωγή όλων των αποθηκευμένων χρωμάτων σε έναν κατάλογο πόρων";
 "No saved colors" = "Κανένα αποθηκευμένο χρώμα";
-"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "Δημιουργήστε ένα χρώμα και αποθηκεύστε το εδώ και μετά εξαγάγετε ολόκληρη την παλέτα της επωνυμίας σας ως έναν κατάλογο .xcassets.";
+"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "Δημιουργήστε ένα χρώμα στη «Δημιουργία παραλλαγών» και αποθηκεύστε το. Μετά εξαγάγετε ολόκληρη την παλέτα της επωνυμίας σας ως έναν κατάλογο .xcassets.";
 "Each color is saved as four variants" = "Κάθε χρώμα αποθηκεύεται σε τέσσερις παραλλαγές";
 "Export %@.colorset" = "Εξαγωγή %@.colorset";
 "Delete" = "Διαγραφή";
@@ -185,8 +185,8 @@
 "TetraTint made a dark and a high-contrast version of your color. Switch between them." = "Το TetraTint δημιούργησε μια σκοτεινή εκδοχή και μια εκδοχή υψηλής αντίθεσης του χρώματός σας. Εναλλάξτε ανάμεσά τους.";
 "Mode" = "Λειτουργία";
 "Your color" = "Το χρώμα σας";
-"Take it to your code" = "Πάρτε το στον κώδικά σας";
-"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Αντιγράψτε τον κώδικα και επικολλήστε τον στο έργο σας στο Xcode. Κάθε λειτουργία αλλάζει μόνη της.";
+"Take it to your code" = "Μεταφέρετέ το στον κώδικά σας";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Αντιγράψτε τον κώδικα και επικολλήστε τον στο έργο σας στο Xcode. Το χρώμα προσαρμόζεται μόνο του σε κάθε λειτουργία.";
 "Copy code" = "Αντιγραφή κώδικα";
 "Skip" = "Παράλειψη";
 "Next" = "Επόμενο";
@@ -216,23 +216,23 @@
 "Better VoiceOver support" = "Καλύτερη υποστήριξη VoiceOver";
 "VoiceOver reads every color, button, and value in a sensible order." = "Το VoiceOver διαβάζει κάθε χρώμα, κουμπί και τιμή με λογική σειρά.";
 "Easier-to-see interface" = "Πιο ευανάγνωστο περιβάλλον";
-"Labels and controls stay crisp with Increase Contrast turned on." = "Τα κείμενα και τα κουμπιά μένουν καθαρά με ενεργή την Αύξηση αντίθεσης.";
+"Labels and controls stay crisp with Increase Contrast turned on." = "Τα κείμενα και τα κουμπιά θα μένουν ευδιάκριτα με ενεργή την Αύξηση αντίθεσης.";
 "Reduced motion" = "Μείωση κίνησης";
 "With Reduce Motion on, effects like colors flying into your palette get calmer." = "Με ενεργή τη Μείωση κίνησης, εφέ όπως τα χρώματα που πετούν προς την παλέτα γίνονται πιο ήρεμα.";
 "More languages" = "Περισσότερες γλώσσες";
-"Use TetraTint in more languages, not just English and Korean." = "Χρησιμοποιήστε το TetraTint σε περισσότερες γλώσσες, όχι μόνο αγγλικά και κορεατικά.";
+"Use TetraTint in more languages, not just English and Korean." = "Θα μπορείτε να χρησιμοποιείτε το TetraTint σε περισσότερες γλώσσες, όχι μόνο στα αγγλικά και τα κορεατικά.";
 "What’s new" = "Τι νέο υπάρχει";
-"After an update, see what’s new the first time you open the app." = "Μετά από μια ενημέρωση, δείτε τι νέο υπάρχει την πρώτη φορά που ανοίγετε την εφαρμογή.";
+"After an update, see what’s new the first time you open the app." = "Μετά από μια ενημέρωση, θα βλέπετε τι νέο υπάρχει την πρώτη φορά που ανοίγετε την εφαρμογή.";
 "Replies to your feedback" = "Απαντήσεις στα σχόλιά σας";
-"Read our replies to your feedback right in the app." = "Διαβάστε τις απαντήσεις μας στα σχόλιά σας μέσα στην ίδια την εφαρμογή.";
+"Read our replies to your feedback right in the app." = "Θα διαβάζετε τις απαντήσεις μας στα σχόλιά σας μέσα στην ίδια την εφαρμογή.";
 "Desktop widgets" = "Widget επιφάνειας εργασίας";
-"See your palette right on the desktop without opening the app." = "Δείτε την παλέτα σας απευθείας στην επιφάνεια εργασίας χωρίς να ανοίξετε την εφαρμογή.";
+"See your palette right on the desktop without opening the app." = "Θα βλέπετε την παλέτα σας απευθείας στην επιφάνεια εργασίας χωρίς να ανοίγετε την εφαρμογή.";
 "Palettes on all your Macs" = "Παλέτες σε όλα τα Mac σας";
-"Pick up the same palette on your other Macs with iCloud." = "Συνεχίστε με την ίδια παλέτα στα άλλα σας Mac μέσω iCloud.";
+"Pick up the same palette on your other Macs with iCloud." = "Θα συνεχίζετε με την ίδια παλέτα στα άλλα σας Mac μέσω iCloud.";
 "Back up and restore palettes" = "Αντίγραφο ασφαλείας και επαναφορά παλετών";
-"Save your palette to a file and load it back anytime." = "Αποθηκεύστε την παλέτα σε αρχείο και φορτώστε την ξανά όποτε θέλετε.";
+"Save your palette to a file and load it back anytime." = "Θα αποθηκεύετε την παλέτα σε αρχείο και θα τη φορτώνετε ξανά όποτε θέλετε.";
 "Clear the whole palette" = "Εκκαθάριση ολόκληρης της παλέτας";
-"Remove every saved color at once when you want a fresh start." = "Διαγράψτε όλα τα αποθηκευμένα χρώματα με μία κίνηση όταν θέλετε να ξεκινήσετε από την αρχή.";
+"Remove every saved color at once when you want a fresh start." = "Θα διαγράφετε όλα τα αποθηκευμένα χρώματα με μία κίνηση όταν θέλετε να ξεκινήσετε από την αρχή.";
 "Just Ask Siri" = "Απλώς ζητήστε το από τη Siri";
 "Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "Η Siri θα ενεργοποιεί το σταγονόμετρο ή θα ανοίγει την οθόνη που χρειάζεστε, ακόμη κι αν δεν πείτε το όνομα της εφαρμογής.";
 
@@ -240,7 +240,7 @@
 "You've saved or exported colors %lld times with TetraTint" = "Έχετε αποθηκεύσει ή εξαγάγει χρώματα %lld φορές με το TetraTint";
 
 /* 손쉬운 사용: 사이드바 팔레트 배지(VoiceOver) */
-"%lld new colors" = "%lld νέα χρώματα";
+"%lld new colors" = "Νέα χρώματα: %lld";
 
 /* 손쉬운 사용: 스포이트 버튼의 음성 명령 이름 */
 "Eyedropper" = "Σταγονόμετρο";
@@ -296,19 +296,19 @@
 "Protanomaly" = "Πρωτανωμαλία";
 "Deuteranomaly" = "Δευτερανωμαλία";
 "Tritanomaly" = "Τριτανωμαλία";
-"Weak red, about 1% of men" = "Αδύναμο κόκκινο, περίπου 1% των ανδρών";
-"Weak green, about 5% of men" = "Αδύναμο πράσινο, περίπου 5% των ανδρών";
-"Weak blue, rare" = "Αδύναμο μπλε, σπάνια";
+"Weak red, about 1% of men" = "Μειωμένη αντίληψη του κόκκινου, περίπου 1% των ανδρών";
+"Weak green, about 5% of men" = "Μειωμένη αντίληψη του πράσινου, περίπου 5% των ανδρών";
+"Weak blue, rare" = "Μειωμένη αντίληψη του μπλε, σπάνια";
 "Color weakness" = "Μειωμένη χρωματική όραση";
 "Color blindness" = "Αχρωματοψία";
 "Seen by" = "Όραση";
 "Original" = "Αρχικό";
-"Preview in use" = "Προεπισκόπηση σε χρήση";
+"Preview in use" = "Προεπισκόπηση";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "Δείτε το χρώμα σε χρήση, όπως είναι και όπως το βλέπουν άτομα με μειωμένη χρωματική όραση ή αχρωματοψία";
 
 /* Siri · 단축어: 대비 계산 */
 "Check Contrast" = "Έλεγχος αντίθεσης";
-"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "Υπολογίζει τον λόγο αντίθεσης WCAG ανάμεσα σε δύο χρώματα σε μορφή hex, όπως #1A73E8, και σου λέει αν το κείμενο περνά.";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "Υπολογίζει τον λόγο αντίθεσης WCAG ανάμεσα σε δύο χρώματα σε μορφή hex, όπως #1A73E8, και σας λέει αν περνά τα όρια για κείμενο.";
 "Text Color" = "Χρώμα κειμένου";
 "Hex text, like #1A73E8 or 1A73E8" = "Κείμενο hex, όπως #1A73E8 ή 1A73E8";
 "What’s the hex code of the text color?" = "Ποιος είναι ο κωδικός hex του χρώματος κειμένου;";
@@ -320,8 +320,8 @@
 "%@:1 — passes AA for body text." = "%@:1 — περνά AA για κανονικό κείμενο.";
 "%@:1 — passes AA for large text only." = "%@:1 — περνά AA μόνο για μεγάλο κείμενο.";
 "%@:1 — not enough contrast for text." = "%@:1 — η αντίθεση δεν αρκεί για κείμενο.";
-"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Οι Συντομεύσεις ανήκουν στο TetraTint Pro. Άνοιξε το TetraTint για να δεις τα πακέτα.";
-"“%@” isn’t a hex color. Try something like #1A73E8." = "Το «%@» δεν είναι χρώμα hex. Δοκίμασε κάτι σαν #1A73E8.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Οι Συντομεύσεις ανήκουν στο TetraTint Pro. Ανοίξτε το TetraTint για να δείτε τα προγράμματα.";
+"“%@” isn’t a hex color. Try something like #1A73E8." = "Το «%@» δεν είναι χρώμα hex. Δοκιμάστε κάτι σαν #1A73E8.";
 "Send a Gift" = "Στείλτε δώρο";
 
 /* Expert tools: two colors, menu bar, report, import */

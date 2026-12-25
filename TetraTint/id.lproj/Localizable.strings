@@ -1,6 +1,6 @@
 /* Color vision preview */
 "Color vision preview" = "Pratinjau penglihatan warna";
-"Preview the whole app as someone with color vision deficiency sees it" = "Lihat seluruh app seperti yang terlihat oleh penderita gangguan penglihatan warna";
+"Preview the whole app as someone with color vision deficiency sees it" = "Lihat seluruh app seperti yang terlihat oleh orang dengan gangguan penglihatan warna";
 "simulated colors, not the real ones" = "warna simulasi, bukan warna asli";
 "Exit" = "Matikan";
 "Normal" = "Normal";
@@ -31,6 +31,9 @@
 "Light" = "Muda";
 "Pale" = "Pucat";
 
+/* Color name: %1$@ = qualifier (Dark), %2$@ = hue (Blue) */
+"%@ %@" = "%2$@ %1$@";
+
 /* Navigation & view titles */
 "Color" = "Warna";
 "Variants" = "Varian";
@@ -41,7 +44,7 @@
 "Simulate color vision" = "Simulasikan penglihatan warna";
 "Generate and export light, dark, and high-contrast variants" = "Buat dan ekspor varian terang, gelap, dan kontras tinggi";
 "Check the color against WCAG contrast thresholds" = "Periksa warna terhadap ambang kontras WCAG";
-"Simulate how the color looks with color vision deficiency" = "Simulasikan tampilan warna bagi penderita gangguan penglihatan warna";
+"Simulate how the color looks with color vision deficiency" = "Simulasikan tampilan warna bagi orang dengan gangguan penglihatan warna";
 "Dynamic Type" = "Dynamic Type";
 "System colors" = "Warna sistem";
 "Palette" = "Palet";
@@ -55,9 +58,9 @@
 "Light HC" = "Terang KT";
 "Dark HC" = "Gelap KT";
 "Light mode default (Any Appearance)" = "Bawaan mode terang (Any Appearance)";
-"Light with Increase Contrast on" = "Terang dengan Tingkatkan Kontras aktif";
+"Light with Increase Contrast on" = "Terang dengan Tambah Kontras aktif";
 "Dark mode default" = "Bawaan mode gelap";
-"Dark with Increase Contrast on" = "Gelap dengan Tingkatkan Kontras aktif";
+"Dark with Increase Contrast on" = "Gelap dengan Tambah Kontras aktif";
 
 /* Color vision deficiency subtitles */
 "Normal vision" = "Penglihatan normal";
@@ -95,12 +98,12 @@
 
 /* Color vision screen */
 "Color vision simulation" = "Simulasi penglihatan warna";
-"This shows how your colors look to people with color vision deficiency. It is the current state, not a suggestion to change them." = "Ini menunjukkan tampilan warna Anda bagi penderita gangguan penglihatan warna. Ini kondisi saat ini, bukan saran untuk mengubahnya.";
+"This shows how your colors look to people with color vision deficiency. It is the current state, not a suggestion to change them." = "Ini menunjukkan tampilan warna Anda bagi orang dengan gangguan penglihatan warna. Ini kondisi saat ini, bukan saran untuk mengubahnya.";
 "Conflict warnings" = "Peringatan warna sulit dibedakan";
 "Finds color pairs that become too similar to tell apart under simulation." = "Menemukan pasangan warna yang jadi terlalu mirip untuk dibedakan saat disimulasikan.";
 "Recommended safe palettes" = "Palet aman buta warna";
 "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "Jika ada konflik di atas, ganti dengan palet terverifikasi yang tetap mudah dibedakan di semua jenis penglihatan.";
-"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Belum ada palet tersimpan, jadi palet demo Okabe Ito ditampilkan. Simpan warna di Generator untuk memeriksa palet Anda sendiri.";
+"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Belum ada palet tersimpan, jadi palet demo Okabe Ito ditampilkan. Simpan warna di Warna ▸ Varian untuk memeriksa palet Anda sendiri.";
 "Color" = "Warna";
 "All color pairs stay distinguishable across every vision type (ΔE ≥ 12)" = "Semua pasangan warna tetap bisa dibedakan di semua jenis penglihatan (ΔE ≥ 12)";
 "ΔE %@ under %@" = "ΔE %1$@ pada %2$@";
@@ -129,7 +132,7 @@
 "Style" = "Gaya";
 "Custom font PostScript name" = "Nama PostScript font kustom";
 "Category" = "Kategori";
-"The quick brown fox jumps over the lazy dog" = "Kuda pacu cokelat itu melompati anjing malas";
+"The quick brown fox jumps over the lazy dog" = "Rubah cokelat yang gesit melompati anjing malas";
 "Code" = "Kode";
 "Text style sizes (pt)" = "Ukuran gaya teks (pt)";
 "Large is the default. In accessibility sizes (AX1 to AX5), Body grows to %@pt, over three times the default, so avoid fixed heights, fixed padding, and lineLimit(1)." = "Large adalah bawaannya. Pada ukuran aksesibilitas (AX1 sampai AX5), Body membesar hingga %@pt, lebih dari tiga kali ukuran bawaan, jadi hindari tinggi tetap, padding tetap, dan lineLimit(1).";
@@ -151,7 +154,7 @@
 "Export .xcassets" = "Ekspor .xcassets";
 "Export every saved color as one asset catalog" = "Ekspor semua warna tersimpan sebagai satu katalog aset";
 "No saved colors" = "Belum ada warna tersimpan";
-"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "Buat warna di Generator dan simpan di sini, lalu ekspor seluruh palet merek Anda sebagai satu katalog .xcassets.";
+"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "Buat warna di Warna ▸ Varian dan simpan di sini, lalu ekspor seluruh palet merek Anda sebagai satu katalog .xcassets.";
 "Each color is saved as four variants" = "Tiap warna disimpan dalam empat varian";
 "Export %@.colorset" = "Ekspor %@.colorset";
 "Delete" = "Hapus";
@@ -199,7 +202,7 @@
 "Pick any color on screen" = "Ambil warna apa pun di layar";
 "Click the eyedropper, then click a pixel in any app, website, or design file. It becomes the working color everywhere." = "Klik pipet, lalu klik piksel di app, situs web, atau file desain mana pun. Warna itu menjadi warna kerja di semua layar.";
 "See the whole app as others do" = "Lihat seluruh app seperti orang lain melihatnya";
-"Turn on a color vision preview to view every screen as someone with protanopia, deuteranopia, or tritanopia sees it." = "Aktifkan pratinjau penglihatan warna untuk melihat setiap layar seperti yang terlihat oleh penderita protanopia, deuteranopia, atau tritanopia.";
+"Turn on a color vision preview to view every screen as someone with protanopia, deuteranopia, or tritanopia sees it." = "Aktifkan pratinjau penglihatan warna untuk melihat setiap layar seperti yang terlihat oleh orang dengan protanopia, deuteranopia, atau tritanopia.";
 
 /* Shortcuts (App Intents) */
 "Pick Color from Screen" = "Ambil Warna dari Layar";
@@ -216,28 +219,28 @@
 "Better VoiceOver support" = "Dukungan VoiceOver yang lebih baik";
 "VoiceOver reads every color, button, and value in a sensible order." = "VoiceOver membacakan setiap warna, tombol, dan nilai dengan urutan yang masuk akal.";
 "Easier-to-see interface" = "Tampilan yang lebih jelas";
-"Labels and controls stay crisp with Increase Contrast turned on." = "Label dan kontrol tetap tajam saat Tingkatkan Kontras diaktifkan.";
+"Labels and controls stay crisp with Increase Contrast turned on." = "Label dan kontrol tetap tajam saat Tambah Kontras diaktifkan.";
 "Reduced motion" = "Kurangi gerakan";
 "With Reduce Motion on, effects like colors flying into your palette get calmer." = "Saat Kurangi Gerakan aktif, efek seperti warna yang terbang ke palet menjadi lebih tenang.";
 "More languages" = "Lebih banyak bahasa";
-"Use TetraTint in more languages, not just English and Korean." = "Gunakan TetraTint dalam lebih banyak bahasa, tidak hanya Inggris dan Korea.";
+"Use TetraTint in more languages, not just English and Korean." = "TetraTint akan tersedia dalam lebih banyak bahasa, tidak hanya Inggris dan Korea.";
 "What’s new" = "Yang baru";
-"After an update, see what’s new the first time you open the app." = "Setelah pembaruan, lihat apa yang baru saat pertama kali membuka app.";
+"After an update, see what’s new the first time you open the app." = "Setelah pembaruan, Anda akan melihat apa yang baru saat pertama kali membuka app.";
 "Replies to your feedback" = "Balasan untuk masukan Anda";
-"Read our replies to your feedback right in the app." = "Baca balasan kami atas masukan Anda langsung di dalam app.";
+"Read our replies to your feedback right in the app." = "Anda akan bisa membaca balasan kami atas masukan Anda langsung di dalam app.";
 "Desktop widgets" = "Widget desktop";
-"See your palette right on the desktop without opening the app." = "Lihat palet Anda langsung di desktop tanpa membuka app.";
+"See your palette right on the desktop without opening the app." = "Anda akan bisa melihat palet langsung di desktop tanpa membuka app.";
 "Palettes on all your Macs" = "Palet di semua Mac Anda";
-"Pick up the same palette on your other Macs with iCloud." = "Lanjutkan memakai palet yang sama di Mac lain lewat iCloud.";
+"Pick up the same palette on your other Macs with iCloud." = "Anda akan bisa melanjutkan palet yang sama di Mac lain lewat iCloud.";
 "Back up and restore palettes" = "Cadangkan dan pulihkan palet";
-"Save your palette to a file and load it back anytime." = "Simpan palet ke file dan muat kembali kapan saja.";
+"Save your palette to a file and load it back anytime." = "Anda akan bisa menyimpan palet ke file dan memuatnya kembali kapan saja.";
 "Clear the whole palette" = "Kosongkan seluruh palet";
-"Remove every saved color at once when you want a fresh start." = "Hapus semua warna tersimpan sekaligus saat ingin memulai dari awal.";
+"Remove every saved color at once when you want a fresh start." = "Anda akan bisa menghapus semua warna tersimpan sekaligus saat ingin memulai dari awal.";
 "Just Ask Siri" = "Cukup minta Siri";
-"Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "Siri akan menyalakan pipet atau membuka layar yang Anda perlukan, meski Anda tidak menyebut nama aplikasinya.";
+"Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "Siri akan menyalakan pipet atau membuka layar yang Anda perlukan, meski Anda tidak menyebut nama app.";
 
 /* Tip ask card: how many times colors were saved or exported */
-"You've saved or exported colors %lld times with TetraTint" = "Kamu sudah menyimpan atau mengekspor warna %lld kali dengan TetraTint";
+"You've saved or exported colors %lld times with TetraTint" = "Anda sudah menyimpan atau mengekspor warna %lld kali dengan TetraTint";
 
 /* 손쉬운 사용: 사이드바 팔레트 배지(VoiceOver) */
 "%lld new colors" = "%lld warna baru";
@@ -265,7 +268,7 @@
 "Loading plans…" = "Memuat paket…";
 "Couldn't load plans. Check your internet connection and try again." = "Paket tidak dapat dimuat. Periksa koneksi internet Anda lalu coba lagi.";
 "Try Again" = "Coba Lagi";
-"Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends, and are charged to your Apple Account. New subscribers get the first year of a yearly plan at a discount once; after that it renews at the regular price. Manage or cancel anytime in your App Store account settings. Lifetime is a one-time payment and never renews." = "Langganan diperpanjang otomatis dengan harga yang sama kecuali dibatalkan setidaknya 24 jam sebelum periode berakhir, dan ditagihkan ke Akun Apple Anda. Pelanggan baru mendapat diskon tahun pertama paket tahunan satu kali; setelah itu diperpanjang dengan harga normal. Kelola atau batalkan kapan saja di pengaturan akun App Store. Seumur hidup adalah pembayaran sekali dan tidak pernah diperpanjang.";
+"Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends, and are charged to your Apple Account. New subscribers get the first year of a yearly plan at a discount once; after that it renews at the regular price. Manage or cancel anytime in your App Store account settings. Lifetime is a one-time payment and never renews." = "Langganan diperpanjang otomatis dengan harga yang sama kecuali dibatalkan setidaknya 24 jam sebelum periode berakhir, dan ditagihkan ke Akun Apple Anda. Pelanggan baru mendapat diskon tahun pertama paket tahunan satu kali; setelah itu diperpanjang dengan harga normal. Kelola atau batalkan kapan saja di pengaturan akun App Store. Paket seumur hidup cukup dibayar sekali dan tidak pernah diperpanjang.";
 "Terms of Use" = "Ketentuan Penggunaan";
 "Privacy Policy" = "Kebijakan Privasi";
 "Restore Purchases" = "Pulihkan Pembelian";
@@ -289,25 +292,25 @@
 "Free palettes hold up to %lld colors" = "Palet gratis menampung hingga %lld warna";
 "No purchases were found for this Apple Account." = "Tidak ditemukan pembelian untuk Akun Apple ini.";
 "Your plan" = "Paket Anda";
-"You were here before plans existed, so Pro is yours to keep." = "Anda sudah memakai aplikasi ini sebelum ada paket, jadi Pro tetap milik Anda.";
+"You were here before plans existed, so Pro is yours to keep." = "Anda sudah memakai app ini sebelum ada paket, jadi Pro tetap milik Anda.";
 "See Plans" = "Lihat Paket";
 
 /* Color preview lens, color weakness */
 "Protanomaly" = "Protanomali";
 "Deuteranomaly" = "Deuteranomali";
 "Tritanomaly" = "Tritanomali";
-"Weak red, about 1% of men" = "Merah lemah, sekitar 1% pria";
-"Weak green, about 5% of men" = "Hijau lemah, sekitar 5% pria";
-"Weak blue, rare" = "Biru lemah, jarang";
-"Color weakness" = "Buta warna parsial";
+"Weak red, about 1% of men" = "Lemah warna merah, sekitar 1% pria";
+"Weak green, about 5% of men" = "Lemah warna hijau, sekitar 5% pria";
+"Weak blue, rare" = "Lemah warna biru, jarang";
+"Color weakness" = "Lemah warna";
 "Color blindness" = "Buta warna";
-"Seen by" = "Cara melihat";
+"Seen by" = "Dilihat oleh";
 "Original" = "Asli";
 "Preview in use" = "Pratinjau penggunaan";
-"See the color in use, as it is and as people with color weakness or color blindness see it" = "Lihat warna saat digunakan, seperti aslinya dan seperti yang dilihat orang dengan buta warna parsial atau buta warna";
+"See the color in use, as it is and as people with color weakness or color blindness see it" = "Lihat warna saat digunakan, seperti aslinya dan seperti yang dilihat orang dengan lemah warna atau buta warna";
 
 /* Siri · 단축어: 대비 계산 */
-"Check Contrast" = "Periksa kontras";
+"Check Contrast" = "Periksa Kontras";
 "Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "Menghitung rasio kontras WCAG antara dua warna dalam teks hex, seperti #1A73E8, dan memberi tahu apakah teks lolos.";
 "Text Color" = "Warna teks";
 "Hex text, like #1A73E8 or 1A73E8" = "Teks hex, seperti #1A73E8 atau 1A73E8";

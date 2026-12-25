@@ -2,7 +2,7 @@
 "Color vision preview" = "Prévia da visão de cores";
 "Preview the whole app as someone with color vision deficiency sees it" = "Veja o app inteiro como uma pessoa com deficiência de visão de cores o enxerga";
 "simulated colors, not the real ones" = "cores simuladas, não as reais";
-"Exit" = "Sair";
+"Exit" = "Desativar";
 "Normal" = "Normal";
 "Protanopia" = "Protanopia";
 "Deuteranopia" = "Deuteranopia";
@@ -31,6 +31,9 @@
 "Light" = "Claro";
 "Pale" = "Suave";
 
+/* Color name: %1$@ = qualifier (Dark), %2$@ = hue (Blue) */
+"%@ %@" = "%2$@ %1$@";
+
 /* Navigation & view titles */
 "Color" = "Cor";
 "Variants" = "Variantes";
@@ -47,7 +50,7 @@
 "Palette" = "Paleta";
 
 /* Appearance variants */
-"Light (Any)" = "Claro (Qualquer)";
+"Light (Any)" = "Claro (padrão)";
 "Light High Contrast" = "Claro com alto contraste";
 "Dark" = "Escuro";
 "Dark High Contrast" = "Escuro com alto contraste";
@@ -88,7 +91,7 @@
 "AA text" = "Texto AA";
 "Low" = "Baixo";
 "Button" = "Botão";
-"Tint label" = "Rótulo de tom";
+"Tint label" = "Rótulo colorido";
 "Progress" = "Progresso";
 "Copy hex" = "Copiar hex";
 "Fine-tune this variant manually" = "Ajustar esta variante manualmente";
@@ -96,11 +99,11 @@
 /* Color vision screen */
 "Color vision simulation" = "Simulação de visão de cores";
 "This shows how your colors look to people with color vision deficiency. It is the current state, not a suggestion to change them." = "Mostra como suas cores aparecem para pessoas com deficiência de visão de cores. É a situação atual, não uma sugestão para mudá-las.";
-"Conflict warnings" = "Alertas de confusão";
+"Conflict warnings" = "Alertas de conflito";
 "Finds color pairs that become too similar to tell apart under simulation." = "Encontra pares de cores que ficam parecidos demais para distinguir na simulação.";
 "Recommended safe palettes" = "Paletas seguras recomendadas";
 "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "Se houver conflitos acima, troque por uma paleta verificada que continua distinguível em todos os tipos de visão.";
-"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Ainda não há paleta salva, então mostramos a paleta de demonstração Okabe Ito. Salve cores no Generator para analisar a sua própria paleta.";
+"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Ainda não há paleta salva, então mostramos a paleta de demonstração Okabe Ito. Salve cores na tela Cor para analisar a sua própria paleta.";
 "Color" = "Cor";
 "All color pairs stay distinguishable across every vision type (ΔE ≥ 12)" = "Todos os pares de cores continuam distinguíveis em todos os tipos de visão (ΔE ≥ 12)";
 "ΔE %@ under %@" = "ΔE %1$@ em %2$@";
@@ -112,9 +115,9 @@
 "Paste the colors your app uses (separated by line breaks or commas)" = "Cole as cores usadas no seu app (separadas por quebra de linha ou vírgula)";
 "Audit" = "Analisar";
 "Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds." = "Avalia cada cor em fundo claro (contra branco) e escuro (contra preto) com os limites da WCAG.";
-"Preview: %lld colors" = "Prévia: %lld cores";
-"Preview: %lld colors, %lld unrecognized" = "Prévia: %1$lld cores, %2$lld não reconhecidas";
-"%lld of %lld colors need a high-contrast variant" = "%1$lld de %2$lld cores precisam de uma variante de alto contraste";
+"Preview: %lld colors" = "Cores na prévia: %lld";
+"Preview: %lld colors, %lld unrecognized" = "Cores na prévia: %1$lld · Não reconhecidas: %2$lld";
+"%lld of %lld colors need a high-contrast variant" = "Precisam de variante de alto contraste: %1$lld de %2$lld cores";
 "Use as is" = "Pode usar assim";
 "Needs high contrast" = "Precisa de alto contraste";
 "Decorative only" = "Apenas decorativa";
@@ -135,8 +138,8 @@
 "Large is the default. In accessibility sizes (AX1 to AX5), Body grows to %@pt, over three times the default, so avoid fixed heights, fixed padding, and lineLimit(1)." = "Large é o padrão. Nos tamanhos de acessibilidade (AX1 a AX5), o Body chega a %@ pt, mais de três vezes o padrão. Por isso, evite alturas fixas, espaçamentos fixos e lineLimit(1).";
 
 /* System colors */
-"Tint colors" = "Cores de tom";
-"Gray colors" = "Cores de cinza";
+"Tint colors" = "Cores de destaque";
+"Gray colors" = "Tons de cinza";
 "Reference values from Apple's Human Interface Guidelines. Actual values may change between OS releases, so always use the UIColor or Color API in shipping code rather than hard-coding." = "Valores de referência das Human Interface Guidelines da Apple. Os valores reais podem mudar entre versões do sistema, então no código que você publica use sempre a API UIColor ou Color em vez de fixar os valores.";
 "Click to copy %@" = "Clique para copiar %@";
 
@@ -151,7 +154,7 @@
 "Export .xcassets" = "Exportar .xcassets";
 "Export every saved color as one asset catalog" = "Exporta todas as cores salvas em um único catálogo de assets";
 "No saved colors" = "Nenhuma cor salva";
-"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "Gere uma cor e salve aqui; depois exporte a paleta inteira da sua marca em um único catálogo .xcassets.";
+"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "Crie uma cor na tela Cor e salve; depois exporte a paleta inteira da sua marca em um único catálogo .xcassets.";
 "Each color is saved as four variants" = "Cada cor é salva em quatro variantes";
 "Export %@.colorset" = "Exportar %@.colorset";
 "Delete" = "Excluir";
@@ -186,7 +189,7 @@
 "Mode" = "Modo";
 "Your color" = "Sua cor";
 "Take it to your code" = "Leve para o seu código";
-"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Copie o código e cole no seu projeto do Xcode. Cada modo muda sozinho.";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Copie o código e cole no seu projeto do Xcode. A cor muda sozinha conforme o modo.";
 "Copy code" = "Copiar código";
 "Skip" = "Pular";
 "Next" = "Próximo";
@@ -240,7 +243,7 @@
 "You've saved or exported colors %lld times with TetraTint" = "Você já salvou ou exportou cores %lld vezes com o TetraTint";
 
 /* 손쉬운 사용: 사이드바 팔레트 배지(VoiceOver) */
-"%lld new colors" = "%lld cores novas";
+"%lld new colors" = "Cores novas: %lld";
 
 /* 손쉬운 사용: 스포이트 버튼의 음성 명령 이름 */
 "Eyedropper" = "Conta-gotas";
@@ -296,15 +299,15 @@
 "Protanomaly" = "Protanomalia";
 "Deuteranomaly" = "Deuteranomalia";
 "Tritanomaly" = "Tritanomalia";
-"Weak red, about 1% of men" = "Vermelho fraco, cerca de 1% dos homens";
-"Weak green, about 5% of men" = "Verde fraco, cerca de 5% dos homens";
-"Weak blue, rare" = "Azul fraco, rara";
-"Color weakness" = "Visão de cores fraca";
+"Weak red, about 1% of men" = "Menor sensibilidade ao vermelho, cerca de 1% dos homens";
+"Weak green, about 5% of men" = "Menor sensibilidade ao verde, cerca de 5% dos homens";
+"Weak blue, rare" = "Menor sensibilidade ao azul, rara";
+"Color weakness" = "Visão de cores reduzida";
 "Color blindness" = "Daltonismo";
 "Seen by" = "Visto com";
 "Original" = "Original";
 "Preview in use" = "Ver em uso";
-"See the color in use, as it is and as people with color weakness or color blindness see it" = "Veja a cor em uso, como ela é e como pessoas com visão de cores fraca ou daltonismo a veem";
+"See the color in use, as it is and as people with color weakness or color blindness see it" = "Veja a cor em uso, como ela é e como pessoas com visão de cores reduzida ou daltonismo a veem";
 
 /* Siri · 단축어: 대비 계산 */
 "Check Contrast" = "Verificar contraste";
@@ -337,9 +340,9 @@
 "Use palette colors" = "Usar cores da paleta";
 
 /* Older eyes */
-"Aging eyes" = "Olhos envelhecidos";
+"Aging eyes" = "Visão de idosos";
 "Yellowed lens, around age 75" = "Cristalino amarelado, por volta dos 75 anos";
-"Aging eyes simulation" = "Simulação de olhos envelhecidos";
+"Aging eyes simulation" = "Simulação da visão de idosos";
 "Easy for older eyes too (7:1)" = "Fácil de ler também para idosos (7:1)";
 "Hard for older eyes. Aim for 7:1." = "Difícil para idosos. Busque 7:1.";
 

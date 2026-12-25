@@ -2,7 +2,7 @@
 "Color vision preview" = "Förhandsvisning av färgseende";
 "Preview the whole app as someone with color vision deficiency sees it" = "Förhandsvisa hela appen så som den ser ut för någon med nedsatt färgseende";
 "simulated colors, not the real ones" = "simulerade färger, inte de verkliga";
-"Exit" = "Avsluta";
+"Exit" = "Stäng av";
 "Normal" = "Normal";
 "Protanopia" = "Protanopi";
 "Deuteranopia" = "Deuteranopi";
@@ -100,7 +100,7 @@
 "Finds color pairs that become too similar to tell apart under simulation." = "Hittar färgpar som blir så lika varandra att de inte går att skilja åt vid simulering.";
 "Recommended safe palettes" = "Rekommenderade säkra paletter";
 "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "Om det fanns förväxlingar ovan kan du byta till en beprövad palett som går att skilja åt för alla typer av färgseende.";
-"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Ingen palett har sparats än, så demopaletten Okabe Ito visas. Spara färger i Generator för att granska din egen palett.";
+"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Ingen palett har sparats än, så demopaletten Okabe Ito visas. Spara färger under Varianter för att granska din egen palett.";
 "Color" = "Färg";
 "All color pairs stay distinguishable across every vision type (ΔE ≥ 12)" = "Alla färgpar går att skilja åt för alla typer av färgseende (ΔE ≥ 12)";
 "ΔE %@ under %@" = "ΔE %1$@ vid %2$@";
@@ -111,9 +111,9 @@
 /* Contrast audit */
 "Paste the colors your app uses (separated by line breaks or commas)" = "Klistra in färgerna som din app använder (avgränsade med radbrytningar eller kommatecken)";
 "Audit" = "Granska";
-"Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds." = "Prövar varje färg mot ljus (mot vit) och mörk (mot svart) bakgrund enligt WCAG:s gränsvärden.";
-"Preview: %lld colors" = "Förhandsvisning: %lld färger";
-"Preview: %lld colors, %lld unrecognized" = "Förhandsvisning: %1$lld färger, %2$lld som inte känns igen";
+"Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds." = "Prövar varje färg mot ljus (vit) och mörk (svart) bakgrund enligt WCAG:s gränsvärden.";
+"Preview: %lld colors" = "Förhandsvisning (antal färger: %lld)";
+"Preview: %lld colors, %lld unrecognized" = "Förhandsvisning (antal färger: %1$lld, ej igenkända: %2$lld)";
 "%lld of %lld colors need a high-contrast variant" = "%1$lld av %2$lld färger behöver en högkontrastvariant";
 "Use as is" = "Kan användas som den är";
 "Needs high contrast" = "Behöver hög kontrast";
@@ -151,7 +151,7 @@
 "Export .xcassets" = "Exportera .xcassets";
 "Export every saved color as one asset catalog" = "Exportera alla sparade färger som en enda tillgångskatalog";
 "No saved colors" = "Inga sparade färger";
-"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "Skapa en färg och spara den här. Exportera sedan hela varumärkespaletten som en .xcassets-katalog.";
+"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "Skapa en färg under Varianter och spara den. Exportera sedan hela varumärkespaletten som en .xcassets-katalog.";
 "Each color is saved as four variants" = "Varje färg sparas som fyra varianter";
 "Export %@.colorset" = "Exportera %@.colorset";
 "Delete" = "Radera";
@@ -218,7 +218,7 @@
 "Easier-to-see interface" = "Lättare att se";
 "Labels and controls stay crisp with Increase Contrast turned on." = "Etiketter och reglage förblir tydliga när Öka kontrast är påslaget.";
 "Reduced motion" = "Mindre rörelse";
-"With Reduce Motion on, effects like colors flying into your palette get calmer." = "Med Minska rörelser påslaget blir effekter som färger som flyger in i paletten lugnare.";
+"With Reduce Motion on, effects like colors flying into your palette get calmer." = "Med Minska rörelse påslaget blir effekter som färger som flyger in i paletten lugnare.";
 "More languages" = "Fler språk";
 "Use TetraTint in more languages, not just English and Korean." = "Använd TetraTint på fler språk, inte bara engelska och koreanska.";
 "What’s new" = "Nyheter";
@@ -240,7 +240,7 @@
 "You've saved or exported colors %lld times with TetraTint" = "Du har sparat eller exporterat färger %lld gånger med TetraTint";
 
 /* 손쉬운 사용: 사이드바 팔레트 배지(VoiceOver) */
-"%lld new colors" = "%lld nya färger";
+"%lld new colors" = "Nya färger: %lld";
 
 /* 손쉬운 사용: 스포이트 버튼의 음성 명령 이름 */
 "Eyedropper" = "Pipett";
@@ -268,7 +268,7 @@
 "Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends, and are charged to your Apple Account. New subscribers get the first year of a yearly plan at a discount once; after that it renews at the regular price. Manage or cancel anytime in your App Store account settings. Lifetime is a one-time payment and never renews." = "Prenumerationer förnyas automatiskt till samma pris om de inte sägs upp senast 24 timmar före periodens slut, och debiteras ditt Apple‑konto. Nya prenumeranter får rabatt på första året av en årsplan en gång; därefter förnyas den till ordinarie pris. Hantera eller säg upp när som helst i kontoinställningarna för App Store. Livstid är en engångsbetalning som aldrig förnyas.";
 "Terms of Use" = "Användarvillkor";
 "Privacy Policy" = "Integritetspolicy";
-"Restore Purchases" = "Återskapa köp";
+"Restore Purchases" = "Återställ köp";
 "Unlimited" = "Obegränsat";
 "Four mode variants" = "Varianter för fyra lägen";
 "Contrast and WCAG for one color" = "Kontrast och WCAG för en färg";
@@ -303,7 +303,7 @@
 "Color blindness" = "Färgblindhet";
 "Seen by" = "Sett med";
 "Original" = "Original";
-"Preview in use" = "Förhandsvisa i bruk";
+"Preview in use" = "Förhandsvisning";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "Se färgen i bruk, som den är och som personer med färgsvaghet eller färgblindhet ser den";
 
 /* Siri · 단축어: 대비 계산 */
@@ -311,16 +311,16 @@
 "Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "Beräknar WCAG-kontrastförhållandet mellan två färger angivna som hex-text, till exempel #1A73E8, och berättar om text klarar kraven.";
 "Text Color" = "Textfärg";
 "Hex text, like #1A73E8 or 1A73E8" = "Hex-text, till exempel #1A73E8 eller 1A73E8";
-"What’s the hex code of the text color?" = "Vad är hex-koden för textfärgen?";
+"What’s the hex code of the text color?" = "Vilken hex-kod har textfärgen?";
 "Background Color" = "Bakgrundsfärg";
 "Hex text, like #FFFFFF or FFF" = "Hex-text, till exempel #FFFFFF eller FFF";
-"What’s the hex code of the background color?" = "Vad är hex-koden för bakgrundsfärgen?";
+"What’s the hex code of the background color?" = "Vilken hex-kod har bakgrundsfärgen?";
 "Contrast of ${foreground} on ${background}" = "Kontrast för ${foreground} på ${background}";
 "%@:1 — passes AAA for all text." = "%@:1 — klarar AAA för all text.";
 "%@:1 — passes AA for body text." = "%@:1 — klarar AA för brödtext.";
 "%@:1 — passes AA for large text only." = "%@:1 — klarar AA bara för stor text.";
 "%@:1 — not enough contrast for text." = "%@:1 — för låg kontrast för text.";
-"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Genvägar ingår i TetraTint Pro. Öppna TetraTint för att se abonnemangen.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Genvägar ingår i TetraTint Pro. Öppna TetraTint för att se planerna.";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "”%@” är inte en hex-färg. Prova till exempel #1A73E8.";
 "Send a Gift" = "Skicka en gåva";
 

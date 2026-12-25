@@ -11,9 +11,9 @@
 
 /* Color names (spoken for accessibility) */
 "Black" = "Svart";
-"Dark gray" = "Mørk grå";
+"Dark gray" = "Mørkegrå";
 "Gray" = "Grå";
-"Light gray" = "Lys grå";
+"Light gray" = "Lysegrå";
 "White" = "Hvit";
 "Red" = "Rød";
 "Orange" = "Oransje";
@@ -100,7 +100,7 @@
 "Finds color pairs that become too similar to tell apart under simulation." = "Finner fargepar som blir så like at de er vanskelige å skille i simuleringen.";
 "Recommended safe palettes" = "Fargeblindsikre paletter";
 "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "Hvis det var konflikter ovenfor, bytt til en verifisert palett som er lett å skille på tvers av alle fargesynstyper.";
-"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Ingen palett er lagret ennå, så demopaletten Okabe Ito vises. Lagre farger i Generator for å sjekke din egen palett.";
+"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Ingen palett er lagret ennå, så demopaletten Okabe Ito vises. Lagre farger under «Farge» for å sjekke din egen palett.";
 "Color" = "Farge";
 "All color pairs stay distinguishable across every vision type (ΔE ≥ 12)" = "Alle fargepar er lette å skille på tvers av alle fargesynstyper (ΔE ≥ 12)";
 "ΔE %@ under %@" = "ΔE %1$@ ved %2$@";
@@ -151,7 +151,7 @@
 "Export .xcassets" = "Eksporter .xcassets";
 "Export every saved color as one asset catalog" = "Eksporter alle lagrede farger som én ressurskatalog";
 "No saved colors" = "Ingen lagrede farger";
-"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "Lag en farge i Generator og lagre den her, og eksporter så hele merkepaletten som én .xcassets-katalog.";
+"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "Lag en farge under «Farge» og lagre den, og eksporter så hele merkepaletten som én .xcassets-katalog.";
 "Each color is saved as four variants" = "Hver farge lagres i fire varianter";
 "Export %@.colorset" = "Eksporter %@.colorset";
 "Delete" = "Slett";
@@ -186,13 +186,13 @@
 "Mode" = "Modus";
 "Your color" = "Din farge";
 "Take it to your code" = "Ta den med inn i koden";
-"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Kopier koden og lim den inn i Xcode-prosjektet ditt. Hver modus bytter av seg selv.";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Kopier koden og lim den inn i Xcode-prosjektet ditt. Fargen tilpasser seg modusen automatisk.";
 "Copy code" = "Kopier koden";
 "Skip" = "Hopp over";
 "Next" = "Neste";
 "Later" = "Senere";
 "Save to palette and start" = "Lagre i paletten og start";
-"Try it on your first visit" = "Prøv det første gang";
+"Try it on your first visit" = "Prøv det når du åpner appen første gang";
 "The first time you open TetraTint, pick a color, see it in every mode, and copy the code." = "Første gang du åpner TetraTint, velger du en farge, ser den i alle moduser og kopierer koden.";
 
 /* Tips */
@@ -216,9 +216,9 @@
 "Better VoiceOver support" = "Bedre VoiceOver-støtte";
 "VoiceOver reads every color, button, and value in a sensible order." = "VoiceOver leser opp hver farge, knapp og verdi i en logisk rekkefølge.";
 "Easier-to-see interface" = "Lettere å se";
-"Labels and controls stay crisp with Increase Contrast turned on." = "Etiketter og kontroller forblir skarpe når Øk kontrast er slått på.";
+"Labels and controls stay crisp with Increase Contrast turned on." = "Tekst og knapper er tydelige også når Øk kontrast er slått på.";
 "Reduced motion" = "Redusert bevegelse";
-"With Reduce Motion on, effects like colors flying into your palette get calmer." = "Når Reduser bevegelse er på, blir effekter som farger som flyr inn i paletten, roligere.";
+"With Reduce Motion on, effects like colors flying into your palette get calmer." = "Når Reduser bevegelse er på, dempes effekter som at farger flyr inn i paletten.";
 "More languages" = "Flere språk";
 "Use TetraTint in more languages, not just English and Korean." = "Bruk TetraTint på flere språk, ikke bare engelsk og koreansk.";
 "What’s new" = "Nyheter";
@@ -227,8 +227,8 @@
 "Read our replies to your feedback right in the app." = "Les svarene våre på tilbakemeldingene dine rett i appen.";
 "Desktop widgets" = "Skrivebordswidgeter";
 "See your palette right on the desktop without opening the app." = "Se paletten din rett på skrivebordet uten å åpne appen.";
-"Palettes on all your Macs" = "Paletter på alle Mac-ene dine";
-"Pick up the same palette on your other Macs with iCloud." = "Fortsett med den samme paletten på andre Mac-er via iCloud.";
+"Palettes on all your Macs" = "Paletter på alle Macene dine";
+"Pick up the same palette on your other Macs with iCloud." = "Fortsett med den samme paletten på de andre Macene dine via iCloud.";
 "Back up and restore palettes" = "Sikkerhetskopier og gjenopprett paletter";
 "Save your palette to a file and load it back anytime." = "Lagre paletten i en fil og last den inn igjen når som helst.";
 "Clear the whole palette" = "Tøm hele paletten";
@@ -248,7 +248,7 @@
 /* 요금제: 무료 · Plus · Pro (PaywallView · SettingsView · PurchaseManager) */
 "Free" = "Gratis";
 "TetraTint Plus and Pro" = "TetraTint Plus og Pro";
-"Audit your whole palette and send it straight to Xcode. Go yearly or lifetime." = "Sjekk hele paletten og send den rett til Xcode. Velg årlig eller livstid.";
+"Audit your whole palette and send it straight to Xcode. Go yearly or lifetime." = "Sjekk hele paletten og send den rett til Xcode. Velg årsabonnement eller livstidstilgang.";
 "Make one color in four modes and check its contrast." = "Lag én farge i fire moduser og sjekk kontrasten.";
 "Check your whole palette in one go." = "Sjekk hele paletten på én gang.";
 "Send files straight to Xcode, and start from Shortcuts." = "Send filer rett til Xcode, og start fra Snarveier.";
@@ -260,12 +260,12 @@
 "%@ / week" = "%@ / uke";
 "Monthly" = "Månedlig";
 "%@ / month" = "%@ / måned";
-"You own Plus Lifetime, so you pay only the difference." = "Du har Plus på livstid, så du betaler bare mellomlegget.";
+"You own Plus Lifetime, so you pay only the difference." = "Du har Plus med livstidstilgang, så du betaler bare mellomlegget.";
 "Pay %@" = "Betal %@";
 "Loading plans…" = "Laster inn planer …";
 "Couldn't load plans. Check your internet connection and try again." = "Kunne ikke laste inn planer. Sjekk internettforbindelsen og prøv igjen.";
 "Try Again" = "Prøv igjen";
-"Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends, and are charged to your Apple Account. New subscribers get the first year of a yearly plan at a discount once; after that it renews at the regular price. Manage or cancel anytime in your App Store account settings. Lifetime is a one-time payment and never renews." = "Abonnementer fornyes automatisk til samme pris med mindre de sies opp minst 24 timer før perioden er over, og belastes Apple-kontoen din. Nye abonnenter får én gang rabatt på det første året av et årsabonnement; deretter fornyes det til ordinær pris. Administrer eller si opp når som helst i kontoinnstillingene for App Store. Livstid er en engangsbetaling og fornyes aldri.";
+"Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends, and are charged to your Apple Account. New subscribers get the first year of a yearly plan at a discount once; after that it renews at the regular price. Manage or cancel anytime in your App Store account settings. Lifetime is a one-time payment and never renews." = "Abonnementer fornyes automatisk til samme pris med mindre de sies opp minst 24 timer før perioden er over, og belastes Apple-kontoen din. Nye abonnenter får én gang rabatt på det første året av et årsabonnement; deretter fornyes det til ordinær pris. Administrer eller si opp når som helst i kontoinnstillingene for App Store. Livstidstilgang er en engangsbetaling og fornyes aldri.";
 "Terms of Use" = "Bruksvilkår";
 "Privacy Policy" = "Personvernerklæring";
 "Restore Purchases" = "Gjenopprett kjøp";
@@ -280,7 +280,7 @@
 "Included" = "Inkludert";
 "Not included" = "Ikke inkludert";
 "Unlimited palette" = "Ubegrenset palett";
-"Bulk contrast audit and quick fix" = "Kontrastsjekk i bulk og rask retting";
+"Bulk contrast audit and quick fix" = "Samlet kontrastsjekk og rask retting";
 "Color-blind safe palettes" = "Fargeblindsikre paletter";
 "Save .colorset files" = "Lagre .colorset-filer";
 "Export the palette as one .xcassets" = "Eksporter paletten som én .xcassets";
@@ -289,7 +289,7 @@
 "Free palettes hold up to %lld colors" = "Gratispaletter rommer opptil %lld farger";
 "No purchases were found for this Apple Account." = "Fant ingen kjøp for denne Apple-kontoen.";
 "Your plan" = "Planen din";
-"You were here before plans existed, so Pro is yours to keep." = "Du var her før planene kom, så Pro er ditt å beholde.";
+"You were here before plans existed, so Pro is yours to keep." = "Du var her før planene kom, så du får beholde Pro.";
 "See Plans" = "Se planer";
 
 /* Color preview lens, color weakness */
@@ -320,7 +320,7 @@
 "%@:1 — passes AA for body text." = "%@:1 — består AA for brødtekst.";
 "%@:1 — passes AA for large text only." = "%@:1 — består AA bare for stor tekst.";
 "%@:1 — not enough contrast for text." = "%@:1 — for lite kontrast til tekst.";
-"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Snarveier er en del av TetraTint Pro. Åpne TetraTint for å se abonnementene.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Snarveier er en del av TetraTint Pro. Åpne TetraTint for å se planene.";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "«%@» er ikke en hex-farge. Prøv for eksempel #1A73E8.";
 "Send a Gift" = "Send en gave";
 
@@ -330,7 +330,7 @@
 "Contrast between any two colors" = "Kontrast mellom to valgfrie farger";
 "Menu bar eyedropper" = "Pipette i menylinjen";
 "Use closest passing color: %@" = "Bruk nærmeste farge som består: %@";
-"Save report" = "Arkiver rapport";
+"Save report" = "Lagre rapport";
 "Contrast report" = "Kontrastrapport";
 "Import Xcode colors" = "Importer Xcode-farger";
 "No colors found. Choose an .xcassets or .colorset folder." = "Fant ingen farger. Velg en .xcassets- eller .colorset-mappe.";
@@ -341,7 +341,7 @@
 "Yellowed lens, around age 75" = "Gulnet linse, rundt 75 år";
 "Aging eyes simulation" = "Simulering av aldrende øyne";
 "Easy for older eyes too (7:1)" = "Lett å lese også for eldre øyne (7:1)";
-"Hard for older eyes. Aim for 7:1." = "Vanskelig for eldre øyne. Sikt mot 7:1.";
+"Hard for older eyes. Aim for 7:1." = "Vanskelig å lese for eldre øyne. Sikt mot 7:1.";
 
 /* Palette backup (preview) */
 "Back up palette…" = "Sikkerhetskopier palett…";

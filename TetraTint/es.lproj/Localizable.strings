@@ -2,7 +2,7 @@
 "Color vision preview" = "Vista previa de visión del color";
 "Preview the whole app as someone with color vision deficiency sees it" = "Mira toda la app como la ve una persona con deficiencia de visión del color";
 "simulated colors, not the real ones" = "son colores simulados, no los reales";
-"Exit" = "Salir";
+"Exit" = "Desactivar";
 "Normal" = "Normal";
 "Protanopia" = "Protanopía";
 "Deuteranopia" = "Deuteranopía";
@@ -30,6 +30,9 @@
 "Dark" = "Oscuro";
 "Light" = "Claro";
 "Pale" = "Pálido";
+
+/* Color name: %1$@ = qualifier (Dark), %2$@ = hue (Blue) */
+"%@ %@" = "%2$@ %1$@";
 
 /* Navigation & view titles */
 "Color" = "Color";
@@ -100,7 +103,7 @@
 "Finds color pairs that become too similar to tell apart under simulation." = "Encuentra pares de colores que en la simulación se parecen tanto que no se distinguen.";
 "Recommended safe palettes" = "Paletas seguras recomendadas";
 "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "Si arriba hubo conflictos, cambia a una paleta verificada que se distingue bien en todos los tipos de visión.";
-"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Aún no hay una paleta guardada, así que se muestra la paleta de demostración Okabe Ito. Guarda colores en Generator para revisar tu propia paleta.";
+"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Aún no hay una paleta guardada, así que se muestra la paleta de demostración Okabe Ito. Guarda colores en Variantes para revisar tu propia paleta.";
 "Color" = "Color";
 "All color pairs stay distinguishable across every vision type (ΔE ≥ 12)" = "Todos los pares de colores se distinguen en todos los tipos de visión (ΔE ≥ 12)";
 "ΔE %@ under %@" = "ΔE %1$@ en %2$@";
@@ -112,9 +115,9 @@
 "Paste the colors your app uses (separated by line breaks or commas)" = "Pega los colores que usa tu app (separados por saltos de línea o comas)";
 "Audit" = "Revisar";
 "Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds." = "Evalúa cada color sobre fondo claro (contra blanco) y oscuro (contra negro) con los umbrales de WCAG.";
-"Preview: %lld colors" = "Vista previa: %lld colores";
-"Preview: %lld colors, %lld unrecognized" = "Vista previa: %1$lld colores, %2$lld sin reconocer";
-"%lld of %lld colors need a high-contrast variant" = "%1$lld de %2$lld colores necesitan una variante de alto contraste";
+"Preview: %lld colors" = "Colores en la vista previa: %lld";
+"Preview: %lld colors, %lld unrecognized" = "Colores en la vista previa: %1$lld, sin reconocer: %2$lld";
+"%lld of %lld colors need a high-contrast variant" = "Colores que necesitan una variante de alto contraste: %1$lld de %2$lld";
 "Use as is" = "Se puede usar tal cual";
 "Needs high contrast" = "Necesita alto contraste";
 "Decorative only" = "Solo decorativo";
@@ -216,34 +219,34 @@
 "Better VoiceOver support" = "Mejor compatibilidad con VoiceOver";
 "VoiceOver reads every color, button, and value in a sensible order." = "VoiceOver lee todos los colores, botones y valores en un orden lógico.";
 "Easier-to-see interface" = "Una interfaz más fácil de ver";
-"Labels and controls stay crisp with Increase Contrast turned on." = "Las etiquetas y los controles se ven nítidos con Aumentar contraste activado.";
+"Labels and controls stay crisp with Increase Contrast turned on." = "Las etiquetas y los controles se verán nítidos con Aumentar contraste activado.";
 "Reduced motion" = "Menos movimiento";
 "With Reduce Motion on, effects like colors flying into your palette get calmer." = "Con Reducir movimiento activado, efectos como los colores que vuelan a tu paleta se vuelven más discretos.";
 "More languages" = "Más idiomas";
-"Use TetraTint in more languages, not just English and Korean." = "Usa TetraTint en más idiomas, no solo en inglés y coreano.";
+"Use TetraTint in more languages, not just English and Korean." = "Podrás usar TetraTint en más idiomas, no solo en inglés y coreano.";
 "What’s new" = "Novedades";
-"After an update, see what’s new the first time you open the app." = "Después de una actualización, ve las novedades la primera vez que abras la app.";
+"After an update, see what’s new the first time you open the app." = "Después de una actualización, verás las novedades la primera vez que abras la app.";
 "Replies to your feedback" = "Respuestas a tus comentarios";
-"Read our replies to your feedback right in the app." = "Lee nuestras respuestas a tus comentarios directamente en la app.";
+"Read our replies to your feedback right in the app." = "Podrás leer nuestras respuestas a tus comentarios directamente en la app.";
 "Desktop widgets" = "Widgets de escritorio";
-"See your palette right on the desktop without opening the app." = "Ve tu paleta en el escritorio sin abrir la app.";
+"See your palette right on the desktop without opening the app." = "Verás tu paleta en el escritorio sin abrir la app.";
 "Palettes on all your Macs" = "Paletas en todas tus Mac";
-"Pick up the same palette on your other Macs with iCloud." = "Continúa con la misma paleta en tus otras Mac con iCloud.";
+"Pick up the same palette on your other Macs with iCloud." = "Podrás continuar con la misma paleta en tus otras Mac con iCloud.";
 "Back up and restore palettes" = "Respaldo y restauración de paletas";
-"Save your palette to a file and load it back anytime." = "Guarda tu paleta en un archivo y cárgala de nuevo cuando quieras.";
+"Save your palette to a file and load it back anytime." = "Podrás guardar tu paleta en un archivo y cargarla de nuevo cuando quieras.";
 "Clear the whole palette" = "Vaciar toda la paleta";
-"Remove every saved color at once when you want a fresh start." = "Elimina todos los colores guardados de una vez cuando quieras empezar de cero.";
+"Remove every saved color at once when you want a fresh start." = "Podrás eliminar todos los colores guardados de una vez cuando quieras empezar de cero.";
 "Just Ask Siri" = "Solo pídeselo a Siri";
-"Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "Siri activará el cuentagotas o abrirá la pantalla que necesitas, aunque no digas el nombre de la app.";
+"Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "Siri activará el gotero o abrirá la pantalla que necesitas, aunque no digas el nombre de la app.";
 
 /* Tip ask card: how many times colors were saved or exported */
 "You've saved or exported colors %lld times with TetraTint" = "Ya has guardado o exportado colores %lld veces con TetraTint";
 
 /* 손쉬운 사용: 사이드바 팔레트 배지(VoiceOver) */
-"%lld new colors" = "%lld colores nuevos";
+"%lld new colors" = "Colores nuevos: %lld";
 
 /* 손쉬운 사용: 스포이트 버튼의 음성 명령 이름 */
-"Eyedropper" = "Cuentagotas";
+"Eyedropper" = "Gotero";
 
 /* 요금제: 무료 · Plus · Pro (PaywallView · SettingsView · PurchaseManager) */
 "Free" = "Gratis";
@@ -296,15 +299,15 @@
 "Protanomaly" = "Protanomalía";
 "Deuteranomaly" = "Deuteranomalía";
 "Tritanomaly" = "Tritanomalía";
-"Weak red, about 1% of men" = "Rojo débil, cerca del 1 % de los hombres";
-"Weak green, about 5% of men" = "Verde débil, cerca del 5 % de los hombres";
-"Weak blue, rare" = "Azul débil, poco frecuente";
-"Color weakness" = "Visión del color débil";
+"Weak red, about 1% of men" = "Baja sensibilidad al rojo, cerca del 1 % de los hombres";
+"Weak green, about 5% of men" = "Baja sensibilidad al verde, cerca del 5 % de los hombres";
+"Weak blue, rare" = "Baja sensibilidad al azul, poco frecuente";
+"Color weakness" = "Visión débil del color";
 "Color blindness" = "Daltonismo";
 "Seen by" = "Visto con";
 "Original" = "Original";
 "Preview in use" = "Ver en uso";
-"See the color in use, as it is and as people with color weakness or color blindness see it" = "Mira el color en uso, tal como es y como lo ven las personas con visión del color débil o daltonismo";
+"See the color in use, as it is and as people with color weakness or color blindness see it" = "Mira el color en uso, tal como es y como lo ven las personas con visión débil del color o daltonismo";
 
 /* Siri · 단축어: 대비 계산 */
 "Check Contrast" = "Comprobar contraste";

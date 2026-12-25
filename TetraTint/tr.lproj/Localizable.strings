@@ -25,7 +25,7 @@
 "Blue" = "Mavi";
 "Indigo" = "Çivit mavisi";
 "Purple" = "Mor";
-"Magenta" = "Eflatun";
+"Magenta" = "Macenta";
 "Pink" = "Pembe";
 "Dark" = "Koyu";
 "Light" = "Açık";
@@ -88,7 +88,7 @@
 "AA text" = "AA metin";
 "Low" = "Düşük";
 "Button" = "Düğme";
-"Tint label" = "Ton etiketi";
+"Tint label" = "Vurgu etiketi";
 "Progress" = "İlerleme";
 "Copy hex" = "Hex kodunu kopyala";
 "Fine-tune this variant manually" = "Bu varyantı elle ince ayarla";
@@ -100,10 +100,10 @@
 "Finds color pairs that become too similar to tell apart under simulation." = "Simülasyonda birbirinden ayırt edilemeyecek kadar benzeşen renk çiftlerini bulur.";
 "Recommended safe palettes" = "Önerilen güvenli paletler";
 "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "Yukarıda karışan renkler varsa, her renk görme türünde ayırt edilebilen doğrulanmış bir palete geçin.";
-"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Henüz kayıtlı palet olmadığından Okabe Ito demo paleti gösteriliyor. Kendi paletinizi denetlemek için Generator’da renk kaydedin.";
+"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Henüz kayıtlı palet olmadığından Okabe Ito demo paleti gösteriliyor. Kendi paletinizi denetlemek için “Varyant oluştur” bölümünde renk kaydedin.";
 "Color" = "Renk";
 "All color pairs stay distinguishable across every vision type (ΔE ≥ 12)" = "Tüm renk çiftleri her renk görme türünde ayırt edilebiliyor (ΔE ≥ 12)";
-"ΔE %@ under %@" = "%2$@ altında ΔE %1$@";
+"ΔE %@ under %@" = "%2$@ için ΔE %1$@";
 "Do not rely on color alone. Pair it with icons, patterns, or labels, or switch to a safe palette below." = "Yalnızca renge güvenmeyin. Simgeler, desenler veya etiketlerle destekleyin ya da aşağıdaki güvenli paletlerden birine geçin.";
 "Add to palette" = "Palete ekle";
 "Derive each color into four variants and save to the palette" = "Her rengi dört varyanta dönüştürüp palete kaydet";
@@ -111,7 +111,7 @@
 /* Contrast audit */
 "Paste the colors your app uses (separated by line breaks or commas)" = "Uygulamanızın kullandığı renkleri yapıştırın (satır sonu veya virgülle ayrılmış)";
 "Audit" = "Denetle";
-"Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds." = "Her rengi WCAG eşiklerine göre açık (beyaza karşı) ve koyu (siyaha karşı) arka planlarda eler.";
+"Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds." = "Her rengi WCAG eşiklerine göre açık (beyaza karşı) ve koyu (siyaha karşı) arka planlarda değerlendirir.";
 "Preview: %lld colors" = "Önizleme: %lld renk";
 "Preview: %lld colors, %lld unrecognized" = "Önizleme: %1$lld renk, %2$lld tanınmadı";
 "%lld of %lld colors need a high-contrast variant" = "%2$lld renkten %1$lld tanesi yüksek kontrastlı varyant gerektiriyor";
@@ -178,22 +178,22 @@
 
 /* Onboarding */
 "Step %lld of %lld" = "Adım %1$lld/%2$lld";
-"Pick a color for your app" = "Uygulaman için bir renk seç";
-"Choose one below, or open the color picker for your own brand color." = "Aşağıdan birini seç ya da renk seçiciyi açıp kendi marka rengini seç.";
-"Your own color" = "Kendi rengin";
-"See it in every mode" = "Her modda gör";
-"TetraTint made a dark and a high-contrast version of your color. Switch between them." = "TetraTint, rengin için koyu ve yüksek kontrastlı birer sürüm hazırladı. Aralarında geçiş yap.";
+"Pick a color for your app" = "Uygulamanız için bir renk seçin";
+"Choose one below, or open the color picker for your own brand color." = "Aşağıdan birini seçin ya da renk seçiciyi açıp kendi marka renginizi seçin.";
+"Your own color" = "Kendi renginiz";
+"See it in every mode" = "Her modda nasıl göründüğüne bakın";
+"TetraTint made a dark and a high-contrast version of your color. Switch between them." = "TetraTint, renginiz için koyu ve yüksek kontrastlı birer sürüm hazırladı. Aralarında geçiş yapın.";
 "Mode" = "Mod";
-"Your color" = "Rengin";
-"Take it to your code" = "Koduna taşı";
-"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Kodu kopyala ve Xcode projene yapıştır. Her mod kendiliğinden değişir.";
+"Your color" = "Renginiz";
+"Take it to your code" = "Kodunuza taşıyın";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Kodu kopyalayın ve Xcode projenize yapıştırın. Her mod kendiliğinden değişir.";
 "Copy code" = "Kodu kopyala";
 "Skip" = "Atla";
 "Next" = "İleri";
 "Later" = "Sonra";
 "Save to palette and start" = "Palete kaydet ve başla";
 "Try it on your first visit" = "İlk açılışta hemen dene";
-"The first time you open TetraTint, pick a color, see it in every mode, and copy the code." = "TetraTint’i ilk açtığında bir renk seçip onu her modda görebilir ve kodunu kopyalayabilirsin.";
+"The first time you open TetraTint, pick a color, see it in every mode, and copy the code." = "TetraTint’i ilk açtığınızda bir renk seçip onu her modda görebilir ve kodunu kopyalayabilirsiniz.";
 
 /* Tips */
 "Pick any color on screen" = "Ekrandaki herhangi bir rengi seçin";
@@ -216,28 +216,28 @@
 "Better VoiceOver support" = "Daha iyi VoiceOver desteği";
 "VoiceOver reads every color, button, and value in a sensible order." = "VoiceOver her rengi, düğmeyi ve değeri mantıklı bir sırayla okur.";
 "Easier-to-see interface" = "Daha rahat görülen arayüz";
-"Labels and controls stay crisp with Increase Contrast turned on." = "Kontrastı Artır açıkken etiketler ve denetimler net görünür.";
+"Labels and controls stay crisp with Increase Contrast turned on." = "Kontrastı Artır açıkken de etiketler ve denetimler net görünecek.";
 "Reduced motion" = "Daha az hareket";
 "With Reduce Motion on, effects like colors flying into your palette get calmer." = "Hareketi Azalt açıkken renklerin palete uçması gibi efektler daha sakin olur.";
 "More languages" = "Daha fazla dil";
-"Use TetraTint in more languages, not just English and Korean." = "TetraTint’i yalnızca İngilizce ve Korece ile sınırlı kalmadan daha fazla dilde kullanın.";
+"Use TetraTint in more languages, not just English and Korean." = "TetraTint’i yalnızca İngilizce ve Korece değil, daha fazla dilde kullanabileceksiniz.";
 "What’s new" = "Yenilikler";
-"After an update, see what’s new the first time you open the app." = "Güncellemeden sonra uygulamayı ilk açtığınızda nelerin yeni olduğunu görün.";
+"After an update, see what’s new the first time you open the app." = "Güncellemeden sonra uygulamayı ilk açtığınızda nelerin yeni olduğunu göreceksiniz.";
 "Replies to your feedback" = "Geri bildirimlerinize yanıtlar";
-"Read our replies to your feedback right in the app." = "Geri bildirimlerinize verdiğimiz yanıtları doğrudan uygulamada okuyun.";
-"Desktop widgets" = "Masaüstü widget’ları";
-"See your palette right on the desktop without opening the app." = "Uygulamayı açmadan paletinizi doğrudan masaüstünde görün.";
+"Read our replies to your feedback right in the app." = "Geri bildirimlerinize verdiğimiz yanıtları doğrudan uygulamada okuyabileceksiniz.";
+"Desktop widgets" = "Masaüstü araç takımları";
+"See your palette right on the desktop without opening the app." = "Uygulamayı açmadan paletinizi doğrudan masaüstünde göreceksiniz.";
 "Palettes on all your Macs" = "Tüm Mac’lerinizde paletler";
-"Pick up the same palette on your other Macs with iCloud." = "iCloud ile diğer Mac’lerinizde aynı paletle devam edin.";
-"Back up and restore palettes" = "Paletleri yedekleyin ve geri yükleyin";
-"Save your palette to a file and load it back anytime." = "Paletinizi bir dosyaya kaydedin ve istediğiniz zaman geri yükleyin.";
+"Pick up the same palette on your other Macs with iCloud." = "iCloud ile diğer Mac’lerinizde aynı paletle devam edebileceksiniz.";
+"Back up and restore palettes" = "Paletleri yedekleme ve geri yükleme";
+"Save your palette to a file and load it back anytime." = "Paletinizi bir dosyaya kaydedip istediğiniz zaman geri yükleyebileceksiniz.";
 "Clear the whole palette" = "Tüm paleti temizle";
-"Remove every saved color at once when you want a fresh start." = "Baştan başlamak istediğinizde kayıtlı tüm renkleri tek seferde kaldırın.";
+"Remove every saved color at once when you want a fresh start." = "Baştan başlamak istediğinizde kayıtlı tüm renkleri tek seferde kaldırabileceksiniz.";
 "Just Ask Siri" = "Siri'ye söylemeniz yeterli";
-"Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "Uygulamanın adını söylemeseniz de Siri damlalığı başlatır veya ihtiyacınız olan ekranı hemen açar.";
+"Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "Uygulamanın adını söylemeseniz de Siri damlalığı başlatacak veya ihtiyacınız olan ekranı hemen açacak.";
 
 /* Tip ask card: how many times colors were saved or exported */
-"You've saved or exported colors %lld times with TetraTint" = "TetraTint ile renkleri %lld kez kaydettin ya da dışa aktardın";
+"You've saved or exported colors %lld times with TetraTint" = "TetraTint ile renkleri %lld kez kaydettiniz ya da dışa aktardınız";
 
 /* 손쉬운 사용: 사이드바 팔레트 배지(VoiceOver) */
 "%lld new colors" = "%lld yeni renk";
@@ -304,11 +304,11 @@
 "Seen by" = "Görme türü";
 "Original" = "Orijinal";
 "Preview in use" = "Kullanımda önizle";
-"See the color in use, as it is and as people with color weakness or color blindness see it" = "Rengi kullanımda, olduğu gibi ve renk zayıflığı ya da renk körlüğü olan kişilerin gördüğü gibi yan yana görün";
+"See the color in use, as it is and as people with color weakness or color blindness see it" = "Rengi arayüzde, hem olduğu gibi hem de renk zayıflığı ya da renk körlüğü olan kişilerin gördüğü gibi yan yana görün";
 
 /* Siri · 단축어: 대비 계산 */
-"Check Contrast" = "Kontrastı kontrol et";
-"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "#1A73E8 gibi hex metin olarak verilen iki rengin WCAG kontrast oranını hesaplar ve metnin geçip geçmediğini söyler.";
+"Check Contrast" = "Kontrastı denetle";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "#1A73E8 gibi hex metin olarak verilen iki rengin WCAG kontrast oranını hesaplar ve metin için eşiğin karşılanıp karşılanmadığını söyler.";
 "Text Color" = "Metin rengi";
 "Hex text, like #1A73E8 or 1A73E8" = "#1A73E8 ya da 1A73E8 gibi hex metin";
 "What’s the hex code of the text color?" = "Metin renginin hex kodu ne?";
@@ -320,8 +320,8 @@
 "%@:1 — passes AA for body text." = "%@:1 — gövde metni için AA’yı geçer.";
 "%@:1 — passes AA for large text only." = "%@:1 — yalnızca büyük metin için AA’yı geçer.";
 "%@:1 — not enough contrast for text." = "%@:1 — metin için kontrast yetersiz.";
-"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Kestirmeler TetraTint Pro’ya dahildir. Planları görmek için TetraTint’i aç.";
-"“%@” isn’t a hex color. Try something like #1A73E8." = "“%@” bir hex renk değil. #1A73E8 gibi bir şey dene.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Kestirmeler TetraTint Pro’ya dahildir. Planları görmek için TetraTint’i açın.";
+"“%@” isn’t a hex color. Try something like #1A73E8." = "“%@” bir hex renk değil. #1A73E8 gibi bir şey deneyin.";
 "Send a Gift" = "Hediye et";
 
 /* Expert tools: two colors, menu bar, report, import */
@@ -329,7 +329,7 @@
 "Show eyedropper in menu bar" = "Damlalığı menü çubuğunda göster";
 "Contrast between any two colors" = "Herhangi iki renk arasındaki kontrast";
 "Menu bar eyedropper" = "Menü çubuğu damlalığı";
-"Use closest passing color: %@" = "Geçen en yakın rengi kullan: %@";
+"Use closest passing color: %@" = "Eşiği geçen en yakın rengi kullan: %@";
 "Save report" = "Raporu kaydet";
 "Contrast report" = "Kontrast raporu";
 "Import Xcode colors" = "Xcode renklerini içe aktar";

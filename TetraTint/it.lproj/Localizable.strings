@@ -2,7 +2,7 @@
 "Color vision preview" = "Anteprima visione dei colori";
 "Preview the whole app as someone with color vision deficiency sees it" = "Mostra l'intera app come la vede chi ha una carenza della visione dei colori";
 "simulated colors, not the real ones" = "colori simulati, non quelli reali";
-"Exit" = "Esci";
+"Exit" = "Disattiva";
 "Normal" = "Normale";
 "Protanopia" = "Protanopia";
 "Deuteranopia" = "Deuteranopia";
@@ -30,6 +30,9 @@
 "Dark" = "Scuro";
 "Light" = "Chiaro";
 "Pale" = "Tenue";
+
+/* Color name: %1$@ = qualifier (Dark), %2$@ = hue (Blue) */
+"%@ %@" = "%2$@ %1$@";
 
 /* Navigation & view titles */
 "Color" = "Colore";
@@ -96,11 +99,11 @@
 /* Color vision screen */
 "Color vision simulation" = "Simulazione della visione dei colori";
 "This shows how your colors look to people with color vision deficiency. It is the current state, not a suggestion to change them." = "Qui vedi come appaiono i tuoi colori a chi ha una carenza della visione dei colori. È lo stato attuale, non un invito a cambiarli.";
-"Conflict warnings" = "Avvisi di confondibilità";
+"Conflict warnings" = "Avvisi sui colori confondibili";
 "Finds color pairs that become too similar to tell apart under simulation." = "Trova le coppie di colori che, nella simulazione, diventano troppo simili per essere distinte.";
 "Recommended safe palettes" = "Palette sicure consigliate";
 "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "Se qui sopra ci sono conflitti, passa a una palette verificata che resta distinguibile con ogni tipo di visione.";
-"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Non c'è ancora nessuna palette salvata, quindi vedi la palette dimostrativa Okabe Ito. Salva dei colori nel Generator per controllare la tua palette.";
+"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Non c'è ancora nessuna palette salvata, quindi vedi la palette dimostrativa Okabe Ito. Salva dei colori dalla schermata Colore per controllare la tua palette.";
 "Color" = "Colore";
 "All color pairs stay distinguishable across every vision type (ΔE ≥ 12)" = "Tutte le coppie di colori restano distinguibili con ogni tipo di visione (ΔE ≥ 12)";
 "ΔE %@ under %@" = "ΔE %1$@ con %2$@";
@@ -112,9 +115,9 @@
 "Paste the colors your app uses (separated by line breaks or commas)" = "Incolla i colori usati dalla tua app (separati da a capo o virgole)";
 "Audit" = "Analizza";
 "Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds." = "Valuta ogni colore su sfondo chiaro (contro il bianco) e scuro (contro il nero) in base alle soglie WCAG.";
-"Preview: %lld colors" = "Anteprima: %lld colori";
-"Preview: %lld colors, %lld unrecognized" = "Anteprima: %1$lld colori, %2$lld non riconosciuti";
-"%lld of %lld colors need a high-contrast variant" = "%1$lld colori su %2$lld richiedono una variante ad alto contrasto";
+"Preview: %lld colors" = "Colori in anteprima: %lld";
+"Preview: %lld colors, %lld unrecognized" = "Colori in anteprima: %1$lld, non riconosciuti: %2$lld";
+"%lld of %lld colors need a high-contrast variant" = "Colori che richiedono una variante ad alto contrasto: %1$lld su %2$lld";
 "Use as is" = "Va bene così";
 "Needs high contrast" = "Serve alto contrasto";
 "Decorative only" = "Solo decorativo";
@@ -172,7 +175,7 @@
 "Opens the guide in the main window" = "Apre la guida nella finestra principale";
 
 /* Help menu */
-"Welcome to TetraTint" = "Benvenuto in TetraTint";
+"Welcome to TetraTint" = "Inizia con TetraTint";
 "TetraTint Support Page" = "Pagina di supporto di TetraTint";
 "Email the Developer…" = "Scrivi allo sviluppatore…";
 
@@ -186,7 +189,7 @@
 "Mode" = "Modalità";
 "Your color" = "Il tuo colore";
 "Take it to your code" = "Portalo nel tuo codice";
-"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Copia il codice e incollalo nel tuo progetto Xcode. Ogni modalità cambia da sola.";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Copia il codice e incollalo nel tuo progetto Xcode. Il colore si adatta da solo a ogni modalità.";
 "Copy code" = "Copia codice";
 "Skip" = "Salta";
 "Next" = "Avanti";
@@ -197,13 +200,13 @@
 
 /* Tips */
 "Pick any color on screen" = "Preleva qualsiasi colore dallo schermo";
-"Click the eyedropper, then click a pixel in any app, website, or design file. It becomes the working color everywhere." = "Fai clic sulla pipetta, poi su un pixel qualsiasi in un'app, un sito web o un file di design. Diventa il colore di lavoro in tutte le schermate.";
+"Click the eyedropper, then click a pixel in any app, website, or design file. It becomes the working color everywhere." = "Fai clic sul contagocce, poi su un pixel qualsiasi in un'app, un sito web o un file di design. Quel colore diventa il colore di lavoro in tutte le schermate.";
 "See the whole app as others do" = "Guarda l'intera app come la vedono gli altri";
 "Turn on a color vision preview to view every screen as someone with protanopia, deuteranopia, or tritanopia sees it." = "Attiva l'anteprima della visione dei colori per vedere ogni schermata come la vede chi ha protanopia, deuteranopia o tritanopia.";
 
 /* Shortcuts (App Intents) */
 "Pick Color from Screen" = "Preleva colore dallo schermo";
-"Opens TetraTint and starts the eyedropper so you can pick any color on screen." = "Apre TetraTint e attiva la pipetta, così puoi prelevare qualsiasi colore dallo schermo.";
+"Opens TetraTint and starts the eyedropper so you can pick any color on screen." = "Apre TetraTint e attiva il contagocce, così puoi prelevare qualsiasi colore dallo schermo.";
 "Open in TetraTint" = "Apri in TetraTint";
 "Opens a TetraTint screen: Color, Dynamic Type, System colors, or Palette." = "Apre una schermata di TetraTint: Colore, Dynamic Type, Colori di sistema o Palette.";
 "Screen" = "Schermata";
@@ -220,19 +223,19 @@
 "Reduced motion" = "Meno movimento";
 "With Reduce Motion on, effects like colors flying into your palette get calmer." = "Con Riduci movimento attivo, effetti come i colori che volano nella palette diventano più calmi.";
 "More languages" = "Più lingue";
-"Use TetraTint in more languages, not just English and Korean." = "Usa TetraTint in più lingue, non solo in inglese e coreano.";
+"Use TetraTint in more languages, not just English and Korean." = "Potrai usare TetraTint in più lingue, non solo in inglese e coreano.";
 "What’s new" = "Novità";
-"After an update, see what’s new the first time you open the app." = "Dopo un aggiornamento, scopri le novità la prima volta che apri l'app.";
+"After an update, see what’s new the first time you open the app." = "Dopo un aggiornamento, vedrai le novità la prima volta che apri l'app.";
 "Replies to your feedback" = "Risposte ai tuoi feedback";
-"Read our replies to your feedback right in the app." = "Leggi le nostre risposte ai tuoi feedback direttamente nell'app.";
+"Read our replies to your feedback right in the app." = "Potrai leggere le nostre risposte ai tuoi feedback direttamente nell'app.";
 "Desktop widgets" = "Widget per la scrivania";
-"See your palette right on the desktop without opening the app." = "Guarda la tua palette direttamente sulla scrivania, senza aprire l'app.";
+"See your palette right on the desktop without opening the app." = "Potrai vedere la tua palette direttamente sulla scrivania, senza aprire l'app.";
 "Palettes on all your Macs" = "Le palette su tutti i tuoi Mac";
-"Pick up the same palette on your other Macs with iCloud." = "Ritrova la stessa palette sugli altri tuoi Mac con iCloud.";
+"Pick up the same palette on your other Macs with iCloud." = "Potrai ritrovare la stessa palette sugli altri tuoi Mac con iCloud.";
 "Back up and restore palettes" = "Backup e ripristino delle palette";
 "Save your palette to a file and load it back anytime." = "Salva la palette in un file e ricaricala quando vuoi.";
 "Clear the whole palette" = "Svuota tutta la palette";
-"Remove every saved color at once when you want a fresh start." = "Elimina tutti i colori salvati in un colpo solo quando vuoi ripartire da zero.";
+"Remove every saved color at once when you want a fresh start." = "Potrai eliminare tutti i colori salvati in un colpo solo quando vuoi ripartire da zero.";
 "Just Ask Siri" = "Basta chiederlo a Siri";
 "Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "Siri avvierà il contagocce o aprirà la schermata che ti serve, anche senza dire il nome dell’app.";
 
@@ -240,7 +243,7 @@
 "You've saved or exported colors %lld times with TetraTint" = "Hai già salvato o esportato colori %lld volte con TetraTint";
 
 /* 손쉬운 사용: 사이드바 팔레트 배지(VoiceOver) */
-"%lld new colors" = "%lld nuovi colori";
+"%lld new colors" = "Nuovi colori: %lld";
 
 /* 손쉬운 사용: 스포이트 버튼의 음성 명령 이름 */
 "Eyedropper" = "Contagocce";
@@ -296,14 +299,14 @@
 "Protanomaly" = "Protanomalia";
 "Deuteranomaly" = "Deuteranomalia";
 "Tritanomaly" = "Tritanomalia";
-"Weak red, about 1% of men" = "Rosso debole, circa l'1% degli uomini";
-"Weak green, about 5% of men" = "Verde debole, circa il 5% degli uomini";
-"Weak blue, rare" = "Blu debole, rara";
+"Weak red, about 1% of men" = "Protanomalia, circa l'1% degli uomini";
+"Weak green, about 5% of men" = "Deuteranomalia, circa il 5% degli uomini";
+"Weak blue, rare" = "Tritanomalia, rara";
 "Color weakness" = "Visione dei colori ridotta";
 "Color blindness" = "Daltonismo";
 "Seen by" = "Visto con";
 "Original" = "Originale";
-"Preview in use" = "Anteprima in uso";
+"Preview in use" = "Vedi in uso";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "Guarda il colore in uso, com'è davvero e come lo vede chi ha una visione dei colori ridotta o è daltonico";
 
 /* Siri · 단축어: 대비 계산 */
@@ -320,15 +323,15 @@
 "%@:1 — passes AA for body text." = "%@:1 — supera AA per il testo normale.";
 "%@:1 — passes AA for large text only." = "%@:1 — supera AA solo per il testo grande.";
 "%@:1 — not enough contrast for text." = "%@:1 — contrasto insufficiente per il testo.";
-"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "I Comandi rapidi fanno parte di TetraTint Pro. Apri TetraTint per vedere i piani.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "I comandi rapidi fanno parte di TetraTint Pro. Apri TetraTint per vedere i piani.";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "«%@» non è un colore hex. Prova qualcosa come #1A73E8.";
 "Send a Gift" = "Regala";
 
 /* Expert tools: two colors, menu bar, report, import */
 "Click a value to copy" = "Fai clic su un valore per copiarlo";
-"Show eyedropper in menu bar" = "Mostra pipetta nella barra dei menu";
+"Show eyedropper in menu bar" = "Mostra contagocce nella barra dei menu";
 "Contrast between any two colors" = "Contrasto tra due colori qualsiasi";
-"Menu bar eyedropper" = "Pipetta nella barra dei menu";
+"Menu bar eyedropper" = "Contagocce nella barra dei menu";
 "Use closest passing color: %@" = "Usa il colore valido più vicino: %@";
 "Save report" = "Salva report";
 "Contrast report" = "Report sul contrasto";

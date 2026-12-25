@@ -18,7 +18,7 @@
 "Red" = "أحمر";
 "Orange" = "برتقالي";
 "Yellow" = "أصفر";
-"Lime" = "ليموني";
+"Lime" = "أخضر ليموني";
 "Green" = "أخضر";
 "Teal" = "أزرق مخضرّ";
 "Sky blue" = "سماوي";
@@ -42,7 +42,7 @@
 "Generate variants" = "إنشاء الأنماط";
 "Check contrast" = "فحص التباين";
 "Simulate color vision" = "محاكاة رؤية الألوان";
-"Generate and export light, dark, and high-contrast variants" = "أنشئ أنماط الوضع الفاتح والداكن والتباين العالي وصدّرها";
+"Generate and export light, dark, and high-contrast variants" = "ينشئ أنماط الوضع الفاتح والداكن والتباين العالي ويصدّرها";
 "Check the color against WCAG contrast thresholds" = "يحكم على اللون وفق حدود التباين في معيار WCAG";
 "Simulate how the color looks with color vision deficiency" = "يحاكي كيف يبدو اللون لمن لديه قصور في رؤية الألوان";
 "Dynamic Type" = "Dynamic Type";
@@ -128,7 +128,7 @@
 
 /* Dynamic Type */
 "Scaling preview" = "معاينة تغيّر الحجم";
-"Style" = "النمط";
+"Style" = "نمط النص";
 "Custom font PostScript name" = "اسم PostScript للخط المخصص";
 "Category" = "الفئة";
 "The quick brown fox jumps over the lazy dog" = "صِف خَلقَ خَودٍ كَمِثلِ الشَّمسِ إذ بَزَغَت";
@@ -139,7 +139,7 @@
 /* System colors */
 "Tint colors" = "ألوان التلوين";
 "Gray colors" = "الألوان الرمادية";
-"Reference values from Apple's Human Interface Guidelines. Actual values may change between OS releases, so always use the UIColor or Color API in shipping code rather than hard-coding." = "قيم مرجعية من إرشادات واجهة المستخدم البشرية من Apple. قد تتغير القيم الفعلية بين إصدارات النظام، لذا استخدم واجهة UIColor أو Color في الشيفرة المنشورة بدل كتابة القيم يدويًا.";
+"Reference values from Apple's Human Interface Guidelines. Actual values may change between OS releases, so always use the UIColor or Color API in shipping code rather than hard-coding." = "قيم مرجعية من دليل Human Interface Guidelines من Apple. قد تتغير القيم الفعلية بين إصدارات النظام، لذا استخدم واجهة UIColor أو Color في الشيفرة المنشورة بدل كتابة القيم يدويًا.";
 "Click to copy %@" = "انقر لنسخ ⁨%@⁩";
 
 /* Screen color picker */
@@ -188,7 +188,7 @@
 "Mode" = "الوضع";
 "Your color" = "لونك";
 "Take it to your code" = "انقله إلى الكود";
-"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "انسخ الكود والصقه في مشروع Xcode الخاص بك. يتبدّل كل وضع تلقائيًا.";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "انسخ الكود والصقه في مشروع Xcode الخاص بك. يتغيّر اللون تلقائيًا حسب الوضع.";
 "Copy code" = "نسخ الكود";
 "Skip" = "تخطٍّ";
 "Next" = "التالي";
@@ -215,28 +215,28 @@
 
 /* Roadmap (Settings > Coming Features), source: TetraTintRoadmap.swift */
 "Close" = "إغلاق";
-"Better VoiceOver support" = "دعم أفضل لـ VoiceOver";
-"VoiceOver reads every color, button, and value in a sensible order." = "يقرأ VoiceOver كل لون وزر وقيمة بترتيب منطقي دون أن يفوته شيء.";
+"Better VoiceOver support" = "دعم أفضل للتعليق الصوتي";
+"VoiceOver reads every color, button, and value in a sensible order." = "يقرأ التعليق الصوتي كل لون وزر وقيمة بترتيب منطقي دون أن يفوته شيء.";
 "Easier-to-see interface" = "واجهة أوضح للعين";
 "Labels and controls stay crisp with Increase Contrast turned on." = "تبقى النصوص والأزرار واضحة حتى مع تشغيل ⁨زيادة التباين⁩.";
 "Reduced motion" = "تقليل الحركة";
 "With Reduce Motion on, effects like colors flying into your palette get calmer." = "عند تشغيل ⁨تقليل الحركة⁩ تهدأ المؤثرات مثل انتقال الألوان طائرةً إلى لوحتك.";
 "More languages" = "لغات أكثر";
-"Use TetraTint in more languages, not just English and Korean." = "استخدم TetraTint بلغات أكثر، لا بالإنجليزية والكورية فقط.";
+"Use TetraTint in more languages, not just English and Korean." = "ستتمكن من استخدام TetraTint بلغات أكثر، لا بالإنجليزية والكورية فقط.";
 "What’s new" = "ما الجديد";
-"After an update, see what’s new the first time you open the app." = "بعد كل تحديث، اعرف الجديد عند أول فتح للتطبيق.";
+"After an update, see what’s new the first time you open the app." = "بعد كل تحديث، ستعرف الجديد عند أول فتح للتطبيق.";
 "Replies to your feedback" = "ردود على ملاحظاتك";
-"Read our replies to your feedback right in the app." = "اقرأ ردودنا على ملاحظاتك داخل التطبيق مباشرة.";
+"Read our replies to your feedback right in the app." = "ستتمكن من قراءة ردودنا على ملاحظاتك داخل التطبيق مباشرة.";
 "Desktop widgets" = "أدوات سطح المكتب";
-"See your palette right on the desktop without opening the app." = "شاهد لوحة ألوانك على سطح المكتب مباشرة دون فتح التطبيق.";
+"See your palette right on the desktop without opening the app." = "سترى لوحة ألوانك على سطح المكتب مباشرة دون فتح التطبيق.";
 "Palettes on all your Macs" = "لوحتك على كل أجهزة Mac";
-"Pick up the same palette on your other Macs with iCloud." = "تابع العمل على لوحة الألوان نفسها في أجهزة Mac الأخرى عبر iCloud.";
+"Pick up the same palette on your other Macs with iCloud." = "ستتابع العمل على لوحة الألوان نفسها في أجهزة Mac الأخرى عبر iCloud.";
 "Back up and restore palettes" = "نسخ لوحات الألوان احتياطيًا واستعادتها";
 "Save your palette to a file and load it back anytime." = "احفظ لوحتك في ملف واستعدها متى شئت.";
 "Clear the whole palette" = "مسح لوحة الألوان دفعة واحدة";
-"Remove every saved color at once when you want a fresh start." = "احذف كل الألوان المحفوظة مرة واحدة حين تريد بداية جديدة.";
-"Just Ask Siri" = "اطلب من Siri فقط";
-"Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "تشغّل Siri القطّارة أو تفتح الشاشة التي تحتاجها، حتى دون أن تذكر اسم التطبيق.";
+"Remove every saved color at once when you want a fresh start." = "ستتمكن من حذف كل الألوان المحفوظة مرة واحدة حين تريد بداية جديدة.";
+"Just Ask Siri" = "اطلب من Siri مباشرة";
+"Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "ستشغّل Siri القطّارة أو ستفتح الشاشة التي تحتاجها، حتى دون أن تذكر اسم التطبيق.";
 
 /* Tip ask card: how many times colors were saved or exported */
 "You've saved or exported colors %lld times with TetraTint" = "حفظت الألوان أو صدّرتها %lld مرة باستخدام TetraTint";
@@ -303,7 +303,7 @@
 "Weak blue, rare" = "ضعف الأزرق، نادر";
 "Color weakness" = "ضعف رؤية الألوان";
 "Color blindness" = "عمى الألوان";
-"Seen by" = "كما يراه";
+"Seen by" = "نوع الرؤية";
 "Original" = "اللون الأصلي";
 "Preview in use" = "معاينة في الواجهة";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "شاهد اللون داخل الواجهة كما هو، وكما يراه من لديه ضعف في رؤية الألوان أو عمى الألوان";

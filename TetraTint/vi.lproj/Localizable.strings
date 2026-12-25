@@ -25,11 +25,14 @@
 "Blue" = "Xanh dương";
 "Indigo" = "Chàm";
 "Purple" = "Tím";
-"Magenta" = "Đỏ tươi";
+"Magenta" = "Hồng cánh sen";
 "Pink" = "Hồng";
 "Dark" = "Đậm";
 "Light" = "Sáng";
 "Pale" = "Nhạt";
+
+/* Color name: %1$@ = qualifier (Dark), %2$@ = hue (Blue) */
+"%@ %@" = "%2$@ %1$@";
 
 /* Navigation & view titles */
 "Color" = "Màu";
@@ -100,7 +103,7 @@
 "Finds color pairs that become too similar to tell apart under simulation." = "Tìm các cặp màu trở nên quá giống nhau, khó phân biệt khi mô phỏng.";
 "Recommended safe palettes" = "Bảng màu an toàn cho người mù màu";
 "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "Nếu ở trên có màu khó phân biệt, hãy chuyển sang bảng màu đã được kiểm chứng là dễ phân biệt với mọi kiểu thị giác.";
-"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Chưa có bảng màu nào được lưu nên đang hiển thị bảng màu mẫu Okabe Ito. Hãy lưu màu trong Generator để kiểm tra bảng màu của bạn.";
+"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Chưa có bảng màu nào được lưu nên đang hiển thị bảng màu mẫu Okabe Ito. Hãy lưu màu trong mục “Tạo biến thể” để kiểm tra bảng màu của bạn.";
 "Color" = "Màu";
 "All color pairs stay distinguishable across every vision type (ΔE ≥ 12)" = "Mọi cặp màu đều phân biệt được với mọi kiểu thị giác (ΔE ≥ 12)";
 "ΔE %@ under %@" = "ΔE %1$@ với %2$@";
@@ -151,7 +154,7 @@
 "Export .xcassets" = "Xuất .xcassets";
 "Export every saved color as one asset catalog" = "Xuất mọi màu đã lưu thành một asset catalog";
 "No saved colors" = "Chưa có màu nào được lưu";
-"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "Tạo màu rồi lưu vào đây, sau đó xuất toàn bộ bảng màu thương hiệu thành một catalog .xcassets.";
+"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "Tạo màu trong mục “Tạo biến thể” rồi lưu vào đây, sau đó xuất toàn bộ bảng màu thương hiệu thành một catalog .xcassets.";
 "Each color is saved as four variants" = "Mỗi màu được lưu thành bốn biến thể";
 "Export %@.colorset" = "Xuất %@.colorset";
 "Delete" = "Xóa";
@@ -186,7 +189,7 @@
 "Mode" = "Chế độ";
 "Your color" = "Màu của bạn";
 "Take it to your code" = "Đưa vào mã của bạn";
-"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Sao chép mã rồi dán vào dự án Xcode. Mỗi chế độ sẽ tự đổi màu.";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Sao chép mã rồi dán vào dự án Xcode. Màu sẽ tự đổi theo từng chế độ.";
 "Copy code" = "Sao chép mã";
 "Skip" = "Bỏ qua";
 "Next" = "Tiếp";
@@ -197,13 +200,13 @@
 
 /* Tips */
 "Pick any color on screen" = "Lấy bất kỳ màu nào trên màn hình";
-"Click the eyedropper, then click a pixel in any app, website, or design file. It becomes the working color everywhere." = "Nhấp vào ống nhỏ giọt, rồi nhấp vào một điểm ảnh trong bất kỳ ứng dụng, trang web hay tệp thiết kế nào. Màu đó sẽ thành màu đang làm việc ở mọi màn hình.";
+"Click the eyedropper, then click a pixel in any app, website, or design file. It becomes the working color everywhere." = "Nhấp vào ống hút màu, rồi nhấp vào một điểm ảnh trong bất kỳ ứng dụng, trang web hay tệp thiết kế nào. Màu đó sẽ thành màu đang làm việc ở mọi màn hình.";
 "See the whole app as others do" = "Xem cả ứng dụng như người khác thấy";
 "Turn on a color vision preview to view every screen as someone with protanopia, deuteranopia, or tritanopia sees it." = "Bật xem trước thị giác màu để xem mọi màn hình như người mù màu đỏ, mù màu lục hoặc mù màu lam nhìn thấy.";
 
 /* Shortcuts (App Intents) */
 "Pick Color from Screen" = "Lấy màu từ màn hình";
-"Opens TetraTint and starts the eyedropper so you can pick any color on screen." = "Mở TetraTint và bật ống nhỏ giọt để bạn lấy bất kỳ màu nào trên màn hình.";
+"Opens TetraTint and starts the eyedropper so you can pick any color on screen." = "Mở TetraTint và bật ống hút màu để bạn lấy bất kỳ màu nào trên màn hình.";
 "Open in TetraTint" = "Mở trong TetraTint";
 "Opens a TetraTint screen: Color, Dynamic Type, System colors, or Palette." = "Mở một màn hình của TetraTint: Màu, Dynamic Type, Màu hệ thống hoặc Bảng màu.";
 "Screen" = "Màn hình";
@@ -303,7 +306,7 @@
 "Color blindness" = "Mù màu";
 "Seen by" = "Cách nhìn";
 "Original" = "Màu gốc";
-"Preview in use" = "Xem trước khi dùng";
+"Preview in use" = "Xem trước thực tế";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "Xem màu khi được dùng thực tế, đúng như vốn có và như người yếu màu hoặc mù màu nhìn thấy";
 
 /* Siri · 단축어: 대비 계산 */
@@ -317,7 +320,7 @@
 "What’s the hex code of the background color?" = "Mã hex của màu nền là gì?";
 "Contrast of ${foreground} on ${background}" = "Tương phản của ${foreground} trên ${background}";
 "%@:1 — passes AAA for all text." = "%@:1 — đạt AAA cho mọi cỡ chữ.";
-"%@:1 — passes AA for body text." = "%@:1 — đạt AA cho chữ thường.";
+"%@:1 — passes AA for body text." = "%@:1 — đạt AA cho chữ cỡ thường.";
 "%@:1 — passes AA for large text only." = "%@:1 — chỉ đạt AA cho chữ lớn.";
 "%@:1 — not enough contrast for text." = "%@:1 — không đủ tương phản cho chữ.";
 "Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Phím tắt thuộc gói TetraTint Pro. Mở TetraTint để xem các gói.";
@@ -326,9 +329,9 @@
 
 /* Expert tools: two colors, menu bar, report, import */
 "Click a value to copy" = "Nhấp vào một giá trị để sao chép";
-"Show eyedropper in menu bar" = "Hiện ống nhỏ giọt trên thanh menu";
+"Show eyedropper in menu bar" = "Hiện ống hút màu trên thanh menu";
 "Contrast between any two colors" = "Tương phản giữa hai màu bất kỳ";
-"Menu bar eyedropper" = "Ống nhỏ giọt trên thanh menu";
+"Menu bar eyedropper" = "Ống hút màu trên thanh menu";
 "Use closest passing color: %@" = "Dùng màu đạt chuẩn gần nhất: %@";
 "Save report" = "Lưu báo cáo";
 "Contrast report" = "Báo cáo tương phản";

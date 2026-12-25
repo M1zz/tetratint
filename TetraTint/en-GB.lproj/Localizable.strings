@@ -67,9 +67,9 @@
 "Monochromacy" = "Monochromacy";
 
 /* Safe palettes */
-"Scientific visualization standard, 8 colors" = "Scientific visualization standard, 8 colours";
+"Scientific visualization standard, 8 colors" = "Scientific visualisation standard, 8 colours";
 "IBM accessibility palette, 5 colors" = "IBM accessibility palette, 5 colours";
-"Qualitative data visualization, 7 colors" = "Qualitative data visualization, 7 colours";
+"Qualitative data visualization, 7 colors" = "Qualitative data visualisation, 7 colours";
 
 /* Generator */
 "Light mode base color" = "Light mode base colour";
@@ -100,7 +100,7 @@
 "Finds color pairs that become too similar to tell apart under simulation." = "Finds colour pairs that become too similar to tell apart under simulation.";
 "Recommended safe palettes" = "Recommended safe palettes";
 "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type.";
-"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "No palette saved yet, so the Okabe Ito demo palette is shown. Save colours in Generator to audit your own palette.";
+"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "No palette saved yet, so the Okabe Ito demo palette is shown. Save colours on the Colour screen to audit your own palette.";
 "Color" = "Colour";
 "All color pairs stay distinguishable across every vision type (ΔE ≥ 12)" = "All colour pairs stay distinguishable across every vision type (ΔE ≥ 12)";
 "ΔE %@ under %@" = "ΔE %@ under %@";
@@ -113,7 +113,7 @@
 "Audit" = "Audit";
 "Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds." = "Screens each colour against light (vs white) and dark (vs black) backgrounds using WCAG thresholds.";
 "Preview: %lld colors" = "Preview: %lld colours";
-"Preview: %lld colors, %lld unrecognized" = "Preview: %lld colours, %lld unrecognized";
+"Preview: %lld colors, %lld unrecognized" = "Preview: %lld colours, %lld unrecognised";
 "%lld of %lld colors need a high-contrast variant" = "%lld of %lld colours need a high-contrast variant";
 "Use as is" = "Use as is";
 "Needs high contrast" = "Needs high contrast";
@@ -151,7 +151,7 @@
 "Export .xcassets" = "Export .xcassets";
 "Export every saved color as one asset catalog" = "Export every saved colour as one asset catalog";
 "No saved colors" = "No saved colours";
-"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "Generate a colour and save it here, then export your whole brand palette as one .xcassets catalog.";
+"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "Create a colour on the Colour screen and save it, then export your whole brand palette as one .xcassets catalog.";
 "Each color is saved as four variants" = "Each colour is saved as four variants";
 "Export %@.colorset" = "Export %@.colorset";
 "Delete" = "Delete";

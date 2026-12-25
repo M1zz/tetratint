@@ -1,5 +1,5 @@
 /* Color vision preview */
-"Color vision preview" = "Просмотр цветового зрения";
+"Color vision preview" = "Предпросмотр цветового зрения";
 "Preview the whole app as someone with color vision deficiency sees it" = "Посмотрите на всё приложение глазами человека с нарушением цветового зрения";
 "simulated colors, not the real ones" = "это симуляция, а не настоящие цвета";
 "Exit" = "Выключить";
@@ -47,17 +47,17 @@
 "Palette" = "Палитра";
 
 /* Appearance variants */
-"Light (Any)" = "Светлая (по умолчанию)";
-"Light High Contrast" = "Светлая, высокий контраст";
-"Dark" = "Тёмная";
-"Dark High Contrast" = "Тёмная, высокий контраст";
-"Light" = "Светлая";
-"Light HC" = "Светлая, выс. контраст";
-"Dark HC" = "Тёмная, выс. контраст";
+"Light (Any)" = "Светлый (по умолчанию)";
+"Light High Contrast" = "Светлый, высокий контраст";
+"Dark" = "Тёмный";
+"Dark High Contrast" = "Тёмный, высокий контраст";
+"Light" = "Светлый";
+"Light HC" = "Светлый, выс. контраст";
+"Dark HC" = "Тёмный, выс. контраст";
 "Light mode default (Any Appearance)" = "Значение по умолчанию для светлой темы (Any Appearance)";
-"Light with Increase Contrast on" = "Светлая тема с включённым параметром «Увеличить контраст»";
+"Light with Increase Contrast on" = "Светлая тема с включённым параметром «Увеличить контрастность»";
 "Dark mode default" = "Значение по умолчанию для тёмной темы";
-"Dark with Increase Contrast on" = "Тёмная тема с включённым параметром «Увеличить контраст»";
+"Dark with Increase Contrast on" = "Тёмная тема с включённым параметром «Увеличить контрастность»";
 
 /* Color vision deficiency subtitles */
 "Normal vision" = "Обычное зрение";
@@ -88,7 +88,7 @@
 "AA text" = "Текст AA";
 "Low" = "Низкий";
 "Button" = "Кнопка";
-"Tint label" = "Метка с оттенком";
+"Tint label" = "Цветной текст";
 "Progress" = "Индикатор";
 "Copy hex" = "Копировать hex";
 "Fine-tune this variant manually" = "Подстроить этот вариант вручную";
@@ -100,10 +100,10 @@
 "Finds color pairs that become too similar to tell apart under simulation." = "Находит пары цветов, которые при симуляции становятся слишком похожими и сливаются.";
 "Recommended safe palettes" = "Безопасные палитры";
 "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "Если выше нашлись конфликты, перейдите на проверенную палитру: её цвета различимы при любом типе цветового зрения.";
-"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Сохранённой палитры пока нет, поэтому показана демо-палитра Okabe Ito. Сохраните цвета в Generator, и проверится ваша собственная палитра.";
+"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Сохранённой палитры пока нет, поэтому показана демо-палитра Okabe Ito. Сохраните цвета в разделе «Цвет», и проверится ваша собственная палитра.";
 "Color" = "Цвет";
 "All color pairs stay distinguishable across every vision type (ΔE ≥ 12)" = "Все пары цветов различимы при любом типе цветового зрения (ΔE ≥ 12)";
-"ΔE %@ under %@" = "ΔE %1$@ при %2$@";
+"ΔE %@ under %@" = "ΔE %1$@ (%2$@)";
 "Do not rely on color alone. Pair it with icons, patterns, or labels, or switch to a safe palette below." = "Не полагайтесь только на цвет. Добавьте значки, узоры или подписи либо перейдите на безопасную палитру ниже.";
 "Add to palette" = "Добавить в палитру";
 "Derive each color into four variants and save to the palette" = "Создать четыре варианта для каждого цвета и сохранить в палитру";
@@ -114,11 +114,11 @@
 "Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds." = "Каждый цвет проверяется на светлом (относительно белого) и тёмном (относительно чёрного) фоне по порогам WCAG.";
 "Preview: %lld colors" = "Предпросмотр: цветов — %lld";
 "Preview: %lld colors, %lld unrecognized" = "Предпросмотр: цветов — %1$lld, не распознано — %2$lld";
-"%lld of %lld colors need a high-contrast variant" = "Высококонтрастный вариант нужен для %1$lld из %2$lld цветов";
+"%lld of %lld colors need a high-contrast variant" = "Нужен высококонтрастный вариант: %1$lld из %2$lld";
 "Use as is" = "Можно использовать как есть";
 "Needs high contrast" = "Нужен высокий контраст";
 "Decorative only" = "Только для декора";
-"Meets 4.5:1 for text" = "Выполняет 4,5:1 для текста";
+"Meets 4.5:1 for text" = "Соответствует 4,5:1 для текста";
 "Passes 3:1 for UI; text or High Contrast needs a variant" = "Подходит для элементов UI (3:1); для текста и высокого контраста нужен вариант";
 "Below 3:1; do not use for text, icons, or status" = "Меньше 3:1: не используйте для текста, значков и статусов";
 "Derive four variants" = "Создать четыре варианта";
@@ -135,7 +135,7 @@
 "Large is the default. In accessibility sizes (AX1 to AX5), Body grows to %@pt, over three times the default, so avoid fixed heights, fixed padding, and lineLimit(1)." = "По умолчанию используется Large. В категориях доступности (AX1–AX5) Body вырастает до %@ pt, а это больше чем втрое, поэтому избегайте фиксированной высоты, фиксированных отступов и lineLimit(1).";
 
 /* System colors */
-"Tint colors" = "Цвета оттенков";
+"Tint colors" = "Акцентные цвета";
 "Gray colors" = "Серые цвета";
 "Reference values from Apple's Human Interface Guidelines. Actual values may change between OS releases, so always use the UIColor or Color API in shipping code rather than hard-coding." = "Справочные значения из Apple Human Interface Guidelines. В новых версиях ОС они могут измениться, поэтому в готовом коде используйте API UIColor или Color, а не жёстко заданные значения.";
 "Click to copy %@" = "Нажмите, чтобы скопировать %@";
@@ -151,7 +151,7 @@
 "Export .xcassets" = "Экспорт .xcassets";
 "Export every saved color as one asset catalog" = "Экспортировать все сохранённые цвета одним каталогом ресурсов";
 "No saved colors" = "Нет сохранённых цветов";
-"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "Создайте цвет в Generator и сохраните его здесь, а потом экспортируйте всю палитру бренда одним каталогом .xcassets.";
+"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "Создайте цвет в разделе «Цвет» и сохраните его здесь, а потом экспортируйте всю палитру бренда одним каталогом .xcassets.";
 "Each color is saved as four variants" = "Каждый цвет сохраняется в виде четырёх вариантов";
 "Export %@.colorset" = "Экспорт %@.colorset";
 "Delete" = "Удалить";
@@ -179,7 +179,7 @@
 /* Onboarding */
 "Step %lld of %lld" = "Шаг %1$lld из %2$lld";
 "Pick a color for your app" = "Выберите цвет для своего приложения";
-"Choose one below, or open the color picker for your own brand color." = "Выберите один из цветов ниже или откройте палитру и задайте фирменный цвет.";
+"Choose one below, or open the color picker for your own brand color." = "Выберите один из цветов ниже или откройте окно выбора цвета и задайте фирменный цвет.";
 "Your own color" = "Свой цвет";
 "See it in every mode" = "Посмотрите во всех режимах";
 "TetraTint made a dark and a high-contrast version of your color. Switch between them." = "TetraTint создал тёмную и высококонтрастную версии вашего цвета. Переключайтесь между ними.";
@@ -199,7 +199,7 @@
 "Pick any color on screen" = "Берите любой цвет с экрана";
 "Click the eyedropper, then click a pixel in any app, website, or design file. It becomes the working color everywhere." = "Нажмите пипетку, а затем щёлкните любой пиксель в другом приложении, на сайте или в файле с дизайном. Этот цвет станет рабочим на всех экранах.";
 "See the whole app as others do" = "Смотрите на всё приложение глазами других людей";
-"Turn on a color vision preview to view every screen as someone with protanopia, deuteranopia, or tritanopia sees it." = "Включите просмотр цветового зрения, и каждый экран будет выглядеть так, как его видят люди с протанопией, дейтеранопией или тританопией.";
+"Turn on a color vision preview to view every screen as someone with protanopia, deuteranopia, or tritanopia sees it." = "Включите предпросмотр цветового зрения, и каждый экран будет выглядеть так, как его видят люди с протанопией, дейтеранопией или тританопией.";
 
 /* Shortcuts (App Intents) */
 "Pick Color from Screen" = "Взять цвет с экрана";
@@ -216,23 +216,23 @@
 "Better VoiceOver support" = "Удобнее с VoiceOver";
 "VoiceOver reads every color, button, and value in a sensible order." = "VoiceOver читает все цвета, кнопки и значения в понятном порядке.";
 "Easier-to-see interface" = "Интерфейс, который легче разглядеть";
-"Labels and controls stay crisp with Increase Contrast turned on." = "Подписи и элементы управления остаются чёткими при включённом параметре «Увеличить контраст».";
+"Labels and controls stay crisp with Increase Contrast turned on." = "Подписи и элементы управления остаются чёткими при включённом параметре «Увеличить контрастность».";
 "Reduced motion" = "Меньше движения";
 "With Reduce Motion on, effects like colors flying into your palette get calmer." = "При включённом параметре «Уменьшить движение» эффекты вроде летящих в палитру цветов становятся спокойнее.";
 "More languages" = "Больше языков";
-"Use TetraTint in more languages, not just English and Korean." = "Пользуйтесь TetraTint на разных языках, а не только на английском и корейском.";
+"Use TetraTint in more languages, not just English and Korean." = "TetraTint появится и на других языках, не только на английском и корейском.";
 "What’s new" = "Что нового";
 "After an update, see what’s new the first time you open the app." = "После обновления при первом запуске приложения вы увидите, что в нём нового.";
 "Replies to your feedback" = "Ответы на ваши отзывы";
-"Read our replies to your feedback right in the app." = "Читайте наши ответы на ваши отзывы прямо в приложении.";
+"Read our replies to your feedback right in the app." = "Наши ответы на ваши отзывы можно будет прочитать прямо в приложении.";
 "Desktop widgets" = "Виджеты на рабочем столе";
-"See your palette right on the desktop without opening the app." = "Смотрите свою палитру прямо на рабочем столе, не открывая приложение.";
+"See your palette right on the desktop without opening the app." = "Палитру можно будет видеть прямо на рабочем столе, не открывая приложение.";
 "Palettes on all your Macs" = "Палитры на всех ваших Mac";
-"Pick up the same palette on your other Macs with iCloud." = "Продолжайте работу с той же палитрой на других Mac через iCloud.";
+"Pick up the same palette on your other Macs with iCloud." = "С той же палитрой можно будет работать и на других Mac через iCloud.";
 "Back up and restore palettes" = "Резервные копии палитр";
 "Save your palette to a file and load it back anytime." = "Сохраните палитру в файл и загрузите её обратно в любой момент.";
 "Clear the whole palette" = "Очистка всей палитры";
-"Remove every saved color at once when you want a fresh start." = "Удалите все сохранённые цвета разом, когда захотите начать с чистого листа.";
+"Remove every saved color at once when you want a fresh start." = "Когда захочется начать с чистого листа, все сохранённые цвета можно будет удалить разом.";
 "Just Ask Siri" = "Просто попросите Siri";
 "Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "Siri включит пипетку или откроет нужный экран, даже если не называть приложение.";
 
@@ -248,7 +248,7 @@
 /* 요금제: 무료 · Plus · Pro (PaywallView · SettingsView · PurchaseManager) */
 "Free" = "Бесплатно";
 "TetraTint Plus and Pro" = "TetraTint Plus и Pro";
-"Audit your whole palette and send it straight to Xcode. Go yearly or lifetime." = "Проверяйте всю палитру и отправляйте её прямо в Xcode. Подписка на год или навсегда.";
+"Audit your whole palette and send it straight to Xcode. Go yearly or lifetime." = "Проверяйте всю палитру и отправляйте её прямо в Xcode. Выберите подписку на год или разовую покупку навсегда.";
 "Make one color in four modes and check its contrast." = "Сделайте один цвет в четырёх режимах и проверьте контраст.";
 "Check your whole palette in one go." = "Проверяйте всю палитру за один раз.";
 "Send files straight to Xcode, and start from Shortcuts." = "Файлы прямо в Xcode и запуск из «Быстрых команд».";
@@ -265,7 +265,7 @@
 "Loading plans…" = "Загрузка планов…";
 "Couldn't load plans. Check your internet connection and try again." = "Не удалось загрузить планы. Проверьте подключение к интернету и повторите попытку.";
 "Try Again" = "Повторить";
-"Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends, and are charged to your Apple Account. New subscribers get the first year of a yearly plan at a discount once; after that it renews at the regular price. Manage or cancel anytime in your App Store account settings. Lifetime is a one-time payment and never renews." = "Подписка продлевается автоматически по той же цене, если её не отменить хотя бы за 24 часа до конца периода; оплата списывается с вашего Apple Account. Новые подписчики один раз получают скидку на первый год годового плана, затем подписка продлевается по обычной цене. Управлять подпиской и отменять её можно в любое время в настройках учётной записи App Store. Покупка навсегда оплачивается один раз и не продлевается.";
+"Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends, and are charged to your Apple Account. New subscribers get the first year of a yearly plan at a discount once; after that it renews at the regular price. Manage or cancel anytime in your App Store account settings. Lifetime is a one-time payment and never renews." = "Подписка продлевается автоматически по той же цене, если её не отменить хотя бы за 24 часа до конца периода; оплата списывается с вашего Аккаунта Apple. Новые подписчики один раз получают скидку на первый год годового плана, затем подписка продлевается по обычной цене. Управлять подпиской и отменять её можно в любое время в настройках учётной записи App Store. Покупка навсегда оплачивается один раз и не продлевается.";
 "Terms of Use" = "Условия использования";
 "Privacy Policy" = "Политика конфиденциальности";
 "Restore Purchases" = "Восстановить покупки";
@@ -287,7 +287,7 @@
 "Dynamic Type code" = "Код для Dynamic Type";
 "Shortcuts and Spotlight" = "Быстрые команды и Spotlight";
 "Free palettes hold up to %lld colors" = "В бесплатной палитре до %lld цветов";
-"No purchases were found for this Apple Account." = "Для этого Apple Account покупки не найдены.";
+"No purchases were found for this Apple Account." = "Для этого Аккаунта Apple покупки не найдены.";
 "Your plan" = "Ваш план";
 "You were here before plans existed, so Pro is yours to keep." = "Вы были с нами ещё до появления планов, поэтому Pro остаётся за вами.";
 "See Plans" = "Посмотреть планы";
@@ -301,7 +301,7 @@
 "Weak blue, rare" = "Ослабленное восприятие синего, редко";
 "Color weakness" = "Ослабленное цветовое зрение";
 "Color blindness" = "Цветовая слепота";
-"Seen by" = "Как видит";
+"Seen by" = "Чьими глазами";
 "Original" = "Оригинал";
 "Preview in use" = "Предпросмотр в интерфейсе";
 "See the color in use, as it is and as people with color weakness or color blindness see it" = "Посмотрите, как цвет выглядит в интерфейсе на самом деле и как его видят люди с ослабленным цветовым зрением или цветовой слепотой";
@@ -320,7 +320,7 @@
 "%@:1 — passes AA for body text." = "%@:1 — проходит AA для основного текста.";
 "%@:1 — passes AA for large text only." = "%@:1 — AA только для крупного текста.";
 "%@:1 — not enough contrast for text." = "%@:1 — контраста для текста недостаточно.";
-"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Быстрые команды доступны в TetraTint Pro. Откройте TetraTint, чтобы посмотреть тарифы.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Быстрые команды доступны в TetraTint Pro. Откройте TetraTint, чтобы посмотреть планы.";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "«%@» — это не hex‑цвет. Попробуйте, например, #1A73E8.";
 "Send a Gift" = "Подарить";
 
@@ -339,7 +339,7 @@
 /* Older eyes */
 "Aging eyes" = "Возрастное зрение";
 "Yellowed lens, around age 75" = "Пожелтевший хрусталик, около 75 лет";
-"Aging eyes simulation" = "Имитация возрастного зрения";
+"Aging eyes simulation" = "Симуляция возрастного зрения";
 "Easy for older eyes too (7:1)" = "Легко читать и пожилым людям (7:1)";
 "Hard for older eyes. Aim for 7:1." = "Пожилым людям читать трудно. Нужно 7:1.";
 

@@ -1,6 +1,6 @@
 /* Color vision preview */
 "Color vision preview" = "Värinäön esikatselu";
-"Preview the whole app as someone with color vision deficiency sees it" = "Katso koko sovellus niin kuin värinäön puutteesta kärsivä sen näkee";
+"Preview the whole app as someone with color vision deficiency sees it" = "Katso koko sovellus niin kuin henkilö, jonka värinäkö on poikkeava, sen näkee";
 "simulated colors, not the real ones" = "simuloidut värit, ei todelliset";
 "Exit" = "Lopeta";
 "Normal" = "Normaali";
@@ -41,7 +41,7 @@
 "Simulate color vision" = "Simuloi värinäköä";
 "Generate and export light, dark, and high-contrast variants" = "Luo ja vie vaaleat, tummat ja korkean kontrastin muunnelmat";
 "Check the color against WCAG contrast thresholds" = "Tarkista värin kontrasti WCAG-rajoja vasten";
-"Simulate how the color looks with color vision deficiency" = "Katso, miltä väri näyttää värinäön puutteessa";
+"Simulate how the color looks with color vision deficiency" = "Katso, miltä väri näyttää, kun värinäkö on poikkeava";
 "Dynamic Type" = "Dynamic Type";
 "System colors" = "Järjestelmävärit";
 "Palette" = "Paletti";
@@ -64,7 +64,7 @@
 "Protan, about 1% of men" = "Protaani, noin 1 % miehistä";
 "Deutan, about 1% of men" = "Deutaani, noin 1 % miehistä";
 "Tritan, rare" = "Tritaani, harvinainen";
-"Monochromacy" = "Yksivärisyys";
+"Monochromacy" = "Täydellinen värisokeus";
 
 /* Safe palettes */
 "Scientific visualization standard, 8 colors" = "Tieteellisen visualisoinnin standardi, 8 väriä";
@@ -86,7 +86,7 @@
 /* Variant card */
 "%@:1 vs background" = "%@:1 taustaa vasten";
 "AA text" = "AA-teksti";
-"Low" = "Matala";
+"Low" = "Heikko";
 "Button" = "Painike";
 "Tint label" = "Sävytetty teksti";
 "Progress" = "Edistyminen";
@@ -95,12 +95,12 @@
 
 /* Color vision screen */
 "Color vision simulation" = "Värinäön simulointi";
-"This shows how your colors look to people with color vision deficiency. It is the current state, not a suggestion to change them." = "Tässä näet, miltä värisi näyttävät värinäön puutteesta kärsiville. Se on nykytila, ei ehdotus muuttaa värejä.";
+"This shows how your colors look to people with color vision deficiency. It is the current state, not a suggestion to change them." = "Tässä näet, miltä värisi näyttävät ihmisistä, joiden värinäkö on poikkeava. Se on nykytila, ei ehdotus muuttaa värejä.";
 "Conflict warnings" = "Sekoittumisvaroitukset";
 "Finds color pairs that become too similar to tell apart under simulation." = "Etsii väriparit, jotka näyttävät simuloinnissa niin samanlaisilta, ettei niitä erota toisistaan.";
 "Recommended safe palettes" = "Suositellut turvalliset paletit";
-"If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "Jos yllä oli ristiriitoja, vaihda todennettuun palettiin, jonka värit erottuvat kaikilla värinäön tyypeillä.";
-"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Palettia ei ole vielä tallennettu, joten näytetään Okabe Ito -esittelypaletti. Tallenna värejä Generatorissa, niin oma palettisi tarkistetaan.";
+"If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "Jos yllä näkyi sekoittuvia värejä, vaihda testattuun palettiin, jonka värit erottuvat kaikilla värinäön tyypeillä.";
+"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Palettia ei ole vielä tallennettu, joten näytetään Okabe Ito -esittelypaletti. Tallenna värejä Luo muunnelmat -näkymässä, niin oma palettisi tarkistetaan.";
 "Color" = "Väri";
 "All color pairs stay distinguishable across every vision type (ΔE ≥ 12)" = "Kaikki väriparit erottuvat toisistaan kaikilla värinäön tyypeillä (ΔE ≥ 12)";
 "ΔE %@ under %@" = "ΔE %1$@ (%2$@)";
@@ -111,10 +111,10 @@
 /* Contrast audit */
 "Paste the colors your app uses (separated by line breaks or commas)" = "Liitä sovelluksesi käyttämät värit (erotettuna rivinvaihdoilla tai pilkuilla)";
 "Audit" = "Tarkista";
-"Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds." = "Seuloo jokaisen värin vaaleaa (valkoista vasten) ja tummaa (mustaa vasten) taustaa vasten WCAG-rajojen mukaan.";
-"Preview: %lld colors" = "Esikatselu: %lld väriä";
-"Preview: %lld colors, %lld unrecognized" = "Esikatselu: %1$lld väriä, %2$lld tunnistamatonta";
-"%lld of %lld colors need a high-contrast variant" = "%1$lld väriä %2$lld:sta tarvitsee korkean kontrastin muunnelman";
+"Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds." = "Arvioi jokaisen värin WCAG-rajojen mukaan sekä vaaleaa (valkoinen) että tummaa (musta) taustaa vasten.";
+"Preview: %lld colors" = "Esikatselu, värejä: %lld";
+"Preview: %lld colors, %lld unrecognized" = "Esikatselu, värejä: %1$lld, tunnistamattomia: %2$lld";
+"%lld of %lld colors need a high-contrast variant" = "Tarvitsee korkean kontrastin muunnelman: %1$lld/%2$lld";
 "Use as is" = "Käyttökelpoinen sellaisenaan";
 "Needs high contrast" = "Tarvitsee korkean kontrastin";
 "Decorative only" = "Vain koristeluun";
@@ -178,15 +178,15 @@
 
 /* Onboarding */
 "Step %lld of %lld" = "Vaihe %1$lld/%2$lld";
-"Pick a color for your app" = "Valitse väri apillesi";
+"Pick a color for your app" = "Valitse väri sovelluksellesi";
 "Choose one below, or open the color picker for your own brand color." = "Valitse yksi alta tai avaa värinvalitsin ja valitse oma brändivärisi.";
 "Your own color" = "Oma väri";
 "See it in every mode" = "Katso sitä kaikissa tiloissa";
-"TetraTint made a dark and a high-contrast version of your color. Switch between them." = "TetraTint teki väristäsi tumman version ja suuren kontrastin version. Vaihda niiden välillä.";
+"TetraTint made a dark and a high-contrast version of your color. Switch between them." = "TetraTint teki väristäsi tumman version ja korkean kontrastin version. Vaihda niiden välillä.";
 "Mode" = "Tila";
 "Your color" = "Sinun värisi";
 "Take it to your code" = "Vie se koodiisi";
-"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Kopioi koodi ja liitä se Xcode-projektiisi. Jokainen tila vaihtuu itsestään.";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Kopioi koodi ja liitä se Xcode-projektiisi. Väri vaihtuu itsestään tilan mukaan.";
 "Copy code" = "Kopioi koodi";
 "Skip" = "Ohita";
 "Next" = "Seuraava";
@@ -199,7 +199,7 @@
 "Pick any color on screen" = "Poimi mikä tahansa väri näytöltä";
 "Click the eyedropper, then click a pixel in any app, website, or design file. It becomes the working color everywhere." = "Napsauta pipettiä ja sitten kuvapistettä missä tahansa sovelluksessa, verkkosivulla tai suunnittelutiedostossa. Siitä tulee työväri kaikkialla.";
 "See the whole app as others do" = "Katso koko sovellus muiden silmin";
-"Turn on a color vision preview to view every screen as someone with protanopia, deuteranopia, or tritanopia sees it." = "Ota värinäön esikatselu käyttöön, niin näet jokaisen näkymän niin kuin protanopiaa, deuteranopiaa tai tritanopiaa sairastava sen näkee.";
+"Turn on a color vision preview to view every screen as someone with protanopia, deuteranopia, or tritanopia sees it." = "Ota värinäön esikatselu käyttöön, niin näet jokaisen näkymän niin kuin henkilö, jolla on protanopia, deuteranopia tai tritanopia, sen näkee.";
 
 /* Shortcuts (App Intents) */
 "Pick Color from Screen" = "Poimi väri näytöltä";
@@ -220,27 +220,27 @@
 "Reduced motion" = "Vähemmän liikettä";
 "With Reduce Motion on, effects like colors flying into your palette get calmer." = "Kun Vähennä liikettä on päällä, tehosteet kuten palettiin lentävät värit rauhoittuvat.";
 "More languages" = "Lisää kieliä";
-"Use TetraTint in more languages, not just English and Korean." = "Käytä TetraTintiä useammalla kielellä, ei vain englanniksi ja koreaksi.";
+"Use TetraTint in more languages, not just English and Korean." = "Voit käyttää TetraTintiä useammalla kielellä, et vain englanniksi ja koreaksi.";
 "What’s new" = "Mitä uutta";
 "After an update, see what’s new the first time you open the app." = "Päivityksen jälkeen näet, mitä uutta on, kun avaat sovelluksen ensimmäisen kerran.";
 "Replies to your feedback" = "Vastaukset palautteeseesi";
-"Read our replies to your feedback right in the app." = "Lue vastauksemme palautteeseesi suoraan sovelluksessa.";
+"Read our replies to your feedback right in the app." = "Voit lukea vastauksemme palautteeseesi suoraan sovelluksessa.";
 "Desktop widgets" = "Työpöytäwidgetit";
-"See your palette right on the desktop without opening the app." = "Katso palettisi suoraan työpöydältä avaamatta sovellusta.";
+"See your palette right on the desktop without opening the app." = "Näet palettisi suoraan työpöydällä avaamatta sovellusta.";
 "Palettes on all your Macs" = "Paletit kaikilla Maceillasi";
-"Pick up the same palette on your other Macs with iCloud." = "Jatka samalla paletilla muilla Maceillasi iCloudin avulla.";
+"Pick up the same palette on your other Macs with iCloud." = "Voit jatkaa samalla paletilla muilla Maceillasi iCloudin avulla.";
 "Back up and restore palettes" = "Paletin varmuuskopiointi ja palautus";
-"Save your palette to a file and load it back anytime." = "Tallenna palettisi tiedostoon ja lataa se takaisin milloin tahansa.";
+"Save your palette to a file and load it back anytime." = "Voit tallentaa palettisi tiedostoon ja ladata sen takaisin milloin tahansa.";
 "Clear the whole palette" = "Tyhjennä koko paletti";
-"Remove every saved color at once when you want a fresh start." = "Poista kaikki tallennetut värit kerralla, kun haluat aloittaa alusta.";
+"Remove every saved color at once when you want a fresh start." = "Voit poistaa kaikki tallennetut värit kerralla, kun haluat aloittaa alusta.";
 "Just Ask Siri" = "Pyydä vain Siriä";
-"Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "Siri käynnistää pipetin tai avaa tarvitsemasi näkymän, vaikka et sanoisi apin nimeä.";
+"Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "Siri käynnistää pipetin tai avaa tarvitsemasi näkymän, vaikka et sanoisi sovelluksen nimeä.";
 
 /* Tip ask card: how many times colors were saved or exported */
 "You've saved or exported colors %lld times with TetraTint" = "Olet tallentanut tai vienyt värejä TetraTintillä jo %lld kertaa";
 
 /* 손쉬운 사용: 사이드바 팔레트 배지(VoiceOver) */
-"%lld new colors" = "%lld uutta väriä";
+"%lld new colors" = "Uusia värejä: %lld";
 
 /* 손쉬운 사용: 스포이트 버튼의 음성 명령 이름 */
 "Eyedropper" = "Pipetti";
@@ -248,8 +248,8 @@
 /* 요금제: 무료 · Plus · Pro (PaywallView · SettingsView · PurchaseManager) */
 "Free" = "Ilmainen";
 "TetraTint Plus and Pro" = "TetraTint Plus ja Pro";
-"Audit your whole palette and send it straight to Xcode. Go yearly or lifetime." = "Tarkista koko paletti ja vie se suoraan Xcodeen. Valitse vuositilaus tai elinikäinen.";
-"Make one color in four modes and check its contrast." = "Tee yhdestä väristä neljä tilaa ja tarkista sen kontrasti.";
+"Audit your whole palette and send it straight to Xcode. Go yearly or lifetime." = "Tarkista koko paletti ja vie se suoraan Xcodeen. Valitse vuositilaus tai elinikäinen käyttöoikeus.";
+"Make one color in four modes and check its contrast." = "Luo yksi väri neljään tilaan ja tarkista sen kontrasti.";
 "Check your whole palette in one go." = "Tarkista koko paletti kerralla.";
 "Send files straight to Xcode, and start from Shortcuts." = "Vie tiedostot suoraan Xcodeen ja aloita Pikakomennoista.";
 "Recommended" = "Suositeltu";
@@ -301,10 +301,10 @@
 "Weak blue, rare" = "Heikko sinisen näkö, harvinainen";
 "Color weakness" = "Heikentynyt värinäkö";
 "Color blindness" = "Värisokeus";
-"Seen by" = "Näkötapa";
+"Seen by" = "Katsojan näkö";
 "Original" = "Alkuperäinen";
 "Preview in use" = "Esikatsele käytössä";
-"See the color in use, as it is and as people with color weakness or color blindness see it" = "Katso väri käytössä sellaisena kuin se on ja sellaisena kuin heikentyneen värinäön tai värisokeuden kanssa elävät sen näkevät";
+"See the color in use, as it is and as people with color weakness or color blindness see it" = "Katso käytössä olevaa väriä sellaisena kuin se on ja sellaisena kuin ihmiset, joilla on heikentynyt värinäkö tai värisokeus, sen näkevät";
 
 /* Siri · 단축어: 대비 계산 */
 "Check Contrast" = "Tarkista kontrasti";
@@ -329,7 +329,7 @@
 "Show eyedropper in menu bar" = "Näytä pipetti valikkorivillä";
 "Contrast between any two colors" = "Minkä tahansa kahden värin kontrasti";
 "Menu bar eyedropper" = "Pipetti valikkorivillä";
-"Use closest passing color: %@" = "Käytä lähintä riittävää väriä: %@";
+"Use closest passing color: %@" = "Käytä lähintä rajan täyttävää väriä: %@";
 "Save report" = "Tallenna raportti";
 "Contrast report" = "Kontrastiraportti";
 "Import Xcode colors" = "Tuo Xcode-värit";

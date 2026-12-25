@@ -2,7 +2,7 @@
 "Color vision preview" = "Forhåndsvisning af farvesyn";
 "Preview the whole app as someone with color vision deficiency sees it" = "Se hele appen, som en person med nedsat farvesyn ser den";
 "simulated colors, not the real ones" = "simulerede farver, ikke de rigtige";
-"Exit" = "Afslut";
+"Exit" = "Slå fra";
 "Normal" = "Normal";
 "Protanopia" = "Protanopi";
 "Deuteranopia" = "Deuteranopi";
@@ -39,7 +39,7 @@
 "Generate variants" = "Lav varianter";
 "Check contrast" = "Tjek kontrast";
 "Simulate color vision" = "Simuler farvesyn";
-"Generate and export light, dark, and high-contrast variants" = "Opret og eksportér lyse, mørke og højkontrast-varianter";
+"Generate and export light, dark, and high-contrast variants" = "Opret og eksportér lyse og mørke varianter samt varianter med høj kontrast";
 "Check the color against WCAG contrast thresholds" = "Tjek farven mod WCAG's kontrastgrænser";
 "Simulate how the color looks with color vision deficiency" = "Se, hvordan farven ser ud ved nedsat farvesyn";
 "Dynamic Type" = "Dynamic Type";
@@ -55,9 +55,9 @@
 "Light HC" = "Lys HK";
 "Dark HC" = "Mørk HK";
 "Light mode default (Any Appearance)" = "Standard i lys tilstand (Any Appearance)";
-"Light with Increase Contrast on" = "Lys med Øg kontrast slået til";
+"Light with Increase Contrast on" = "Lys med Forøg kontrast slået til";
 "Dark mode default" = "Standard i mørk tilstand";
-"Dark with Increase Contrast on" = "Mørk med Øg kontrast slået til";
+"Dark with Increase Contrast on" = "Mørk med Forøg kontrast slået til";
 
 /* Color vision deficiency subtitles */
 "Normal vision" = "Normalt farvesyn";
@@ -75,7 +75,7 @@
 "Light mode base color" = "Basisfarve i lys tilstand";
 "Color name" = "Farvenavn";
 "Regenerate all" = "Lav alle om";
-"Discard manual edits and re-derive from the base color" = "Kasserer manuelle ændringer og afleder alt på ny ud fra basisfarven";
+"Discard manual edits and re-derive from the base color" = "Kasserer manuelle ændringer og laver alt på ny ud fra basisfarven";
 "Save to palette" = "Gem i palet";
 "Presets" = "Forudindstillinger";
 "Export" = "Eksportér";
@@ -88,7 +88,7 @@
 "AA text" = "AA-tekst";
 "Low" = "Lav";
 "Button" = "Knap";
-"Tint label" = "Farvet etiket";
+"Tint label" = "Farvet tekst";
 "Progress" = "Fremgang";
 "Copy hex" = "Kopiér hex";
 "Fine-tune this variant manually" = "Finjustér denne variant manuelt";
@@ -100,29 +100,29 @@
 "Finds color pairs that become too similar to tell apart under simulation." = "Finder farvepar, der bliver så ens under simuleringen, at de ikke kan skelnes.";
 "Recommended safe palettes" = "Anbefalede sikre paletter";
 "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "Hvis der var konflikter ovenfor, kan du skifte til en afprøvet palet, hvor farverne kan skelnes ved alle typer farvesyn.";
-"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Der er ikke gemt nogen palet endnu, så demopaletten Okabe Ito vises. Gem farver i Generator for at gennemgå din egen palet.";
+"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Der er ikke gemt nogen palet endnu, så demopaletten Okabe Ito vises. Gem farver under “Lav varianter” for at gennemgå din egen palet.";
 "Color" = "Farve";
 "All color pairs stay distinguishable across every vision type (ΔE ≥ 12)" = "Alle farvepar kan skelnes ved alle typer farvesyn (ΔE ≥ 12)";
 "ΔE %@ under %@" = "ΔE %1$@ ved %2$@";
 "Do not rely on color alone. Pair it with icons, patterns, or labels, or switch to a safe palette below." = "Stol ikke kun på farver. Brug også ikoner, mønstre eller etiketter, eller skift til en sikker palet herunder.";
 "Add to palette" = "Føj til palet";
-"Derive each color into four variants and save to the palette" = "Afled fire varianter af hver farve og gem dem i paletten";
+"Derive each color into four variants and save to the palette" = "Lav fire varianter af hver farve, og gem dem i paletten";
 
 /* Contrast audit */
 "Paste the colors your app uses (separated by line breaks or commas)" = "Indsæt de farver, din app bruger (adskilt af linjeskift eller kommaer)";
 "Audit" = "Gennemgå";
 "Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds." = "Vurderer hver farve på lys (mod hvid) og mørk (mod sort) baggrund ud fra WCAG's grænseværdier.";
-"Preview: %lld colors" = "Forhåndsvisning: %lld farver";
-"Preview: %lld colors, %lld unrecognized" = "Forhåndsvisning: %1$lld farver, %2$lld ikke genkendt";
-"%lld of %lld colors need a high-contrast variant" = "%1$lld af %2$lld farver har brug for en højkontrast-variant";
+"Preview: %lld colors" = "Farver i forhåndsvisning: %lld";
+"Preview: %lld colors, %lld unrecognized" = "Farver i forhåndsvisning: %1$lld, ikke genkendt: %2$lld";
+"%lld of %lld colors need a high-contrast variant" = "%1$lld af %2$lld farver har brug for en variant med høj kontrast";
 "Use as is" = "Kan bruges, som den er";
 "Needs high contrast" = "Kræver høj kontrast";
 "Decorative only" = "Kun til pynt";
 "Meets 4.5:1 for text" = "Opfylder 4,5:1 til tekst";
 "Passes 3:1 for UI; text or High Contrast needs a variant" = "Består 3:1 til brugerfladen; til tekst eller høj kontrast kræves en variant";
 "Below 3:1; do not use for text, icons, or status" = "Under 3:1; brug ikke til tekst, ikoner eller statusvisning";
-"Derive four variants" = "Afled fire varianter";
-"Derive four variants including high contrast and save to the palette" = "Afled fire varianter inklusive høj kontrast og gem dem i paletten";
+"Derive four variants" = "Lav fire varianter";
+"Derive four variants including high contrast and save to the palette" = "Lav fire varianter inklusive høj kontrast, og gem dem i paletten";
 
 /* Dynamic Type */
 "Scaling preview" = "Forhåndsvisning af skalering";
@@ -132,7 +132,7 @@
 "The quick brown fox jumps over the lazy dog" = "Quizdeltagerne spiste jordbær med fløde, mens cirkusklovnen Walther spillede på xylofon";
 "Code" = "Kode";
 "Text style sizes (pt)" = "Størrelser på teksttypografier (pt)";
-"Large is the default. In accessibility sizes (AX1 to AX5), Body grows to %@pt, over three times the default, so avoid fixed heights, fixed padding, and lineLimit(1)." = "Large er standard. I tilgængelighedsstørrelserne (AX1 til AX5) vokser Body til %@ pt, mere end tre gange standardstørrelsen, så undgå faste højder, fast indrykning og lineLimit(1).";
+"Large is the default. In accessibility sizes (AX1 to AX5), Body grows to %@pt, over three times the default, so avoid fixed heights, fixed padding, and lineLimit(1)." = "Large er standard. I tilgængelighedsstørrelserne (AX1 til AX5) vokser Body til %@ pt, mere end tre gange standardstørrelsen, så undgå faste højder, fast padding og lineLimit(1).";
 
 /* System colors */
 "Tint colors" = "Tint-farver";
@@ -192,55 +192,55 @@
 "Next" = "Næste";
 "Later" = "Senere";
 "Save to palette and start" = "Gem i palet, og kom i gang";
-"Try it on your first visit" = "Prøv det første gang";
+"Try it on your first visit" = "Prøv det, første gang du åbner appen";
 "The first time you open TetraTint, pick a color, see it in every mode, and copy the code." = "Første gang du åbner TetraTint, vælger du en farve, ser den i alle tilstande og kopierer koden.";
 
 /* Tips */
 "Pick any color on screen" = "Vælg en hvilken som helst farve på skærmen";
-"Click the eyedropper, then click a pixel in any app, website, or design file. It becomes the working color everywhere." = "Klik på pipetten, og klik derefter på en pixel i en vilkårlig app, et website eller en designfil. Farven bliver arbejdsfarve på alle skærmbilleder.";
+"Click the eyedropper, then click a pixel in any app, website, or design file. It becomes the working color everywhere." = "Klik på pipetten, og klik derefter på en pixel i en vilkårlig app, på et website eller i en designfil. Farven bliver arbejdsfarve i alle visninger.";
 "See the whole app as others do" = "Se hele appen med andres øjne";
-"Turn on a color vision preview to view every screen as someone with protanopia, deuteranopia, or tritanopia sees it." = "Slå forhåndsvisning af farvesyn til, og se hvert skærmbillede, som en person med protanopi, deuteranopi eller tritanopi ser det.";
+"Turn on a color vision preview to view every screen as someone with protanopia, deuteranopia, or tritanopia sees it." = "Slå forhåndsvisning af farvesyn til, og se hver visning, som en person med protanopi, deuteranopi eller tritanopi ser den.";
 
 /* Shortcuts (App Intents) */
 "Pick Color from Screen" = "Vælg farve fra skærmen";
 "Opens TetraTint and starts the eyedropper so you can pick any color on screen." = "Åbner TetraTint og starter pipetten, så du kan vælge en hvilken som helst farve på skærmen.";
 "Open in TetraTint" = "Åbn i TetraTint";
-"Opens a TetraTint screen: Color, Dynamic Type, System colors, or Palette." = "Åbner et skærmbillede i TetraTint: Farve, Dynamic Type, Systemfarver eller Palet.";
-"Screen" = "Skærmbillede";
-"The TetraTint screen to open" = "Det skærmbillede i TetraTint, der skal åbnes";
+"Opens a TetraTint screen: Color, Dynamic Type, System colors, or Palette." = "Åbner en visning i TetraTint: Farve, Dynamic Type, Systemfarver eller Palet.";
+"Screen" = "Visning";
+"The TetraTint screen to open" = "Den visning i TetraTint, der skal åbnes";
 "Pick Color" = "Vælg farve";
-"Open Screen" = "Åbn skærmbillede";
+"Open Screen" = "Åbn visning";
 
 /* Roadmap (Settings ▸ Coming Features) — source: TetraTintRoadmap.swift */
 "Close" = "Luk";
 "Better VoiceOver support" = "Bedre understøttelse af VoiceOver";
 "VoiceOver reads every color, button, and value in a sensible order." = "VoiceOver læser alle farver, knapper og værdier op i en fornuftig rækkefølge.";
 "Easier-to-see interface" = "Lettere at se";
-"Labels and controls stay crisp with Increase Contrast turned on." = "Etiketter og knapper forbliver knivskarpe, også når Øg kontrast er slået til.";
+"Labels and controls stay crisp with Increase Contrast turned on." = "Tekst og knapper forbliver knivskarpe, også når Forøg kontrast er slået til.";
 "Reduced motion" = "Mindre bevægelse";
 "With Reduce Motion on, effects like colors flying into your palette get calmer." = "Når Reducer bevægelse er slået til, bliver effekter som farver, der flyver ind i paletten, mere rolige.";
 "More languages" = "Flere sprog";
-"Use TetraTint in more languages, not just English and Korean." = "Brug TetraTint på flere sprog end kun engelsk og koreansk.";
+"Use TetraTint in more languages, not just English and Korean." = "TetraTint kommer på flere sprog end kun engelsk og koreansk.";
 "What’s new" = "Nyheder";
 "After an update, see what’s new the first time you open the app." = "Efter en opdatering kan du se nyhederne, første gang du åbner appen.";
 "Replies to your feedback" = "Svar på din feedback";
-"Read our replies to your feedback right in the app." = "Læs vores svar på din feedback direkte i appen.";
+"Read our replies to your feedback right in the app." = "Du vil kunne læse vores svar på din feedback direkte i appen.";
 "Desktop widgets" = "Widgets på skrivebordet";
-"See your palette right on the desktop without opening the app." = "Se din palet direkte på skrivebordet uden at åbne appen.";
+"See your palette right on the desktop without opening the app." = "Du vil kunne se din palet direkte på skrivebordet uden at åbne appen.";
 "Palettes on all your Macs" = "Paletter på alle dine Mac-computere";
-"Pick up the same palette on your other Macs with iCloud." = "Fortsæt med den samme palet på dine andre Mac-computere via iCloud.";
+"Pick up the same palette on your other Macs with iCloud." = "Du vil kunne fortsætte med den samme palet på dine andre Mac-computere via iCloud.";
 "Back up and restore palettes" = "Sikkerhedskopiér og gendan paletter";
-"Save your palette to a file and load it back anytime." = "Gem din palet i en fil, og hent den igen, når som helst du vil.";
+"Save your palette to a file and load it back anytime." = "Du vil kunne gemme din palet i en fil og hente den igen, når som helst du vil.";
 "Clear the whole palette" = "Ryd hele paletten";
-"Remove every saved color at once when you want a fresh start." = "Fjern alle gemte farver på én gang, når du vil starte forfra.";
+"Remove every saved color at once when you want a fresh start." = "Du vil kunne fjerne alle gemte farver på én gang, når du vil starte forfra.";
 "Just Ask Siri" = "Bare spørg Siri";
-"Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "Siri starter pipetten eller åbner det skærmbillede, du skal bruge, også selvom du ikke siger appens navn.";
+"Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "Siri starter pipetten eller åbner den visning, du skal bruge, også selvom du ikke siger appens navn.";
 
 /* Tip ask card: how many times colors were saved or exported */
 "You've saved or exported colors %lld times with TetraTint" = "Du har gemt eller eksporteret farver %lld gange med TetraTint";
 
 /* 손쉬운 사용: 사이드바 팔레트 배지(VoiceOver) */
-"%lld new colors" = "%lld nye farver";
+"%lld new colors" = "Nye farver: %lld";
 
 /* 손쉬운 사용: 스포이트 버튼의 음성 명령 이름 */
 "Eyedropper" = "Pipette";
@@ -248,7 +248,7 @@
 /* 요금제: 무료 · Plus · Pro (PaywallView · SettingsView · PurchaseManager) */
 "Free" = "Gratis";
 "TetraTint Plus and Pro" = "TetraTint Plus og Pro";
-"Audit your whole palette and send it straight to Xcode. Go yearly or lifetime." = "Tjek hele din palet, og send den direkte til Xcode. Vælg årligt eller livstid.";
+"Audit your whole palette and send it straight to Xcode. Go yearly or lifetime." = "Tjek hele din palet, og send den direkte til Xcode. Vælg et årsabonnement eller livstidsadgang.";
 "Make one color in four modes and check its contrast." = "Lav én farve i fire tilstande, og tjek dens kontrast.";
 "Check your whole palette in one go." = "Tjek hele din palet på én gang.";
 "Send files straight to Xcode, and start from Shortcuts." = "Send filer direkte til Xcode, og start fra Genveje.";
@@ -260,7 +260,7 @@
 "%@ / week" = "%@ / uge";
 "Monthly" = "Månedligt";
 "%@ / month" = "%@ / måned";
-"You own Plus Lifetime, so you pay only the difference." = "Du har Plus på livstid, så du betaler kun forskellen.";
+"You own Plus Lifetime, so you pay only the difference." = "Du har Plus med livstidsadgang, så du betaler kun forskellen.";
 "Pay %@" = "Betal %@";
 "Loading plans…" = "Indlæser planer…";
 "Couldn't load plans. Check your internet connection and try again." = "Planerne kunne ikke indlæses. Tjek din internetforbindelse, og prøv igen.";
@@ -289,7 +289,7 @@
 "Free palettes hold up to %lld colors" = "Gratis paletter kan rumme op til %lld farver";
 "No purchases were found for this Apple Account." = "Der blev ikke fundet nogen køb for denne Apple-konto.";
 "Your plan" = "Din plan";
-"You were here before plans existed, so Pro is yours to keep." = "Du var her, før der kom planer, så Pro er dit at beholde.";
+"You were here before plans existed, so Pro is yours to keep." = "Du var med, før der kom planer, så du beholder Pro.";
 "See Plans" = "Se planer";
 
 /* Color preview lens, color weakness */
@@ -308,7 +308,7 @@
 
 /* Siri · 단축어: 대비 계산 */
 "Check Contrast" = "Tjek kontrast";
-"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "Beregner WCAG-kontrastforholdet mellem to farver angivet som hex-tekst, fx #1A73E8, og fortæller, om tekst består.";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "Beregner WCAG-kontrastforholdet mellem to farver angivet som hex-tekst, fx #1A73E8, og fortæller, om teksten opfylder kravet.";
 "Text Color" = "Tekstfarve";
 "Hex text, like #1A73E8 or 1A73E8" = "Hex-tekst, fx #1A73E8 eller 1A73E8";
 "What’s the hex code of the text color?" = "Hvad er hex-koden for tekstfarven?";
@@ -320,7 +320,7 @@
 "%@:1 — passes AA for body text." = "%@:1 — består AA for brødtekst.";
 "%@:1 — passes AA for large text only." = "%@:1 — består kun AA for stor tekst.";
 "%@:1 — not enough contrast for text." = "%@:1 — for lidt kontrast til tekst.";
-"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Genveje er en del af TetraTint Pro. Åbn TetraTint for at se abonnementerne.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Genveje er en del af TetraTint Pro. Åbn TetraTint for at se planerne.";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "“%@” er ikke en hex-farve. Prøv fx #1A73E8.";
 "Send a Gift" = "Send en gave";
 

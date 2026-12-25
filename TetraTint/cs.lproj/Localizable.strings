@@ -2,12 +2,12 @@
 "Color vision preview" = "Náhled barevného vidění";
 "Preview the whole app as someone with color vision deficiency sees it" = "Zobrazit celou aplikaci tak, jak ji vidí člověk s poruchou barevného vidění";
 "simulated colors, not the real ones" = "simulované barvy, nikoli skutečné";
-"Exit" = "Ukončit";
+"Exit" = "Vypnout";
 "Normal" = "Normální";
 "Protanopia" = "Protanopie";
 "Deuteranopia" = "Deuteranopie";
 "Tritanopia" = "Tritanopie";
-"Grayscale" = "Odstíny šedi";
+"Grayscale" = "Stupně šedi";
 
 /* Color names (spoken for accessibility) */
 "Black" = "Černá";
@@ -55,15 +55,15 @@
 "Light HC" = "Světlý VK";
 "Dark HC" = "Tmavý VK";
 "Light mode default (Any Appearance)" = "Výchozí světlý režim (Any Appearance)";
-"Light with Increase Contrast on" = "Světlý se zapnutým zvýšeným kontrastem";
+"Light with Increase Contrast on" = "Světlý se zapnutou volbou Zvýšit kontrast";
 "Dark mode default" = "Výchozí tmavý režim";
-"Dark with Increase Contrast on" = "Tmavý se zapnutým zvýšeným kontrastem";
+"Dark with Increase Contrast on" = "Tmavý se zapnutou volbou Zvýšit kontrast";
 
 /* Color vision deficiency subtitles */
 "Normal vision" = "Normální barevné vidění";
-"Protan, about 1% of men" = "Protan, asi 1 % mužů";
-"Deutan, about 1% of men" = "Deutan, asi 1 % mužů";
-"Tritan, rare" = "Tritan, vzácný";
+"Protan, about 1% of men" = "Slepota na červenou, asi 1 % mužů";
+"Deutan, about 1% of men" = "Slepota na zelenou, asi 1 % mužů";
+"Tritan, rare" = "Slepota na modrou, vzácná";
 "Monochromacy" = "Monochromazie";
 
 /* Safe palettes */
@@ -100,10 +100,10 @@
 "Finds color pairs that become too similar to tell apart under simulation." = "Najde dvojice barev, které se při simulaci stanou tak podobnými, že je nelze odlišit.";
 "Recommended safe palettes" = "Doporučené bezpečné palety";
 "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "Pokud se výše objevily záměny, přepněte na ověřenou paletu, jejíž barvy lze odlišit u všech typů vidění.";
-"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Zatím není uložena žádná paleta, proto se zobrazuje ukázková paleta Okabe Ito. Uložte barvy v Generator a zkontrolujte tak vlastní paletu.";
+"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Zatím není uložena žádná paleta, proto se zobrazuje ukázková paleta Okabe Ito. Uložte barvy v části „Vytvořit varianty“ a zkontrolujte tak vlastní paletu.";
 "Color" = "Barva";
 "All color pairs stay distinguishable across every vision type (ΔE ≥ 12)" = "Všechny dvojice barev lze odlišit u všech typů vidění (ΔE ≥ 12)";
-"ΔE %@ under %@" = "ΔE %1$@ při %2$@";
+"ΔE %@ under %@" = "%2$@: ΔE %1$@";
 "Do not rely on color alone. Pair it with icons, patterns, or labels, or switch to a safe palette below." = "Nespoléhejte jen na barvu. Doplňte ji ikonami, vzory nebo popisky, případně přepněte na bezpečnou paletu níže.";
 "Add to palette" = "Přidat do palety";
 "Derive each color into four variants and save to the palette" = "Odvodí z každé barvy čtyři varianty a uloží je do palety";
@@ -112,12 +112,12 @@
 "Paste the colors your app uses (separated by line breaks or commas)" = "Vložte barvy, které vaše aplikace používá (oddělené novými řádky nebo čárkami)";
 "Audit" = "Zkontrolovat";
 "Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds." = "Každou barvu posoudí podle limitů WCAG na světlém (proti bílé) a tmavém (proti černé) pozadí.";
-"Preview: %lld colors" = "Náhled: %lld barev";
-"Preview: %lld colors, %lld unrecognized" = "Náhled: %1$lld barev, %2$lld nerozpoznáno";
-"%lld of %lld colors need a high-contrast variant" = "Vysoce kontrastní variantu potřebuje %1$lld z %2$lld barev";
+"Preview: %lld colors" = "Barvy v náhledu: %lld";
+"Preview: %lld colors, %lld unrecognized" = "Barvy v náhledu: %1$lld, nerozpoznané: %2$lld";
+"%lld of %lld colors need a high-contrast variant" = "Barvy, které potřebují vysoce kontrastní variantu: %1$lld z %2$lld";
 "Use as is" = "Lze použít beze změny";
-"Needs high contrast" = "Chce vysoký kontrast";
-"Decorative only" = "Jen dekorativní";
+"Needs high contrast" = "Nutný vysoký kontrast";
+"Decorative only" = "Jen pro dekoraci";
 "Meets 4.5:1 for text" = "Splňuje 4,5:1 pro text";
 "Passes 3:1 for UI; text or High Contrast needs a variant" = "Pro prvky rozhraní vyhovuje (3:1); pro text nebo vysoký kontrast je potřeba varianta";
 "Below 3:1; do not use for text, icons, or status" = "Pod 3:1; nepoužívejte pro text, ikony ani stavy";
@@ -186,7 +186,7 @@
 "Mode" = "Režim";
 "Your color" = "Vaše barva";
 "Take it to your code" = "Přeneste ji do kódu";
-"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Zkopírujte kód a vložte ho do svého projektu v Xcode. Každý režim se přepne sám.";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Zkopírujte kód a vložte ho do svého projektu v Xcode. Barva se každému režimu přizpůsobí sama.";
 "Copy code" = "Kopírovat kód";
 "Skip" = "Přeskočit";
 "Next" = "Další";
@@ -213,26 +213,26 @@
 
 /* Roadmap (Settings ▸ Coming Features) — source: TetraTintRoadmap.swift */
 "Close" = "Zavřít";
-"Better VoiceOver support" = "Lepší podpora VoiceOver";
+"Better VoiceOver support" = "Lepší podpora VoiceOveru";
 "VoiceOver reads every color, button, and value in a sensible order." = "VoiceOver přečte každou barvu, tlačítko i hodnotu ve smysluplném pořadí.";
 "Easier-to-see interface" = "Lépe čitelné rozhraní";
-"Labels and controls stay crisp with Increase Contrast turned on." = "Popisky a ovládací prvky zůstanou ostré i se zapnutým zvýšeným kontrastem.";
+"Labels and controls stay crisp with Increase Contrast turned on." = "Popisky a ovládací prvky zůstanou ostré i se zapnutou volbou Zvýšit kontrast.";
 "Reduced motion" = "Omezený pohyb";
-"With Reduce Motion on, effects like colors flying into your palette get calmer." = "Při zapnutém omezení pohybu budou efekty, třeba barvy letící do palety, klidnější.";
+"With Reduce Motion on, effects like colors flying into your palette get calmer." = "Se zapnutou volbou Omezit pohyb jsou efekty, třeba barvy letící do palety, klidnější.";
 "More languages" = "Další jazyky";
-"Use TetraTint in more languages, not just English and Korean." = "Používejte TetraTint ve více jazycích, nejen v angličtině a korejštině.";
+"Use TetraTint in more languages, not just English and Korean." = "TetraTint budete moct používat ve více jazycích, nejen v angličtině a korejštině.";
 "What’s new" = "Co je nového";
 "After an update, see what’s new the first time you open the app." = "Po aktualizaci uvidíte při prvním otevření aplikace, co je nového.";
 "Replies to your feedback" = "Odpovědi na vaši zpětnou vazbu";
 "Read our replies to your feedback right in the app." = "Odpovědi na vaši zpětnou vazbu si přečtete přímo v aplikaci.";
 "Desktop widgets" = "Widgety na ploše";
-"See your palette right on the desktop without opening the app." = "Podívejte se na svou paletu přímo na ploše, aniž byste otevírali aplikaci.";
+"See your palette right on the desktop without opening the app." = "Svou paletu uvidíte přímo na ploše, aniž byste otevírali aplikaci.";
 "Palettes on all your Macs" = "Palety na všech vašich Macích";
-"Pick up the same palette on your other Macs with iCloud." = "Navažte na stejné paletě na dalších Macích díky iCloudu.";
+"Pick up the same palette on your other Macs with iCloud." = "Díky iCloudu budete na dalších Macích pokračovat se stejnou paletou.";
 "Back up and restore palettes" = "Záloha a obnovení palet";
-"Save your palette to a file and load it back anytime." = "Uložte paletu do souboru a kdykoli ji znovu načtěte.";
+"Save your palette to a file and load it back anytime." = "Paletu uložíte do souboru a kdykoli ji znovu načtete.";
 "Clear the whole palette" = "Vymazat celou paletu";
-"Remove every saved color at once when you want a fresh start." = "Smažte všechny uložené barvy najednou, když chcete začít znovu.";
+"Remove every saved color at once when you want a fresh start." = "Až budete chtít začít znovu, smažete všechny uložené barvy najednou.";
 "Just Ask Siri" = "Stačí říct Siri";
 "Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "Siri spustí kapátko nebo otevře obrazovku, kterou potřebujete, i když neřeknete název aplikace.";
 
@@ -248,10 +248,10 @@
 /* 요금제: 무료 · Plus · Pro (PaywallView · SettingsView · PurchaseManager) */
 "Free" = "Zdarma";
 "TetraTint Plus and Pro" = "TetraTint Plus a Pro";
-"Audit your whole palette and send it straight to Xcode. Go yearly or lifetime." = "Zkontrolujte celou paletu a pošlete ji rovnou do Xcode. Zvolte roční plán nebo doživotní.";
-"Make one color in four modes and check its contrast." = "Udělejte z jedné barvy čtyři režimy a zkontrolujte kontrast.";
+"Audit your whole palette and send it straight to Xcode. Go yearly or lifetime." = "Zkontrolujte celou paletu a pošlete ji rovnou do Xcode. Zvolte roční plán, nebo nákup navždy.";
+"Make one color in four modes and check its contrast." = "Vytvořte jednu barvu ve čtyřech režimech a zkontrolujte její kontrast.";
 "Check your whole palette in one go." = "Zkontrolujte celou paletu najednou.";
-"Send files straight to Xcode, and start from Shortcuts." = "Soubory rovnou do Xcode a start ze Zkratek.";
+"Send files straight to Xcode, and start from Shortcuts." = "Posílejte soubory rovnou do Xcode a začínejte ze Zkratek.";
 "Recommended" = "Doporučeno";
 "Current plan" = "Aktuální plán";
 "Included in %@" = "Součást %@";
@@ -260,12 +260,12 @@
 "%@ / week" = "%@ / týden";
 "Monthly" = "Měsíčně";
 "%@ / month" = "%@ / měsíc";
-"You own Plus Lifetime, so you pay only the difference." = "Plus doživotně už máte, takže platíte jen rozdíl.";
+"You own Plus Lifetime, so you pay only the difference." = "Plus už máte navždy, takže platíte jen rozdíl.";
 "Pay %@" = "Zaplatit %@";
 "Loading plans…" = "Načítání plánů…";
 "Couldn't load plans. Check your internet connection and try again." = "Plány se nepodařilo načíst. Zkontrolujte připojení k internetu a zkuste to znovu.";
 "Try Again" = "Zkusit znovu";
-"Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends, and are charged to your Apple Account. New subscribers get the first year of a yearly plan at a discount once; after that it renews at the regular price. Manage or cancel anytime in your App Store account settings. Lifetime is a one-time payment and never renews." = "Předplatné se automaticky obnovuje za stejnou cenu, pokud ho nezrušíte nejpozději 24 hodin před koncem období, a účtuje se na váš Apple účet. Noví předplatitelé dostanou jednou slevu na první rok ročního plánu; poté se obnovuje za běžnou cenu. Spravovat nebo zrušit ho můžete kdykoli v nastavení účtu App Store. Doživotní nákup je jednorázová platba a nikdy se neobnovuje.";
+"Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends, and are charged to your Apple Account. New subscribers get the first year of a yearly plan at a discount once; after that it renews at the regular price. Manage or cancel anytime in your App Store account settings. Lifetime is a one-time payment and never renews." = "Předplatné se automaticky obnovuje za stejnou cenu, pokud ho nezrušíte nejpozději 24 hodin před koncem období, a účtuje se na váš účet Apple. Noví předplatitelé dostanou jednou slevu na první rok ročního plánu; poté se obnovuje za běžnou cenu. Spravovat nebo zrušit ho můžete kdykoli v nastavení účtu App Store. Nákup navždy je jednorázová platba a nikdy se neobnovuje.";
 "Terms of Use" = "Podmínky použití";
 "Privacy Policy" = "Zásady ochrany soukromí";
 "Restore Purchases" = "Obnovit nákupy";
@@ -287,7 +287,7 @@
 "Dynamic Type code" = "Kód pro Dynamic Type";
 "Shortcuts and Spotlight" = "Zkratky a Spotlight";
 "Free palettes hold up to %lld colors" = "Bezplatná paleta pojme až %lld barev";
-"No purchases were found for this Apple Account." = "Pro tento Apple účet se nenašly žádné nákupy.";
+"No purchases were found for this Apple Account." = "Pro tento účet Apple se nenašly žádné nákupy.";
 "Your plan" = "Váš plán";
 "You were here before plans existed, so Pro is yours to keep." = "Byli jste tu dřív, než vznikly plány, takže vám Pro zůstává.";
 "See Plans" = "Zobrazit plány";
@@ -320,7 +320,7 @@
 "%@:1 — passes AA for body text." = "%@:1 — vyhovuje AA pro běžný text.";
 "%@:1 — passes AA for large text only." = "%@:1 — vyhovuje AA jen pro velký text.";
 "%@:1 — not enough contrast for text." = "%@:1 — na text je kontrast příliš nízký.";
-"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Zkratky jsou součástí TetraTint Pro. Otevřete TetraTint a podívejte se na tarify.";
+"Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Zkratky jsou součástí TetraTint Pro. Otevřete TetraTint a podívejte se na plány.";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "„%@“ není hex barva. Zkuste třeba #1A73E8.";
 "Send a Gift" = "Poslat dárek";
 

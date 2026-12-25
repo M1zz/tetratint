@@ -31,6 +31,9 @@
 "Light" = "浅色";
 "Pale" = "淡色";
 
+/* Color name: %1$@ = qualifier (Dark), %2$@ = hue (Blue) */
+"%@ %@" = "%1$@%2$@";
+
 /* Navigation & view titles */
 "Color" = "颜色";
 "Variants" = "变体";
@@ -63,7 +66,7 @@
 "Normal vision" = "正常色觉";
 "Protan, about 1% of men" = "红色盲，约占男性的 1%";
 "Deutan, about 1% of men" = "绿色盲，约占男性的 1%";
-"Tritan, rare" = "蓝色盲，较为罕见";
+"Tritan, rare" = "蓝色盲，罕见";
 "Monochromacy" = "全色盲（灰度）";
 
 /* Safe palettes */
@@ -85,7 +88,7 @@
 
 /* Variant card */
 "%@:1 vs background" = "与背景的对比度 %@:1";
-"AA text" = "AA 文本";
+"AA text" = "AA 文字";
 "Low" = "偏低";
 "Button" = "按钮";
 "Tint label" = "着色标签";
@@ -96,17 +99,17 @@
 /* Color vision screen */
 "Color vision simulation" = "色觉模拟";
 "This shows how your colors look to people with color vision deficiency. It is the current state, not a suggestion to change them." = "这里展示的是色觉缺陷用户眼中你所用颜色的样子，仅反映当前状态，并不是要求你修改颜色。";
-"Conflict warnings" = "难以区分的警告";
+"Conflict warnings" = "易混淆颜色警告";
 "Finds color pairs that become too similar to tell apart under simulation." = "找出在模拟下因过于相近而难以区分的颜色组合。";
 "Recommended safe palettes" = "色盲友好调色板";
 "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "如果上方存在冲突，建议换用经过验证、在所有色觉类型下都容易区分的调色板。";
-"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "尚未存入调色板，因此显示 Okabe Ito 示例调色板。在“Generator”中存入颜色后，即可检查你自己的调色板。";
+"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "尚未存入调色板，因此显示 Okabe Ito 示例调色板。在“变体”中存入颜色后，即可检查你自己的调色板。";
 "Color" = "颜色";
 "All color pairs stay distinguishable across every vision type (ΔE ≥ 12)" = "所有颜色组合在各种色觉类型下均可区分（ΔE ≥ 12）";
 "ΔE %@ under %@" = "%2$@下的 ΔE 为 %1$@";
 "Do not rely on color alone. Pair it with icons, patterns, or labels, or switch to a safe palette below." = "不要只靠颜色来表达状态，请搭配图标、图案或标签，或换用下方的安全调色板。";
 "Add to palette" = "添加到调色板";
-"Derive each color into four variants and save to the palette" = "将每种颜色衍生为四种变体并存入调色板";
+"Derive each color into four variants and save to the palette" = "为每种颜色生成四种变体并存入调色板";
 
 /* Contrast audit */
 "Paste the colors your app uses (separated by line breaks or commas)" = "粘贴 App 中使用的颜色（用换行或逗号分隔）";
@@ -118,9 +121,9 @@
 "Use as is" = "可直接使用";
 "Needs high contrast" = "需要高对比度变体";
 "Decorative only" = "仅限装饰用途";
-"Meets 4.5:1 for text" = "文本对比度达到 4.5:1";
-"Passes 3:1 for UI; text or High Contrast needs a variant" = "UI 元素达到 3:1；文本或高对比度模式需要另设变体";
-"Below 3:1; do not use for text, icons, or status" = "低于 3:1，请勿用于文本、图标或状态提示";
+"Meets 4.5:1 for text" = "文字对比度达到 4.5:1";
+"Passes 3:1 for UI; text or High Contrast needs a variant" = "UI 元素达到 3:1；文字或高对比度模式需要另设变体";
+"Below 3:1; do not use for text, icons, or status" = "低于 3:1，请勿用于文字、图标或状态提示";
 "Derive four variants" = "生成四种变体";
 "Derive four variants including high contrast and save to the palette" = "生成含高对比度在内的四种变体并存入调色板";
 
@@ -135,7 +138,7 @@
 "Large is the default. In accessibility sizes (AX1 to AX5), Body grows to %@pt, over three times the default, so avoid fixed heights, fixed padding, and lineLimit(1)." = "默认类别为 Large。在辅助功能字号（AX1 至 AX5）下，Body 会增大到 %@pt，超过默认值的三倍，因此请避免使用固定高度、固定内边距和 lineLimit(1)。";
 
 /* System colors */
-"Tint colors" = "着色颜色";
+"Tint colors" = "彩色系";
 "Gray colors" = "灰色系";
 "Reference values from Apple's Human Interface Guidelines. Actual values may change between OS releases, so always use the UIColor or Color API in shipping code rather than hard-coding." = "数值参考自 Apple《人机界面指南》。实际数值可能随系统版本变化，正式发布的代码中请使用 UIColor 或 Color API，不要硬编码。";
 "Click to copy %@" = "点按拷贝 %@";
@@ -151,7 +154,7 @@
 "Export .xcassets" = "导出 .xcassets";
 "Export every saved color as one asset catalog" = "将所有已存颜色导出为一个资源目录";
 "No saved colors" = "暂无已存颜色";
-"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "在 Generator 中生成颜色并存到这里，然后将整套品牌调色板导出为一个 .xcassets 目录。";
+"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "在“变体”中生成颜色并存到这里，然后将整套品牌调色板导出为一个 .xcassets 目录。";
 "Each color is saved as four variants" = "每种颜色会存为四种变体";
 "Export %@.colorset" = "导出 %@.colorset";
 "Delete" = "删除";
@@ -217,7 +220,7 @@
 "VoiceOver reads every color, button, and value in a sensible order." = "旁白会按合理的顺序朗读每种颜色、按钮和数值。";
 "Easier-to-see interface" = "更清晰易读的界面";
 "Labels and controls stay crisp with Increase Contrast turned on." = "开启“增强对比度”后，文字和控件依然清晰醒目。";
-"Reduced motion" = "减少动态效果";
+"Reduced motion" = "减弱动态效果";
 "With Reduce Motion on, effects like colors flying into your palette get calmer." = "开启“减弱动态效果”后，颜色飞入调色板之类的动画会更加柔和。";
 "More languages" = "更多语言";
 "Use TetraTint in more languages, not just English and Korean." = "除英语和韩语外，支持用更多语言使用 TetraTint。";
@@ -234,7 +237,7 @@
 "Clear the whole palette" = "一键清空调色板";
 "Remove every saved color at once when you want a fresh start." = "想重新开始时，可一次性删除所有已存颜色。";
 "Just Ask Siri" = "直接对 Siri 说";
-"Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "不用说出应用名称，Siri 也能启动吸管或立即打开你需要的页面。";
+"Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "不用说出 App 名称，Siri 也能启动吸管或立即打开你需要的页面。";
 
 /* Tip ask card: how many times colors were saved or exported */
 "You've saved or exported colors %lld times with TetraTint" = "你已用 TetraTint 保存或导出颜色 %lld 次";
@@ -330,14 +333,14 @@
 "Contrast between any two colors" = "任意两种颜色的对比度";
 "Menu bar eyedropper" = "菜单栏吸管";
 "Use closest passing color: %@" = "使用最接近的达标颜色：%@";
-"Save report" = "存储报告";
+"Save report" = "保存报告";
 "Contrast report" = "对比度报告";
 "Import Xcode colors" = "导入 Xcode 颜色";
 "No colors found. Choose an .xcassets or .colorset folder." = "未找到颜色。请选择 .xcassets 或 .colorset 文件夹。";
 "Use palette colors" = "使用调色板中的颜色";
 
 /* Older eyes */
-"Aging eyes" = "老年人的眼睛";
+"Aging eyes" = "老年视觉";
 "Yellowed lens, around age 75" = "晶状体变黄，约 75 岁";
 "Aging eyes simulation" = "老年视觉模拟";
 "Easy for older eyes too (7:1)" = "老年人也能轻松阅读 (7:1)";

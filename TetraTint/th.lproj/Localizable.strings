@@ -31,6 +31,9 @@
 "Light" = "อ่อน";
 "Pale" = "จาง";
 
+/* Color name: %1$@ = qualifier (Dark), %2$@ = hue (Blue) */
+"%@ %@" = "%2$@%1$@";
+
 /* Navigation & view titles */
 "Color" = "สี";
 "Variants" = "เวอร์ชันสี";
@@ -55,9 +58,9 @@
 "Light HC" = "สว่าง คอนทราสต์สูง";
 "Dark HC" = "มืด คอนทราสต์สูง";
 "Light mode default (Any Appearance)" = "ค่าเริ่มต้นของโหมดสว่าง (Any Appearance)";
-"Light with Increase Contrast on" = "โหมดสว่างเมื่อเปิดเพิ่มคอนทราสต์";
+"Light with Increase Contrast on" = "โหมดสว่างเมื่อเปิด “เพิ่มความต่างระดับสี”";
 "Dark mode default" = "ค่าเริ่มต้นของโหมดมืด";
-"Dark with Increase Contrast on" = "โหมดมืดเมื่อเปิดเพิ่มคอนทราสต์";
+"Dark with Increase Contrast on" = "โหมดมืดเมื่อเปิด “เพิ่มความต่างระดับสี”";
 
 /* Color vision deficiency subtitles */
 "Normal vision" = "การมองเห็นสีปกติ";
@@ -69,7 +72,7 @@
 /* Safe palettes */
 "Scientific visualization standard, 8 colors" = "มาตรฐานการแสดงผลข้อมูลทางวิทยาศาสตร์ 8 สี";
 "IBM accessibility palette, 5 colors" = "จานสีเพื่อการเข้าถึงของ IBM 5 สี";
-"Qualitative data visualization, 7 colors" = "สำหรับข้อมูลเชิงคุณภาพ 7 สี";
+"Qualitative data visualization, 7 colors" = "การแสดงผลข้อมูลเชิงคุณภาพ 7 สี";
 
 /* Generator */
 "Light mode base color" = "สีตั้งต้นของโหมดสว่าง";
@@ -100,10 +103,10 @@
 "Finds color pairs that become too similar to tell apart under simulation." = "หาคู่สีที่เมื่อจำลองแล้วดูคล้ายกันจนแยกไม่ออก";
 "Recommended safe palettes" = "จานสีที่ปลอดภัยสำหรับผู้ตาบอดสี";
 "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "ถ้าด้านบนพบสีที่แยกยาก ให้เปลี่ยนไปใช้จานสีที่ผ่านการตรวจสอบแล้วว่าแยกออกได้ในทุกประเภทการมองเห็น";
-"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "ยังไม่มีจานสีที่บันทึกไว้ จึงแสดงจานสีตัวอย่าง Okabe Ito บันทึกสีใน Generator เพื่อตรวจจานสีของคุณเอง";
+"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "ยังไม่มีจานสีที่บันทึกไว้ จึงแสดงจานสีตัวอย่าง Okabe Ito บันทึกสีใน “สร้างเวอร์ชันสี” เพื่อตรวจจานสีของคุณเอง";
 "Color" = "สี";
 "All color pairs stay distinguishable across every vision type (ΔE ≥ 12)" = "ทุกคู่สีแยกออกได้ในทุกประเภทการมองเห็น (ΔE ≥ 12)";
-"ΔE %@ under %@" = "ΔE %1$@ ใน%2$@";
+"ΔE %@ under %@" = "ΔE %1$@ (%2$@)";
 "Do not rely on color alone. Pair it with icons, patterns, or labels, or switch to a safe palette below." = "อย่าใช้สีเพียงอย่างเดียวในการสื่อความหมาย ควรใช้ไอคอน ลวดลาย หรือป้ายกำกับร่วมด้วย หรือเปลี่ยนไปใช้จานสีที่ปลอดภัยด้านล่าง";
 "Add to palette" = "เพิ่มลงจานสี";
 "Derive each color into four variants and save to the palette" = "สร้างแต่ละสีเป็น 4 เวอร์ชันแล้วบันทึกลงจานสี";
@@ -215,26 +218,26 @@
 "Close" = "ปิด";
 "Better VoiceOver support" = "รองรับ VoiceOver ดียิ่งขึ้น";
 "VoiceOver reads every color, button, and value in a sensible order." = "VoiceOver อ่านทุกสี ทุกปุ่ม และทุกค่าตามลำดับที่เข้าใจง่าย";
-"Easier-to-see interface" = "หน้าตาที่มองเห็นง่ายขึ้น";
-"Labels and controls stay crisp with Increase Contrast turned on." = "ข้อความและปุ่มยังคมชัดเมื่อเปิดเพิ่มคอนทราสต์";
+"Easier-to-see interface" = "หน้าจอที่มองเห็นง่ายขึ้น";
+"Labels and controls stay crisp with Increase Contrast turned on." = "ข้อความและปุ่มจะยังคมชัดเมื่อเปิด “เพิ่มความต่างระดับสี”";
 "Reduced motion" = "ลดการเคลื่อนไหว";
 "With Reduce Motion on, effects like colors flying into your palette get calmer." = "เมื่อเปิดลดการเคลื่อนไหว เอฟเฟกต์อย่างสีที่พุ่งเข้าจานสีจะนุ่มนวลลง";
 "More languages" = "ภาษาเพิ่มเติม";
-"Use TetraTint in more languages, not just English and Korean." = "ใช้ TetraTint ได้ในหลายภาษามากขึ้น ไม่ใช่แค่อังกฤษและเกาหลี";
+"Use TetraTint in more languages, not just English and Korean." = "จะใช้ TetraTint ได้ในหลายภาษามากขึ้น ไม่ใช่แค่อังกฤษและเกาหลี";
 "What’s new" = "มีอะไรใหม่";
 "After an update, see what’s new the first time you open the app." = "หลังอัปเดต จะเห็นสิ่งใหม่ๆ ตอนเปิดแอปครั้งแรก";
 "Replies to your feedback" = "คำตอบสำหรับความเห็นของคุณ";
-"Read our replies to your feedback right in the app." = "อ่านคำตอบสำหรับความเห็นที่คุณส่งมาได้ในแอปเลย";
+"Read our replies to your feedback right in the app." = "จะอ่านคำตอบสำหรับความเห็นที่คุณส่งมาได้ในแอปเลย";
 "Desktop widgets" = "วิดเจ็ตบนเดสก์ท็อป";
-"See your palette right on the desktop without opening the app." = "ดูจานสีของคุณบนเดสก์ท็อปได้เลยโดยไม่ต้องเปิดแอป";
-"Palettes on all your Macs" = "จานสีเดียวกันบนทุกเครื่อง Mac";
-"Pick up the same palette on your other Macs with iCloud." = "ใช้จานสีเดิมต่อบน Mac เครื่องอื่นผ่าน iCloud";
+"See your palette right on the desktop without opening the app." = "จะดูจานสีของคุณบนเดสก์ท็อปได้เลยโดยไม่ต้องเปิดแอป";
+"Palettes on all your Macs" = "จานสีเดียวกันบน Mac ทุกเครื่อง";
+"Pick up the same palette on your other Macs with iCloud." = "จะใช้จานสีเดิมต่อบน Mac เครื่องอื่นได้ผ่าน iCloud";
 "Back up and restore palettes" = "สำรองและกู้คืนจานสี";
-"Save your palette to a file and load it back anytime." = "บันทึกจานสีเป็นไฟล์แล้วโหลดกลับมาได้ทุกเมื่อ";
+"Save your palette to a file and load it back anytime." = "จะบันทึกจานสีเป็นไฟล์แล้วโหลดกลับมาได้ทุกเมื่อ";
 "Clear the whole palette" = "ล้างจานสีทั้งหมด";
-"Remove every saved color at once when you want a fresh start." = "ลบสีที่บันทึกไว้ทั้งหมดในครั้งเดียว เมื่ออยากเริ่มใหม่";
+"Remove every saved color at once when you want a fresh start." = "จะลบสีที่บันทึกไว้ทั้งหมดได้ในครั้งเดียว เมื่ออยากเริ่มใหม่";
 "Just Ask Siri" = "แค่บอก Siri";
-"Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "Siri จะเปิดที่ดูดสีหรือหน้าจอที่คุณต้องการให้ทันที แม้ไม่ได้พูดชื่อแอป";
+"Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "Siri จะเปิดหลอดดูดสีหรือหน้าจอที่คุณต้องการให้ทันที แม้ไม่ได้พูดชื่อแอป";
 
 /* Tip ask card: how many times colors were saved or exported */
 "You've saved or exported colors %lld times with TetraTint" = "คุณบันทึกหรือส่งออกสีด้วย TetraTint มาแล้ว %lld ครั้ง";
@@ -243,7 +246,7 @@
 "%lld new colors" = "สีใหม่ %lld สี";
 
 /* 손쉬운 사용: 스포이트 버튼의 음성 명령 이름 */
-"Eyedropper" = "ที่ดูดสี";
+"Eyedropper" = "หลอดดูดสี";
 
 /* 요금제: 무료 · Plus · Pro (PaywallView · SettingsView · PurchaseManager) */
 "Free" = "ฟรี";

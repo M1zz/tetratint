@@ -2,7 +2,7 @@
 "Color vision preview" = "Farbsehen-Vorschau";
 "Preview the whole app as someone with color vision deficiency sees it" = "Die ganze App so ansehen, wie Menschen mit Farbfehlsichtigkeit sie sehen";
 "simulated colors, not the real ones" = "Simulierte Farben, nicht die echten";
-"Exit" = "Beenden";
+"Exit" = "Ausschalten";
 "Normal" = "Normal";
 "Protanopia" = "Protanopie";
 "Deuteranopia" = "Deuteranopie";
@@ -100,7 +100,7 @@
 "Finds color pairs that become too similar to tell apart under simulation." = "Findet Farbpaare, die in der Simulation zu ähnlich werden und sich nicht mehr unterscheiden lassen.";
 "Recommended safe palettes" = "Empfohlene sichere Paletten";
 "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "Falls oben Konflikte aufgetreten sind, wechsle zu einer geprüften Palette, die bei jeder Art des Farbsehens unterscheidbar bleibt.";
-"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Noch keine Palette gesichert, daher siehst du die Okabe-Ito-Demopalette. Sichere Farben im Generator, um deine eigene Palette zu prüfen.";
+"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Noch keine Palette gesichert, daher siehst du die Okabe-Ito-Demopalette. Sichere Farben unter „Varianten erzeugen“, um deine eigene Palette zu prüfen.";
 "Color" = "Farbe";
 "All color pairs stay distinguishable across every vision type (ΔE ≥ 12)" = "Alle Farbpaare bleiben bei jeder Art des Farbsehens unterscheidbar (ΔE ≥ 12)";
 "ΔE %@ under %@" = "ΔE %1$@ bei %2$@";
@@ -112,9 +112,9 @@
 "Paste the colors your app uses (separated by line breaks or commas)" = "Farben einfügen, die deine App verwendet (getrennt durch Zeilenumbrüche oder Kommas)";
 "Audit" = "Prüfen";
 "Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds." = "Prüft jede Farbe anhand der WCAG-Grenzwerte auf hellem (gegen Weiß) und dunklem Hintergrund (gegen Schwarz).";
-"Preview: %lld colors" = "Vorschau: %lld Farben";
-"Preview: %lld colors, %lld unrecognized" = "Vorschau: %lld Farben, %lld nicht erkannt";
-"%lld of %lld colors need a high-contrast variant" = "%lld von %lld Farben brauchen eine Variante mit hohem Kontrast";
+"Preview: %lld colors" = "Farben in der Vorschau: %lld";
+"Preview: %lld colors, %lld unrecognized" = "Farben in der Vorschau: %lld, nicht erkannt: %lld";
+"%lld of %lld colors need a high-contrast variant" = "Variante mit hohem Kontrast nötig: %lld von %lld Farben";
 "Use as is" = "Unverändert nutzbar";
 "Needs high contrast" = "Hoher Kontrast nötig";
 "Decorative only" = "Nur zur Dekoration";
@@ -151,7 +151,7 @@
 "Export .xcassets" = ".xcassets exportieren";
 "Export every saved color as one asset catalog" = "Alle gesicherten Farben als einen Asset-Katalog exportieren";
 "No saved colors" = "Keine gesicherten Farben";
-"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "Erzeuge im Generator eine Farbe und sichere sie hier. Danach exportierst du deine gesamte Markenpalette als einen .xcassets-Katalog.";
+"Generate a color and save it here, then export your whole brand palette as one .xcassets catalog." = "Erzeuge unter „Varianten erzeugen“ eine Farbe und sichere sie hier. Danach exportierst du deine gesamte Markenpalette als einen .xcassets-Katalog.";
 "Each color is saved as four variants" = "Jede Farbe wird in vier Varianten gesichert";
 "Export %@.colorset" = "%@.colorset exportieren";
 "Delete" = "Löschen";
@@ -186,7 +186,7 @@
 "Mode" = "Modus";
 "Your color" = "Deine Farbe";
 "Take it to your code" = "Ab in deinen Code";
-"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Kopiere den Code und füge ihn in dein Xcode-Projekt ein. Jeder Modus wechselt von selbst.";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Kopiere den Code und füge ihn in dein Xcode-Projekt ein. Die Farbe passt sich jedem Modus von selbst an.";
 "Copy code" = "Code kopieren";
 "Skip" = "Überspringen";
 "Next" = "Weiter";
@@ -220,19 +220,19 @@
 "Reduced motion" = "Weniger Bewegung";
 "With Reduce Motion on, effects like colors flying into your palette get calmer." = "Mit aktivierter Option „Bewegung reduzieren“ werden Effekte wie Farben, die in deine Palette fliegen, ruhiger.";
 "More languages" = "Mehr Sprachen";
-"Use TetraTint in more languages, not just English and Korean." = "Nutze TetraTint in mehr Sprachen, nicht nur auf Englisch und Koreanisch.";
+"Use TetraTint in more languages, not just English and Korean." = "Künftig kannst du TetraTint in mehr Sprachen nutzen, nicht nur auf Englisch und Koreanisch.";
 "What’s new" = "Neuigkeiten";
 "After an update, see what’s new the first time you open the app." = "Nach einem Update erfährst du beim ersten Öffnen, was neu ist.";
 "Replies to your feedback" = "Antworten auf dein Feedback";
-"Read our replies to your feedback right in the app." = "Lies unsere Antworten auf dein Feedback direkt in der App.";
+"Read our replies to your feedback right in the app." = "Unsere Antworten auf dein Feedback liest du künftig direkt in der App.";
 "Desktop widgets" = "Schreibtisch-Widgets";
-"See your palette right on the desktop without opening the app." = "Sieh deine Palette direkt auf dem Schreibtisch, ohne die App zu öffnen.";
+"See your palette right on the desktop without opening the app." = "Deine Palette siehst du künftig direkt auf dem Schreibtisch, ohne die App zu öffnen.";
 "Palettes on all your Macs" = "Paletten auf all deinen Macs";
-"Pick up the same palette on your other Macs with iCloud." = "Mach mit iCloud auf deinen anderen Macs mit derselben Palette weiter.";
+"Pick up the same palette on your other Macs with iCloud." = "Mit iCloud arbeitest du künftig auf deinen anderen Macs mit derselben Palette weiter.";
 "Back up and restore palettes" = "Paletten sichern und wiederherstellen";
-"Save your palette to a file and load it back anytime." = "Speichere deine Palette in einer Datei und lade sie jederzeit wieder.";
+"Save your palette to a file and load it back anytime." = "Deine Palette sicherst du künftig in einer Datei und lädst sie jederzeit wieder.";
 "Clear the whole palette" = "Ganze Palette leeren";
-"Remove every saved color at once when you want a fresh start." = "Entferne alle gesicherten Farben auf einmal, wenn du neu anfangen willst.";
+"Remove every saved color at once when you want a fresh start." = "Wenn du neu anfangen willst, entfernst du künftig alle gesicherten Farben auf einmal.";
 "Just Ask Siri" = "Einfach Siri fragen";
 "Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "Siri startet die Pipette oder öffnet den Bereich, den du brauchst, auch wenn du den App-Namen nicht sagst.";
 
@@ -240,7 +240,7 @@
 "You've saved or exported colors %lld times with TetraTint" = "Mit TetraTint schon %lld-mal Farben gesichert oder exportiert";
 
 /* 손쉬운 사용: 사이드바 팔레트 배지(VoiceOver) */
-"%lld new colors" = "%lld neue Farben";
+"%lld new colors" = "Neue Farben: %lld";
 
 /* 손쉬운 사용: 스포이트 버튼의 음성 명령 이름 */
 "Eyedropper" = "Pipette";
@@ -249,9 +249,9 @@
 "Free" = "Gratis";
 "TetraTint Plus and Pro" = "TetraTint Plus und Pro";
 "Audit your whole palette and send it straight to Xcode. Go yearly or lifetime." = "Prüfe deine ganze Palette und schick sie direkt an Xcode. Jährlich oder einmalig.";
-"Make one color in four modes and check its contrast." = "Mach aus einer Farbe vier Modi und prüfe ihren Kontrast.";
+"Make one color in four modes and check its contrast." = "Erstelle eine Farbe in vier Modi und prüfe ihren Kontrast.";
 "Check your whole palette in one go." = "Prüfe deine ganze Palette auf einmal.";
-"Send files straight to Xcode, and start from Shortcuts." = "Dateien direkt in Xcode, und Start per Kurzbefehl.";
+"Send files straight to Xcode, and start from Shortcuts." = "Dateien direkt an Xcode schicken und per Kurzbefehl loslegen.";
 "Recommended" = "Empfohlen";
 "Current plan" = "Aktueller Plan";
 "Included in %@" = "In %@ enthalten";
@@ -260,12 +260,12 @@
 "%@ / week" = "%@ / Woche";
 "Monthly" = "Monatlich";
 "%@ / month" = "%@ / Monat";
-"You own Plus Lifetime, so you pay only the difference." = "Du hast Plus auf Lebenszeit, daher zahlst du nur die Differenz.";
+"You own Plus Lifetime, so you pay only the difference." = "Plus gehört dir schon dauerhaft, daher zahlst du nur die Differenz.";
 "Pay %@" = "%@ bezahlen";
 "Loading plans…" = "Pläne werden geladen …";
 "Couldn't load plans. Check your internet connection and try again." = "Pläne konnten nicht geladen werden. Prüfe deine Internetverbindung und versuche es erneut.";
 "Try Again" = "Erneut versuchen";
-"Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends, and are charged to your Apple Account. New subscribers get the first year of a yearly plan at a discount once; after that it renews at the regular price. Manage or cancel anytime in your App Store account settings. Lifetime is a one-time payment and never renews." = "Abos verlängern sich automatisch zum selben Preis, wenn sie nicht spätestens 24 Stunden vor Ende des Zeitraums gekündigt werden, und werden über deinen Apple Account abgerechnet. Neue Abonnenten erhalten das erste Jahr eines Jahresabos einmalig vergünstigt, danach verlängert es sich zum regulären Preis. Verwalten oder kündigen kannst du jederzeit in deinen App Store-Accounteinstellungen. Lebenszeit ist eine einmalige Zahlung und verlängert sich nie.";
+"Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends, and are charged to your Apple Account. New subscribers get the first year of a yearly plan at a discount once; after that it renews at the regular price. Manage or cancel anytime in your App Store account settings. Lifetime is a one-time payment and never renews." = "Abos verlängern sich automatisch zum selben Preis, wenn sie nicht spätestens 24 Stunden vor Ende des Zeitraums gekündigt werden, und werden über deinen Apple Account abgerechnet. Wer neu abonniert, erhält das erste Jahr eines Jahresabos einmalig vergünstigt, danach verlängert es sich zum regulären Preis. Verwalten oder kündigen kannst du jederzeit in deinen App Store-Accounteinstellungen. Der Einmalkauf („Lebenslang“) wird nur einmal bezahlt und verlängert sich nie.";
 "Terms of Use" = "Nutzungsbedingungen";
 "Privacy Policy" = "Datenschutzerklärung";
 "Restore Purchases" = "Käufe wiederherstellen";
@@ -281,7 +281,7 @@
 "Not included" = "Nicht enthalten";
 "Unlimited palette" = "Unbegrenzte Palette";
 "Bulk contrast audit and quick fix" = "Kontrast-Sammelprüfung mit Sofortkorrektur";
-"Color-blind safe palettes" = "Farbenblind-sichere Paletten";
+"Color-blind safe palettes" = "Für Farbenblinde sichere Paletten";
 "Save .colorset files" = ".colorset-Dateien sichern";
 "Export the palette as one .xcassets" = "Palette als ein .xcassets exportieren";
 "Dynamic Type code" = "Dynamic Type-Code";
@@ -289,7 +289,7 @@
 "Free palettes hold up to %lld colors" = "Gratis-Paletten fassen bis zu %lld Farben";
 "No purchases were found for this Apple Account." = "Für diesen Apple Account wurden keine Käufe gefunden.";
 "Your plan" = "Dein Plan";
-"You were here before plans existed, so Pro is yours to keep." = "Du warst schon vor den Plänen dabei, deshalb bleibt Pro für dich.";
+"You were here before plans existed, so Pro is yours to keep." = "Du warst schon vor den Plänen dabei, deshalb behältst du Pro.";
 "See Plans" = "Pläne ansehen";
 
 /* Color preview lens, color weakness */
@@ -308,7 +308,7 @@
 
 /* Siri · 단축어: 대비 계산 */
 "Check Contrast" = "Kontrast prüfen";
-"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "Berechnet das WCAG‑Kontrastverhältnis zweier Farben als Hex‑Text wie #1A73E8 und sagt dir, ob Text besteht.";
+"Calculates the WCAG contrast ratio between two colors given as hex text, like #1A73E8, and tells you whether text passes." = "Berechnet das WCAG‑Kontrastverhältnis zweier Farben als Hex‑Text wie #1A73E8 und sagt dir, ob Text die Vorgaben erfüllt.";
 "Text Color" = "Textfarbe";
 "Hex text, like #1A73E8 or 1A73E8" = "Hex‑Text wie #1A73E8 oder 1A73E8";
 "What’s the hex code of the text color?" = "Wie lautet der Hex‑Code der Textfarbe?";
@@ -316,9 +316,9 @@
 "Hex text, like #FFFFFF or FFF" = "Hex‑Text wie #FFFFFF oder FFF";
 "What’s the hex code of the background color?" = "Wie lautet der Hex‑Code der Hintergrundfarbe?";
 "Contrast of ${foreground} on ${background}" = "Kontrast von ${foreground} auf ${background}";
-"%@:1 — passes AAA for all text." = "%@:1 — besteht AAA für jeden Text.";
-"%@:1 — passes AA for body text." = "%@:1 — besteht AA für Fließtext.";
-"%@:1 — passes AA for large text only." = "%@:1 — besteht AA nur für großen Text.";
+"%@:1 — passes AAA for all text." = "%@:1 — erfüllt AAA für jeden Text.";
+"%@:1 — passes AA for body text." = "%@:1 — erfüllt AA für Fließtext.";
+"%@:1 — passes AA for large text only." = "%@:1 — erfüllt AA nur für großen Text.";
 "%@:1 — not enough contrast for text." = "%@:1 — zu wenig Kontrast für Text.";
 "Shortcuts are part of TetraTint Pro. Open TetraTint to see the plans." = "Kurzbefehle gehören zu TetraTint Pro. Öffne TetraTint, um die Pläne zu sehen.";
 "“%@” isn’t a hex color. Try something like #1A73E8." = "„%@“ ist keine Hex‑Farbe. Versuch es z. B. mit #1A73E8.";
@@ -329,7 +329,7 @@
 "Show eyedropper in menu bar" = "Pipette in der Menüleiste anzeigen";
 "Contrast between any two colors" = "Kontrast zwischen zwei beliebigen Farben";
 "Menu bar eyedropper" = "Pipette in der Menüleiste";
-"Use closest passing color: %@" = "Nächste ausreichende Farbe verwenden: %@";
+"Use closest passing color: %@" = "Ähnlichste Farbe mit genug Kontrast verwenden: %@";
 "Save report" = "Bericht sichern";
 "Contrast report" = "Kontrastbericht";
 "Import Xcode colors" = "Xcode-Farben importieren";

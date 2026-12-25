@@ -55,9 +55,9 @@
 "Light HC" = "Licht, hoog contrast";
 "Dark HC" = "Donker, hoog contrast";
 "Light mode default (Any Appearance)" = "Standaard voor lichte modus (Any Appearance)";
-"Light with Increase Contrast on" = "Licht met ‘Contrast verhogen’ aan";
+"Light with Increase Contrast on" = "Licht met ‘Verhoog contrast’ aan";
 "Dark mode default" = "Standaard voor donkere modus";
-"Dark with Increase Contrast on" = "Donker met ‘Contrast verhogen’ aan";
+"Dark with Increase Contrast on" = "Donker met ‘Verhoog contrast’ aan";
 
 /* Color vision deficiency subtitles */
 "Normal vision" = "Normaal kleurenzicht";
@@ -96,7 +96,7 @@
 /* Color vision screen */
 "Color vision simulation" = "Simulatie van kleurenzicht";
 "This shows how your colors look to people with color vision deficiency. It is the current state, not a suggestion to change them." = "Zo zien mensen met kleurenblindheid jouw kleuren. Dit is de huidige situatie en geen advies om iets te veranderen.";
-"Conflict warnings" = "Waarschuwingen voor verwarring";
+"Conflict warnings" = "Waarschuwingen voor kleurverwarring";
 "Finds color pairs that become too similar to tell apart under simulation." = "Zoekt kleurparen die in de simulatie te veel op elkaar lijken om uit elkaar te houden.";
 "Recommended safe palettes" = "Aanbevolen kleurenblindveilige paletten";
 "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "Zijn er hierboven kleuren die door elkaar worden gehaald, kies dan een getest palet dat bij elk type kleurenzicht goed te onderscheiden blijft.";
@@ -112,9 +112,9 @@
 "Paste the colors your app uses (separated by line breaks or commas)" = "Plak de kleuren die je app gebruikt (gescheiden door regeleinden of komma’s)";
 "Audit" = "Controleren";
 "Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds." = "Toetst elke kleur op lichte (t.o.v. wit) en donkere (t.o.v. zwart) achtergronden met de WCAG-drempels.";
-"Preview: %lld colors" = "Voorbeeld: %lld kleuren";
-"Preview: %lld colors, %lld unrecognized" = "Voorbeeld: %1$lld kleuren, waarvan %2$lld niet herkend";
-"%lld of %lld colors need a high-contrast variant" = "%1$lld van de %2$lld kleuren hebben een hoogcontrastvariant nodig";
+"Preview: %lld colors" = "Kleuren in voorbeeld: %lld";
+"Preview: %lld colors, %lld unrecognized" = "Kleuren in voorbeeld: %1$lld, niet herkend: %2$lld";
+"%lld of %lld colors need a high-contrast variant" = "Kleuren die een hoogcontrastvariant nodig hebben: %1$lld van %2$lld";
 "Use as is" = "Kan zo blijven";
 "Needs high contrast" = "Hoogcontrastvariant nodig";
 "Decorative only" = "Alleen voor decoratie";
@@ -186,7 +186,7 @@
 "Mode" = "Modus";
 "Your color" = "Jouw kleur";
 "Take it to your code" = "Neem hem mee naar je code";
-"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Kopieer de code en plak hem in je Xcode-project. Elke modus wisselt vanzelf.";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Kopieer de code en plak hem in je Xcode-project. De kleur past zich vanzelf aan elke modus aan.";
 "Copy code" = "Kopieer code";
 "Skip" = "Sla over";
 "Next" = "Volgende";
@@ -216,9 +216,9 @@
 "Better VoiceOver support" = "Betere ondersteuning voor VoiceOver";
 "VoiceOver reads every color, button, and value in a sensible order." = "VoiceOver leest elke kleur, knop en waarde voor in een logische volgorde.";
 "Easier-to-see interface" = "Beter zichtbare interface";
-"Labels and controls stay crisp with Increase Contrast turned on." = "Labels en bedieningselementen blijven scherp als ‘Contrast verhogen’ aan staat.";
+"Labels and controls stay crisp with Increase Contrast turned on." = "Labels en bedieningselementen blijven scherp als ‘Verhoog contrast’ aan staat.";
 "Reduced motion" = "Minder beweging";
-"With Reduce Motion on, effects like colors flying into your palette get calmer." = "Met ‘Beperk beweging’ aan worden effecten, zoals kleuren die naar je palet vliegen, rustiger.";
+"With Reduce Motion on, effects like colors flying into your palette get calmer." = "Met ‘Verminder beweging’ aan worden effecten, zoals kleuren die naar je palet vliegen, rustiger.";
 "More languages" = "Meer talen";
 "Use TetraTint in more languages, not just English and Korean." = "Gebruik TetraTint in meer talen dan alleen Engels en Koreaans.";
 "What’s new" = "Wat is er nieuw";
@@ -229,18 +229,18 @@
 "See your palette right on the desktop without opening the app." = "Zie je palet direct op het bureaublad, zonder de app te openen.";
 "Palettes on all your Macs" = "Je paletten op al je Macs";
 "Pick up the same palette on your other Macs with iCloud." = "Werk met iCloud op je andere Macs verder met hetzelfde palet.";
-"Back up and restore palettes" = "Paletten back-uppen en terugzetten";
+"Back up and restore palettes" = "Reservekopie van paletten maken en terugzetten";
 "Save your palette to a file and load it back anytime." = "Bewaar je palet in een bestand en laad het wanneer je wilt weer in.";
 "Clear the whole palette" = "Het hele palet wissen";
 "Remove every saved color at once when you want a fresh start." = "Verwijder alle bewaarde kleuren in één keer als je opnieuw wilt beginnen.";
 "Just Ask Siri" = "Vraag het gewoon aan Siri";
-"Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "Siri start de pipet of opent het scherm dat je nodig hebt, ook als je de naam van de app niet noemt.";
+"Siri will start the eyedropper or open the screen you need, even if you don't say the app's name." = "Straks start Siri de pipet of opent het scherm dat je nodig hebt, ook als je de naam van de app niet noemt.";
 
 /* Tip ask card: how many times colors were saved or exported */
 "You've saved or exported colors %lld times with TetraTint" = "Je hebt al %lld keer kleuren bewaard of geëxporteerd met TetraTint";
 
 /* 손쉬운 사용: 사이드바 팔레트 배지(VoiceOver) */
-"%lld new colors" = "%lld nieuwe kleuren";
+"%lld new colors" = "Nieuwe kleuren: %lld";
 
 /* 손쉬운 사용: 스포이트 버튼의 음성 명령 이름 */
 "Eyedropper" = "Pipet";
@@ -248,7 +248,7 @@
 /* 요금제: 무료 · Plus · Pro (PaywallView · SettingsView · PurchaseManager) */
 "Free" = "Gratis";
 "TetraTint Plus and Pro" = "TetraTint Plus en Pro";
-"Audit your whole palette and send it straight to Xcode. Go yearly or lifetime." = "Controleer je hele palet en stuur het meteen naar Xcode. Kies jaarlijks of levenslang.";
+"Audit your whole palette and send it straight to Xcode. Go yearly or lifetime." = "Controleer je hele palet en stuur het meteen naar Xcode. Kies een jaarabonnement of koop het voor altijd.";
 "Make one color in four modes and check its contrast." = "Maak van één kleur vier modi en controleer het contrast.";
 "Check your whole palette in one go." = "Controleer je hele palet in één keer.";
 "Send files straight to Xcode, and start from Shortcuts." = "Zet bestanden direct in Xcode en begin vanuit Opdrachten.";
@@ -260,12 +260,12 @@
 "%@ / week" = "%@ / week";
 "Monthly" = "Per maand";
 "%@ / month" = "%@ / maand";
-"You own Plus Lifetime, so you pay only the difference." = "Je hebt Plus levenslang, dus je betaalt alleen het verschil.";
+"You own Plus Lifetime, so you pay only the difference." = "Je hebt Plus voor altijd, dus je betaalt alleen het verschil.";
 "Pay %@" = "Betaal %@";
 "Loading plans…" = "Abonnementen laden…";
 "Couldn't load plans. Check your internet connection and try again." = "Kan abonnementen niet laden. Controleer je internetverbinding en probeer het opnieuw.";
 "Try Again" = "Probeer opnieuw";
-"Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends, and are charged to your Apple Account. New subscribers get the first year of a yearly plan at a discount once; after that it renews at the regular price. Manage or cancel anytime in your App Store account settings. Lifetime is a one-time payment and never renews." = "Abonnementen worden automatisch tegen dezelfde prijs verlengd, tenzij je ze uiterlijk 24 uur voor het einde van de periode opzegt, en worden in rekening gebracht via je Apple Account. Nieuwe abonnees krijgen eenmalig korting op het eerste jaar van een jaarabonnement; daarna wordt het tegen de normale prijs verlengd. Beheer of zeg op wanneer je wilt in de accountinstellingen van de App Store. Levenslang is een eenmalige betaling en wordt nooit verlengd.";
+"Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends, and are charged to your Apple Account. New subscribers get the first year of a yearly plan at a discount once; after that it renews at the regular price. Manage or cancel anytime in your App Store account settings. Lifetime is a one-time payment and never renews." = "Abonnementen worden automatisch tegen dezelfde prijs verlengd, tenzij je ze uiterlijk 24 uur voor het einde van de periode opzegt, en worden in rekening gebracht via je Apple Account. Nieuwe abonnees krijgen eenmalig korting op het eerste jaar van een jaarabonnement; daarna wordt het tegen de normale prijs verlengd. Beheer of zeg op wanneer je wilt in de accountinstellingen van de App Store. ‘Voor altijd’ is een eenmalige betaling en wordt nooit verlengd.";
 "Terms of Use" = "Gebruiksvoorwaarden";
 "Privacy Policy" = "Privacybeleid";
 "Restore Purchases" = "Herstel aankopen";
@@ -296,9 +296,9 @@
 "Protanomaly" = "Protanomalie";
 "Deuteranomaly" = "Deuteranomalie";
 "Tritanomaly" = "Tritanomalie";
-"Weak red, about 1% of men" = "Zwak rood, ongeveer 1% van de mannen";
-"Weak green, about 5% of men" = "Zwak groen, ongeveer 5% van de mannen";
-"Weak blue, rare" = "Zwak blauw, zeldzaam";
+"Weak red, about 1% of men" = "Roodzwakte, ongeveer 1% van de mannen";
+"Weak green, about 5% of men" = "Groenzwakte, ongeveer 5% van de mannen";
+"Weak blue, rare" = "Blauwzwakte, zeldzaam";
 "Color weakness" = "Kleurzwakte";
 "Color blindness" = "Kleurenblindheid";
 "Seen by" = "Gezien met";
@@ -344,6 +344,6 @@
 "Hard for older eyes. Aim for 7:1." = "Lastig voor oudere ogen. Mik op 7:1.";
 
 /* Palette backup (preview) */
-"Back up palette…" = "Reservekopie van palet…";
+"Back up palette…" = "Maak reservekopie van palet…";
 "Restore palette…" = "Zet palet terug…";
 "This file isn’t a TetraTint palette backup." = "Dit bestand is geen reservekopie van een TetraTint-palet.";

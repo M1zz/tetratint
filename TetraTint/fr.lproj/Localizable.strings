@@ -2,7 +2,7 @@
 "Color vision preview" = "Aperçu de la vision des couleurs";
 "Preview the whole app as someone with color vision deficiency sees it" = "Voir toute l’app comme la voit une personne atteinte d’une déficience de la vision des couleurs";
 "simulated colors, not the real ones" = "Couleurs simulées, pas les vraies";
-"Exit" = "Quitter";
+"Exit" = "Désactiver";
 "Normal" = "Normale";
 "Protanopia" = "Protanopie";
 "Deuteranopia" = "Deutéranopie";
@@ -31,6 +31,9 @@
 "Light" = "Clair";
 "Pale" = "Pâle";
 
+/* Color name: %1$@ = qualifier (Dark), %2$@ = hue (Blue) */
+"%@ %@" = "%2$@ %1$@";
+
 /* Navigation & view titles */
 "Color" = "Couleur";
 "Variants" = "Variantes";
@@ -39,7 +42,7 @@
 "Generate variants" = "Générer des variantes";
 "Check contrast" = "Vérifier le contraste";
 "Simulate color vision" = "Simuler la vision des couleurs";
-"Generate and export light, dark, and high-contrast variants" = "Générer et exporter des variantes claires, sombres et à fort contraste";
+"Generate and export light, dark, and high-contrast variants" = "Générer et exporter des variantes claires, sombres et à contraste élevé";
 "Check the color against WCAG contrast thresholds" = "Vérifier la couleur par rapport aux seuils de contraste WCAG";
 "Simulate how the color looks with color vision deficiency" = "Simuler le rendu de la couleur en cas de déficience de la vision des couleurs";
 "Dynamic Type" = "Dynamic Type";
@@ -97,14 +100,14 @@
 "Color vision simulation" = "Simulation de la vision des couleurs";
 "This shows how your colors look to people with color vision deficiency. It is the current state, not a suggestion to change them." = "Voici comment vos couleurs apparaissent aux personnes atteintes d’une déficience de la vision des couleurs. C’est l’état actuel, pas une invitation à les modifier.";
 "Conflict warnings" = "Alertes de confusion";
-"Finds color pairs that become too similar to tell apart under simulation." = "Détecter les paires de couleurs qui deviennent trop proches pour être distinguées en simulation.";
-"Recommended safe palettes" = "Palettes sûres recommandées";
+"Finds color pairs that become too similar to tell apart under simulation." = "Repère les paires de couleurs qui deviennent trop proches pour être distinguées en simulation.";
+"Recommended safe palettes" = "Palettes adaptées au daltonisme";
 "If there were conflicts above, switch to a verified palette that stays distinguishable across every vision type." = "S’il y a des conflits ci-dessus, passez à une palette éprouvée qui reste lisible pour tous les types de vision.";
-"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Aucune palette enregistrée : la palette de démonstration Okabe-Ito est affichée. Enregistrez des couleurs dans Générateur pour analyser votre propre palette.";
+"No palette saved yet, so the Okabe Ito demo palette is shown. Save colors in Generator to audit your own palette." = "Aucune palette enregistrée : la palette de démonstration Okabe-Ito est affichée. Enregistrez des couleurs dans « Variantes » pour analyser votre propre palette.";
 "Color" = "Couleur";
 "All color pairs stay distinguishable across every vision type (ΔE ≥ 12)" = "Toutes les paires de couleurs restent distinctes pour tous les types de vision (ΔE ≥ 12)";
 "ΔE %@ under %@" = "ΔE %1$@ en %2$@";
-"Do not rely on color alone. Pair it with icons, patterns, or labels, or switch to a safe palette below." = "Ne vous fiez pas à la couleur seule. Associez-la à des icônes, des motifs ou des libellés, ou passez à une palette sûre ci-dessous.";
+"Do not rely on color alone. Pair it with icons, patterns, or labels, or switch to a safe palette below." = "Ne vous fiez pas à la couleur seule. Associez-la à des icônes, des motifs ou des libellés, ou passez à une palette adaptée ci-dessous.";
 "Add to palette" = "Ajouter à la palette";
 "Derive each color into four variants and save to the palette" = "Dériver chaque couleur en quatre variantes et les enregistrer dans la palette";
 
@@ -112,17 +115,17 @@
 "Paste the colors your app uses (separated by line breaks or commas)" = "Collez les couleurs utilisées par votre app (séparées par des retours à la ligne ou des virgules)";
 "Audit" = "Analyser";
 "Screens each color against light (vs white) and dark (vs black) backgrounds using WCAG thresholds." = "Teste chaque couleur sur fond clair (face au blanc) et sombre (face au noir) selon les seuils WCAG.";
-"Preview: %lld colors" = "Aperçu : %lld couleurs";
-"Preview: %lld colors, %lld unrecognized" = "Aperçu : %lld couleurs, dont %lld non reconnues";
-"%lld of %lld colors need a high-contrast variant" = "%lld couleurs sur %lld nécessitent une variante à fort contraste";
+"Preview: %lld colors" = "Aperçu (couleurs : %lld)";
+"Preview: %lld colors, %lld unrecognized" = "Aperçu (couleurs : %lld, non reconnues : %lld)";
+"%lld of %lld colors need a high-contrast variant" = "Couleurs nécessitant une variante à contraste élevé : %lld sur %lld";
 "Use as is" = "Utilisable telle quelle";
-"Needs high contrast" = "Fort contraste requis";
+"Needs high contrast" = "Contraste élevé requis";
 "Decorative only" = "Décoratif uniquement";
 "Meets 4.5:1 for text" = "Atteint 4,5:1 pour le texte";
-"Passes 3:1 for UI; text or High Contrast needs a variant" = "Atteint 3:1 pour l’interface ; une variante est requise pour le texte ou le fort contraste";
+"Passes 3:1 for UI; text or High Contrast needs a variant" = "Atteint 3:1 pour l’interface ; une variante est requise pour le texte ou le contraste élevé";
 "Below 3:1; do not use for text, icons, or status" = "Sous 3:1 ; à ne pas utiliser pour du texte, des icônes ou des états";
 "Derive four variants" = "Dériver quatre variantes";
-"Derive four variants including high contrast and save to the palette" = "Dériver quatre variantes, dont le fort contraste, et les enregistrer dans la palette";
+"Derive four variants including high contrast and save to the palette" = "Dériver quatre variantes, dont le contraste élevé, et les enregistrer dans la palette";
 
 /* Dynamic Type */
 "Scaling preview" = "Aperçu du redimensionnement";
@@ -167,7 +170,7 @@
 "Contact" = "Contact";
 "Help" = "Aide";
 "Email the developer" = "Écrire au développeur";
-"Message on Instagram (@lee25_ios)" = "Message sur Instagram (@lee25_ios)";
+"Message on Instagram (@lee25_ios)" = "Écrire sur Instagram (@lee25_ios)";
 "Show the welcome guide again" = "Revoir le guide de bienvenue";
 "Opens the guide in the main window" = "Ouvre le guide dans la fenêtre principale";
 
@@ -186,7 +189,7 @@
 "Mode" = "Mode";
 "Your color" = "Votre couleur";
 "Take it to your code" = "Emportez-la dans votre code";
-"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Copiez le code et collez-le dans votre projet Xcode. Chaque mode bascule tout seul.";
+"Copy the code and paste it into your Xcode project. Every mode switches on its own." = "Copiez le code et collez-le dans votre projet Xcode. La couleur s’adapte toute seule à chaque mode.";
 "Copy code" = "Copier le code";
 "Skip" = "Passer";
 "Next" = "Suivant";
@@ -240,7 +243,7 @@
 "You've saved or exported colors %lld times with TetraTint" = "Déjà %lld enregistrements ou exports de couleurs avec TetraTint";
 
 /* 손쉬운 사용: 사이드바 팔레트 배지(VoiceOver) */
-"%lld new colors" = "%lld nouvelles couleurs";
+"%lld new colors" = "Nouvelles couleurs : %lld";
 
 /* 손쉬운 사용: 스포이트 버튼의 음성 명령 이름 */
 "Eyedropper" = "Pipette";
