@@ -30,7 +30,7 @@ extension TetraTintSpec {
         .init(id: "onboarding", status: .shipped("2026.50.2"),
               title: NSLocalizedString("Try it on your first visit", comment: "Roadmap item: onboarding"),
               detail: NSLocalizedString("The first time you open TetraTint, pick a color, see it in every mode, and copy the code.", comment: "Roadmap item detail: onboarding")),
-        .init(id: "lang.more", status: .planned,
+        .init(id: "lang.more", status: .shipped("1.0.0"),
               title: NSLocalizedString("More languages", comment: "Roadmap item: lang.more"),
               detail: NSLocalizedString("Use TetraTint in more languages, not just English and Korean.", comment: "Roadmap item detail: lang.more")),
         .init(id: "whatsnew", status: .planned,
