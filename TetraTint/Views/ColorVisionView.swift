@@ -14,23 +14,30 @@ struct ColorVisionLens: View {
         var result: [(name: String, hex: String)] = [
             (String(localized: "Working color"), appState.set.light)
         ]
-        result += store.items.map { ($0.name, $0.set.light) }
+        if !isTaste { result += store.items.map { ($0.name, $0.set.light) } }
         return result
     }
+
+    /// **맛보기.** Plus 가 아니면 지금 작업 색 하나를 가장 흔한 유형(녹색맹) 하나로만 보여 준다.
+    /// 자물쇠 한 줄 대신 내 색이 어떻게 보이는지를 먼저 보게 한다. 나머지는 아래 단추가 Plus 를 묻는다.
+    private var isTaste: Bool { !purchases.allows(.colorVision) }
 
     /// Grid columns and conflict checks use the missing-cone forms: a pair that
     /// survives 색맹 also survives the milder 색약.
     /// 노안 색감은 Pro.
     private var checked: [CVDType] {
-        CVDType.missing + (purchases.allows(.agingEyes) ? [.agingEyes] : [])
+        if isTaste { return [.deuteranopia] }
+        return CVDType.missing + (purchases.allows(.agingEyes) ? [.agingEyes] : [])
     }
     private var columns: [CVDType] { [.normal] + checked }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 24) {
             simulationGrid
-            conflictSection
-            safePaletteSection
+            if !isTaste {
+                conflictSection
+                safePaletteSection
+            }
         }
     }
 
@@ -102,9 +109,10 @@ struct ColorVisionLens: View {
                 }
             }
 
-            if let lock = purchases.lock(.agingEyes) {
+            // 맛보기에서는 색각 시뮬레이션 전체(Plus)를, 그 뒤로는 노안 색감(Pro)을 묻는다.
+            if let lock = purchases.lock(.colorVision) ?? purchases.lock(.agingEyes) {
                 Button { appState.paywall = lock } label: {
-                    Label(PlanFeature.agingEyes.title, systemImage: "lock")
+                    Label(lock.title, systemImage: "lock")
                 }
             }
         }

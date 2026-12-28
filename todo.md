@@ -1,5 +1,12 @@
 # TetraTint TODO
 
+## 유료 순간 고치기 (2026-12-28, 빌드 확인 전)
+- [x] 색각 렌즈 맛보기: Plus 가 아니어도 렌즈를 열어 지금 작업 색을 녹색맹(Deuteranopia) 한 유형으로 본다. 나머지 유형 · 팔레트 색 · 헷갈리는 짝 · 안전 팔레트는 그대로 Plus (`ColorVisionLens.isTaste`). 새 문자열 없음
+- [ ] 좋은 순간의 제안: 코드를 복사한 뒤(`color_exported`) 평생 한 번 권하는 자리는 넣지 않았다. 문구가 24개 언어 `.strings` 로 필요하고 자리가 애매하다
+- [ ] 팔레트 6색이 찼을 때 "하나 지우면 계속 담을 수 있다" 한 줄 (`PaletteView` 의 자물쇠 줄). 문구만 더하면 된다
+- [ ] 페이월 머리말을 문턱별 결과 문장으로 (지금은 "TetraTint Plus and Pro" + 기능 이름)
+- [ ] 스토어 설명 요금제 문단은 그대로 맞다(색각 시뮬레이션은 Plus). 맛보기를 설명에 적을지는 사람이 정할 것
+
 ## 완료
 - [x] XcodeGen으로 Xcode 프로젝트 생성 (`TetraTint.xcodeproj`)
 - [x] Debug 빌드 성공 확인
