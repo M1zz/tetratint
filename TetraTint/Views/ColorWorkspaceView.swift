@@ -61,10 +61,6 @@ struct ColorWorkspaceView: View {
         .navigationTitle("Color")
         .onAppear { baseHexField = appState.baseHex }
         .onChange(of: appState.baseHex) { baseHexField = $0 }
-        // 구독이 끝나 색각 렌즈가 다시 잠겼으면 열려 있던 렌즈를 닫는다.
-        .onChange(of: purchases.allows(.colorVision)) { _, allowed in
-            if !allowed, lens == .colorVision { lens = .variants }
-        }
     }
 
     // MARK: Lens switcher
@@ -72,12 +68,13 @@ struct ColorWorkspaceView: View {
     private var lensSwitcher: some View {
         HStack(spacing: 8) {
             ForEach(Lens.allCases) { option in
-                let lock = option == .colorVision ? purchases.lock(.colorVision) : nil
+                // 색각 렌즈는 누구나 연다. 무료는 작업 색 하나를 한 유형으로만 보고(맛보기),
+                // 나머지 유형 · 헷갈리는 짝 · 안전 팔레트는 렌즈 안에서 Plus 를 묻는다 (→ ColorVisionLens).
                 Button {
-                    if let lock { appState.paywall = lock } else { lens = option }
+                    lens = option
                 } label: {
                     HStack(spacing: 8) {
-                        Image(systemName: lock == nil ? option.icon : "lock.fill")
+                        Image(systemName: option.icon)
                         Text(option.title)
                     }
                     .font(.title3.weight(.semibold))

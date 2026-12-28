@@ -3,6 +3,133 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.53.1
+
+### App Store (English, en-US)
+
+Try the color vision lens for free
+See your color through green-blind eyes
+
+### 앱스토어 (한국어, ko)
+
+색각 렌즈를 무료로 먼저 써 볼 수 있어요
+지금 색이 녹색맹 눈에 어떻게 보이는지 봐요
+
+### App Store (en-GB)
+
+Try the colour vision lens for free
+See your colour through green-blind eyes
+
+### App Store (Chinese Simplified, zh-Hans)
+
+色觉镜头现在可以免费先试用
+看看当前颜色在绿色盲眼中的样子
+
+### App Store (Chinese Traditional, zh-Hant)
+
+色覺鏡頭現在可以免費先試用
+看看目前顏色在綠色盲眼中的樣子
+
+### App Store (Japanese, ja)
+
+色覚レンズを無料で試せるようになりました
+今の色が2型色覚でどう見えるか確認できます
+
+### App Store (Russian, ru)
+
+Линзу цветового зрения можно попробовать
+Узнайте, как ваш цвет видят дейтеранопы
+
+### App Store (Spanish Mexico, es-MX)
+
+Prueba gratis la lente de daltonismo
+Mira tu color con deuteranopía
+
+### App Store (German, de-DE)
+
+Teste die Farbsehlinse jetzt kostenlos
+Sieh deine Farbe mit Grünblindheit
+
+### App Store (French, fr-FR)
+
+Essayez gratuitement la vision colorée
+Voyez votre couleur en deutéranopie
+
+### App Store (Italian, it)
+
+Prova gratis la lente visione dei colori
+Guarda il tuo colore con deuteranopia
+
+### App Store (Portuguese Brazil, pt-BR)
+
+Teste grátis a lente de visão de cores
+Veja sua cor com deuteranopia
+
+### App Store (Thai, th)
+
+ลองเลนส์การมองเห็นสีได้ฟรี
+ดูว่าสีของคุณเป็นอย่างไรในตาบอดสีเขียว
+
+### App Store (Vietnamese, vi)
+
+Dùng thử miễn phí ống kính thị giác màu
+Xem màu của bạn dưới mắt mù màu lục
+
+### App Store (Czech, cs)
+
+Vyzkoušejte čočku barvocitu zdarma
+Podívejte se na barvu při deuteranopii
+
+### App Store (Danish, da)
+
+Prøv farvesynslinsen gratis
+Se din farve med grøn farveblindhed
+
+### App Store (Greek, el)
+
+Δοκιμάστε δωρεάν τον φακό χρωμάτων
+Δείτε το χρώμα σας με δευτερανωπία
+
+### App Store (Finnish, fi)
+
+Kokeile värinäkölinssiä ilmaiseksi
+Katso värisi vihersokean silmin
+
+### App Store (Indonesian, id)
+
+Coba gratis lensa penglihatan warna
+Lihat warna Anda dengan deuteranopia
+
+### App Store (Norwegian, no)
+
+Prøv fargesynslinsen gratis
+Se fargen din med grønn fargeblindhet
+
+### App Store (Dutch, nl-NL)
+
+Probeer de kleurenzienlens gratis
+Bekijk je kleur met groenblindheid
+
+### App Store (Polish, pl)
+
+Wypróbuj soczewkę widzenia barw za darmo
+Zobacz swój kolor przy deuteranopii
+
+### App Store (Swedish, sv)
+
+Prova färgseendelinsen gratis
+Se din färg med grön färgblindhet
+
+### App Store (Turkish, tr)
+
+Renk görme merceğini ücretsiz deneyin
+Renginizi yeşil körlüğüyle görün
+
+### App Store (Arabic, ar)
+
+جرّب عدسة رؤية الألوان مجانًا
+شاهد لونك بعين مصاب بعمى اللون الأخضر
+
 ## 2026.52.1
 
 ### App Store (English, en-US)
