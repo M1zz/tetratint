@@ -285,6 +285,7 @@ struct ContentView: View {
                         if section == .palette, store.unseenCount > 0 {
                             Text("\(store.unseenCount)")
                                 .font(.caption.bold())
+                                .leeoRolling(store.unseenCount)
                                 .padding(.horizontal, 7)
                                 .padding(.vertical, 2)
                                 .background(Color.accentColor, in: Capsule())

@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 struct DynamicTypeView: View {
     @State private var fontName: String = "Pretendard-Regular"
@@ -66,6 +67,7 @@ struct DynamicTypeView: View {
                     .frame(width: 80, alignment: .leading)
                 Text("\(currentSize)pt")
                     .font(.callout)
+                    .leeoRolling(currentSize)
                     .foregroundStyle(.secondary)
             }
 

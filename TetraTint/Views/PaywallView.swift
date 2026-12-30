@@ -39,6 +39,8 @@ struct PaywallView: View {
     /// 첫 해 할인을 받을 수 있는 구독. 이미 한 번 받은 사람에게 할인가를 말하면 거짓말이다.
     @State private var introEligible: Set<String> = []
     @State private var loading = true
+    /// 결제 · 복원이 실패했다는 줄이 뜰 때마다 그 줄을 흔든다.
+    @State private var failureShakes = 0
 
     var body: some View {
         VStack(spacing: 0) {
@@ -53,11 +55,13 @@ struct PaywallView: View {
                         paidCard(.pro)
                     }
                     .fixedSize(horizontal: false, vertical: true)
+                    .leeoBlurIn(!loading || !purchases.products.isEmpty)
                     ComparisonTable(highlight: highlight)
                     if let message = purchases.failureMessage, !purchases.products.isEmpty {
                         Label(message, systemImage: "exclamationmark.triangle")
                             .font(.body)
                             .foregroundStyle(Color("OrangeText"))
+                            .leeoShake(trigger: failureShakes)
                     }
                     legal
                 }
@@ -80,6 +84,9 @@ struct PaywallView: View {
             proTerm = initialTerm
             if initialTerm == .weekly || initialTerm == .monthly { showsShortTerms = true }
             await loadPlans()
+        }
+        .onChange(of: purchases.failureMessage) { _, message in
+            if message != nil { failureShakes += 1 }
         }
         .onChange(of: purchases.products.map(\.id)) { _, _ in
             Task { await loadIntroEligibility() }

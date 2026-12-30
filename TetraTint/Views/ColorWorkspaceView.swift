@@ -1,5 +1,6 @@
 import SwiftUI
 import AppKit
+import LeeoKit
 
 /// The color-first workspace: one working color pinned at the top, with a
 /// lens switcher (Variants / Contrast / Color vision) that swaps only the
@@ -12,6 +13,8 @@ struct ColorWorkspaceView: View {
     private let purchases = PurchaseManager.shared
     /// Local editing buffer for the hex field, synced with the shared color.
     @State private var baseHexField: String = "#007AFF"
+    /// 헥스 칸에 색으로 읽히지 않는 글자를 넣고 엔터를 친 횟수 (칸을 흔든다).
+    @State private var hexRejects = 0
 
     enum Lens: String, CaseIterable, Identifiable {
         case variants = "Variants"
@@ -132,8 +135,11 @@ struct ColorWorkspaceView: View {
                     .onSubmit {
                         if RGB(hex: baseHexField) != nil {
                             appState.applyBase(baseHexField)
+                        } else {
+                            hexRejects += 1
                         }
                     }
+                    .leeoShake(trigger: hexRejects)
 
                 TextField("Color name", text: $appState.colorName)
                     .textFieldStyle(.roundedBorder)
