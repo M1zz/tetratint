@@ -124,6 +124,8 @@ struct DynamicTypeView: View {
                 }
             }
             .keepsLeftToRight()
+            // 옆으로 돌리기: 코드 종류는 나란한 옆자리다.
+            .leeoPan(SnippetTab.allCases.firstIndex(of: snippetTab) ?? 0)
             .frame(maxHeight: 260)
             .background(Color(nsColor: .textBackgroundColor))
             .clipShape(RoundedRectangle(cornerRadius: 8))

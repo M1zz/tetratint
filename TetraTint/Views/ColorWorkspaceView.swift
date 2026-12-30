@@ -59,6 +59,8 @@ struct ColorWorkspaceView: View {
             ScrollView {
                 lensContent
                     .padding(20)
+                    // 옆으로 돌리기: 렌즈는 같은 색을 보는 옆자리다.
+                    .leeoPan(Lens.allCases.firstIndex(of: lens) ?? 0)
             }
         }
         .navigationTitle("Color")

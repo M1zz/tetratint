@@ -236,7 +236,9 @@ struct ContentView: View {
         NavigationSplitView {
             sidebar.arabicLayout()
         } detail: {
+            // 피사계 심도: 요금제 시트가 뜬 동안 작업 화면이 뒤로 물러난다.
             detail.arabicLayout()
+                .leeoDepth(appState.paywall != nil || appState.showsPlans)
         }
         .toolbar {
             ToolbarItem {
