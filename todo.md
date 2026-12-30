@@ -8,6 +8,7 @@
 - [ ] 스토어 설명 요금제 문단은 그대로 맞다(색각 시뮬레이션은 Plus). 맛보기를 설명에 적을지는 사람이 정할 것
 
 ## 완료
+- [x] LeeoKit 4.5.0 + 손끝 연출(숫자 굴림 · 틀린 입력 흔들림 · 요금제 흐림 풀림) 10곳 (2026-12-30, 빌드만 확인 · 눈으로는 아직)
 - [x] XcodeGen으로 Xcode 프로젝트 생성 (`TetraTint.xcodeproj`)
 - [x] Debug 빌드 성공 확인
 - [x] 전체 UI 폰트 크기 한 단계 확대 (caption→callout, body→title3 등)

@@ -93,6 +93,7 @@ struct TetraTintSettingsView: View {
                 }
             }
             .disabled(purchases.isWorking)
+            .leeoShake(trigger: restoreMessage, when: restoreMessage != nil)
             if let restoreMessage {
                 Text(restoreMessage)
                     .foregroundStyle(.secondary)

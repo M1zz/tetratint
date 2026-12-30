@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 /// One appearance pane. The background is pinned to the appearance it
 /// represents (white for light, black for dark) so all four modes are
@@ -47,6 +48,7 @@ struct VariantCard: View {
                         .foregroundStyle(sub)
                     Text("\(String(format: "%.2f", contrastVsBackground)):1 vs background")
                         .font(.callout)
+                        .leeoRolling(contrastVsBackground)
                         .foregroundStyle(sub)
                 }
 

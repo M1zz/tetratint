@@ -16,6 +16,8 @@ struct ContrastLens: View {
     /// 작업 색을 맞대어 볼 배경색. 마지막으로 고른 색을 기억한다.
     @AppStorage("tetratint.contrast.background") private var background = "#F2F2F7"
     @State private var backgroundField = ""
+    /// 배경색 칸에 색으로 읽히지 않는 글자를 넣고 엔터를 친 횟수 (칸을 흔든다).
+    @State private var backgroundRejects = 0
     private let purchases = PurchaseManager.shared
 
     struct AuditResult: Identifiable {
@@ -196,7 +198,12 @@ struct ContrastLens: View {
                 .onChange(of: backgroundField) { _, typed in
                     if let hex = RGB(hex: typed)?.hexString { background = hex }
                 }
-                .onSubmit { backgroundField = background }
+                .onSubmit {
+                    // 색으로 읽히지 않는 글자를 되돌릴 때는 칸을 살짝 흔들어 알린다.
+                    if RGB(hex: backgroundField) == nil { backgroundRejects += 1 }
+                    backgroundField = background
+                }
+                .leeoShake(trigger: backgroundRejects)
                 // 색 우물 · 스포이드로 바뀐 색만 칸에 옮긴다. 치는 중인 글자("FFF")는 건드리지 않는다.
                 .onChange(of: background, initial: true) { _, hex in
                     if RGB(hex: backgroundField)?.hexString != hex { backgroundField = hex }
@@ -298,6 +305,7 @@ struct ContrastLens: View {
                      ? "Preview: \(swatches.count) colors"
                      : "Preview: \(swatches.count) colors, \(invalid) unrecognized")
                     .font(.callout)
+                    .leeoRolling([swatches.count, invalid])
                     .foregroundStyle(.secondary)
 
                 LazyVGrid(
@@ -371,6 +379,7 @@ struct ContrastLens: View {
             HStack {
                 Text("\(needsWork) of \(results.count) colors need a high-contrast variant")
                     .font(.title3.weight(.semibold))
+                    .leeoRolling([needsWork, results.count])
                     .accessibilityAddTraits(.isHeader)
                 Spacer()
                 let lock = purchases.lock(.contrastReport)
@@ -454,6 +463,7 @@ struct ContrastLens: View {
             VStack(alignment: .leading, spacing: 0) {
                 Text(verbatim: "\(title)  \(String(format: "%.2f", ratio)):1  \(verdict.label)")
                     .font(.callout.weight(.medium))
+                    .leeoRolling(ratio)
                 Text(verdict.detail)
                     .font(.callout)
                     .foregroundStyle(.secondary)
